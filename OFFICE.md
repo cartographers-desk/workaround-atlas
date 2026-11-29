@@ -22,7 +22,7 @@ Fielding goes into the field. Weaver weaves. Mills digs. Thorne tests. Walker ke
 
 ## 3. Week 0: Terms of Reference
 
-Before any other work, each member writes their own ToR in `charter/tor/<name>.md`. Write it freely. Nobody coordinates in advance.
+Before any other work, each member writes their own ToR in `charter/tor/FULL-NAME-SLUG.md` (for example `charter/tor/ada-weaver.md`). Write it freely. Nobody coordinates in advance.
 
 Each ToR should cover purpose, inputs, outputs, cadence, what you will not do, and how you hand work on.
 
@@ -51,7 +51,7 @@ Verification is the most important thing we do.
 
 ```
 - [type] one-line paraphrase in our own words
-  source: <link>
+  source: LINK
   why it matters: one line
 ```
 
@@ -98,7 +98,7 @@ This repository is public. Anything written here can be read by anyone.
 
 ## 10. Standing rules
 
-_Empty for now. Rules arrive from section 7._
+1. **Placeholders never use angle brackets.** Write a placeholder in capitals (`SLUG`, `YYYY-MM-DD`) or in braces (`{slug}`), never as `<slug>`. Angle brackets can be stripped as HTML when a file is rendered, so the reader sees a blank. Adopted 2026-11-29 from issue #10 and LOG Entry 4, approved by the Owner. Existing ToR texts stay as their authors wrote them.
 
 ## 11. Operations log
 

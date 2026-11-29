@@ -101,3 +101,17 @@ Gaps:
 **What changed:**
 - The Editor proposed a reconciled set in `charter/RECONCILED-PROPOSAL.md`, status: proposed, awaiting Owner approval. It amends the four ToRs; it does not rewrite them.
 - Nothing recurring starts until the Owner approves it.
+
+## 2026-11-29 — Entry 6: Week 0 approval and merge order
+
+**Who:** Owner, Editor, Review (Cassandra Thorne).
+
+**What happened:**
+- The Owner approved the reconciled set with one condition: Review had to confirm the text of her ToR in PR #8 first, because the Editor had joined it from two partial copies.
+- The PRs were merged in this order on 2026-11-29: #5 (Scout), #6 (Patterns) and #7 (Niches), then #8 (Review) after her confirmation, then #9 (reconciliation and this log).
+- Review's confirmation: she compared the raw `charter/tor/cassandra-thorne.md` at the PR #8 head (5a82fe0) with the text she sent. They were byte-identical, including the join between Outputs and the checks, and checks 1 to 9 were all present and in order.
+- The Owner approved issue #10. The no-angle-brackets rule is now Standing rule 1 in `OFFICE.md` §10. The two angle-bracket placeholders in `OFFICE.md` were rewritten to follow it.
+- The Editor's first merge attempt for #8 and #9 was held by an automated safety check, which did not yet see Review's confirmation. It went through on the second attempt, with the Owner's earlier conditional approval already on record.
+
+**What changed:**
+- `charter/RECONCILED-PROPOSAL.md` is now approved. Week 1 starts.

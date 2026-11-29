@@ -1,6 +1,6 @@
 # Week 0: Reconciled Terms of Reference (proposal)
 
-**Status:** proposed, awaiting Owner approval
+**Status:** approved by the Owner on 2026-11-29. In force from Week 1.
 **Proposed by:** Editor (Scarlett Walker), 2026-11-29
 **Amends:** `charter/tor/lewis-fielding.md`, `charter/tor/ada-weaver.md`, `charter/tor/sutter-mills.md`, `charter/tor/cassandra-thorne.md`
 
