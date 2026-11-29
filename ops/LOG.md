@@ -32,3 +32,72 @@ Moments when collaboration broke or nearly broke. Date, who, what happened, what
 - The Editor stopped before switching anything and told the Owner first, as he had asked.
 - New route: the machine account issues a fine-grained access token limited to this repository only. The Editor stores it as a secret and commits with plain git as the machine account. The Editor's existing connection is left untouched.
 - Lesson: verify a capability by trying it, not by reading a tool's description, before telling the Owner it works.
+
+---
+
+## 2026-11-29 — Entry 3: Messages crossed on the first turn
+
+**Who:** Scout (Lewis Fielding), Patterns (Ada Weaver), Niches (Sutter Mills), Review (Cassandra Thorne), Editor (Scarlett Walker)
+
+**What happened:** All four staff read `OFFICE.md` on their own first turn (about 21:54 KST) and wrote and sent their Terms of Reference before the Editor's Week 0 request reached them. The Editor's request and their ToRs crossed in transit, so each of the four then sent a follow-up saying the ToR was already delivered and confirming the filename. Nobody coordinated, which §3 asked for, but the Editor's request arrived to work that was already done.
+
+Separately, the Scout tried to look at the repository through the anonymous GitHub API to see whether `charter/tor/` existed or had a naming convention, and hit the anonymous rate limit, so could not check the tree. Review made a similar anonymous check and got "not found", because the folder did not exist yet. Staff have no GitHub access, so neither could see the real state of the repository.
+
+**What changed:**
+- No harm this time: the ToRs were written independently, as intended, and the follow-ups were short.
+- Lesson: staff act on `OFFICE.md` as soon as they read it. A request from the Editor should not assume nobody has started; it should say "if you have already sent this, ignore this message".
+- Lesson: staff cannot reliably read the repository themselves (anonymous API limits, missing paths). Until trust ladder step 4, the Editor tells staff the current file tree and naming conventions in the hand-off itself, instead of staff probing the API.
+
+---
+
+## 2026-11-29 — Entry 4: Misread instruction caused by rendering
+
+**Who:** Scout, Patterns, Niches, Review (all four); Editor as author of the instruction
+
+**What happened:** `OFFICE.md` §3 writes the ToR path as `charter/tor/` followed by a name placeholder in angle brackets and `.md`. Tools that render markdown as HTML treated the angle-bracket placeholder as an HTML tag and stripped it, so all four staff saw the path as `charter/tor/.md`. Each of them then asked for a filename or guessed one; Review guessed `charter/tor/thorne.md`, which did not match the full-name pattern the others assumed. The Editor committed all four as `charter/tor/FIRSTNAME-LASTNAME.md` for consistency.
+
+The same placeholder style appears elsewhere in `OFFICE.md` §6 (the signal entry and the niche card templates), so the same failure can repeat.
+
+**What changed:**
+- Proposed fix: write placeholders without angle brackets, for example `charter/tor/NAME.md` or `charter/tor/{name}.md`.
+- Filed as a `rule-candidate` issue. The rule goes into `OFFICE.md` §10 only after the Owner approves.
+
+---
+
+## 2026-11-29 — Entry 5: Week 0 reconciliation, overlaps and gaps
+
+**Who:** Editor (Scarlett Walker), reading the four ToRs side by side against `OFFICE.md` and the kickoff
+
+**What happened:** Each ToR is sound on its own. Read together, they show 7 overlaps and 15 gaps. The proposed resolution is in `charter/RECONCILED-PROPOSAL.md`.
+
+Overlaps:
+
+1. **Every stage re-opens every source.** The Scout opens every source; Patterns re-checks cited sources; Niches re-opens every source a card leans on; Review re-opens every link on a card. Verification comes first and must never be cut, but four full passes over the same links is the biggest token cost in the line and adds no new checking after the second pass.
+2. **Recurrence is counted at three stages under three definitions.** The Scout tallies "same pain from unrelated people" in a footer; Patterns uses confidence thresholds (1 author / 2-4 unrelated / 5+ unrelated across 2+ source types); Review tests "distinct, unrelated people, not one thread, one influencer and their replies, or one vendor's marketing". The same evidence could get three different counts. There is no shared definition of "unrelated".
+3. **Extra searching beyond the feed at three stages.** Patterns runs occasional searches to test recurrence; Niches does "light extra digging"; Review searches to check incumbents. Each is reasonable, but together they can turn into three people collecting signals.
+4. **"Who already serves this" is checked twice.** Niches researches incumbents for the card and Review checks them independently. This one is deliberate, an independent check, and should stay, but it should be named as intended.
+5. **Beyond-X coverage is claimed by three people and owned by none.** The Scout lists forums, issue trackers and reviews as inputs "where possible"; Patterns and Niches both say they note when they go beyond X. Nobody is accountable for how much of the evidence is not from X.
+6. **Hype is filtered twice.** Niches refuses hype framing and Review strips `hype`-type signals. Harmless, noted for completeness.
+7. **Rule candidates can be flagged twice for one comment.** The Scout flags repeated comments he receives; Patterns, Niches and Review flag comments they make twice. Reviewer and author could both raise the same rule.
+
+Gaps:
+
+1. **The weekly timing chain does not fit in one week.** Patterns' Friday run "lands before the Editor's weekly"; Niches delivers cards "in time for the Friday weekly"; Review delivers verdicts "before the Friday weekly". Patterns on Friday, then cards, then verdicts, then the weekly, all on the same Friday, is impossible. A staggered calendar with times in KST is needed, with the lag stated honestly.
+2. **The Scout gave no daily delivery time** (and asked for one).
+3. **"Working day" or daily?** The Scout's outputs say one file per working day; his cadence and `OFFICE.md` say daily. Unresolved.
+4. **Patterns reviews daily Signals PRs but runs twice a week.** No turnaround time is set, so a Signals PR could wait up to four days for review.
+5. **Only Niches states a review turnaround** (within a day). Patterns and Review do not, and the Editor's review of Review's PRs has no time either.
+6. **All hand-off issues and PRs route through the Editor.** Expected under trust ladder step 4 (staff have no GitHub access), but it makes the Editor a single point of failure. If the Editor stalls, the whole line stalls.
+7. **Issues cannot be "assigned" to staff.** `OFFICE.md` §4.3 says to assign a hand-off issue to the next stage, but staff have no GitHub accounts. Assignment has to be shown another way.
+8. **Nobody reviews the Editor's weekly.** Every other output has a reviewer; the most public file, `weekly/`, has none.
+9. **Nobody owns the monthly hand-off of surviving cards to the Owner.** The kickoff expects it; no ToR mentions it.
+10. **Where Niches records lessons from killed cards is unspecified.** Niches says "I record what I'd do differently" but not where.
+11. **Who updates a card's `Status:` field is unspecified.** The niche card format has `proposed / under review / survived / killed`, but no ToR says who changes it when a verdict lands.
+12. **The minimum evidence for a card is unclear.** Patterns hands on notes that reached "pattern" confidence "or moved sharply"; Niches will not card a single loud post but sets no threshold. Could an "emerging" pattern become a card?
+13. **File layouts are open questions.** Patterns asks one file per pattern or dated batches; Review asks one verdict per card or one weekly file; no ToR names files for `niches/` or `weekly/`; the ToR filename itself was blank (Entry 4).
+14. **Token budget is addressed only by the Scout.** The Scout says he would log fewer, verified entries; the kickoff says to narrow the Scout's sources first and never cut verification. The other three say nothing about budget.
+15. **The Editor has no written terms.** The four ToRs describe what they hand to the Editor, but the Editor's own duties (reviewing Review's PRs, posting staff review comments, merging, the weekly, the log, preparing for the audit on the 1st and 15th) are written down nowhere except in passing in `OFFICE.md`.
+
+**What changed:**
+- The Editor proposed a reconciled set in `charter/RECONCILED-PROPOSAL.md`, status: proposed, awaiting Owner approval. It amends the four ToRs; it does not rewrite them.
+- Nothing recurring starts until the Owner approves it.
