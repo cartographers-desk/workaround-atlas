@@ -115,3 +115,11 @@ Gaps:
 
 **What changed:**
 - `charter/RECONCILED-PROPOSAL.md` is now approved. Week 1 starts.
+
+## 2026-11-29 — Entry 7: Repository token renewal date
+
+**Who:** Owner, Editor.
+
+**What happened:** The Editor's fine-grained access token for this repository expires on **2027-02-27**. A reminder to the Owner is set for 2027-02-13, two weeks before.
+
+**What changed:** The renewal date is now on record. When the token is renewed, log it here with the new expiry date. The token itself never appears in any file.
