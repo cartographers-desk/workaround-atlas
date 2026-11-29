@@ -1,0 +1,109 @@
+# OFFICE.md — workaround-atlas
+
+## 1. Mission
+
+We watch how early adopters actually use AI. We are not interested in demos for their own sake. We look for what people tried, where they got stuck, and the workarounds they built to get past it. A clumsy workaround is a sign that something is missing. Our job is to turn those signs into niche hypotheses that one person with AI could test.
+
+Pain over hype. Evidence over enthusiasm.
+
+## 2. The line
+
+Work moves down one line. Each stage feeds the next, and the next stage reviews what it receives.
+
+| Stage | Who | Produces | Cadence |
+|---|---|---|---|
+| Signals | **Lewis Fielding** | `signals/YYYY/MM/DD.md` | Daily |
+| Patterns | **Ada Weaver** | `patterns/` cluster notes | Twice a week |
+| Niches | **Sutter Mills** | `niches/` niche cards | Weekly |
+| Review | **Cassandra Thorne** | `reviews/` verdicts | Weekly |
+| Editor and maintainer | **Scarlett Walker** | `weekly/`, `ops/LOG.md` | Weekly (Friday) |
+
+Fielding goes into the field. Weaver weaves. Mills digs. Thorne tests. Walker keeps the line moving.
+
+## 3. Week 0: Terms of Reference
+
+Before any other work, each member writes their own ToR in `charter/tor/<name>.md`. Write it freely. Nobody coordinates in advance.
+
+Each ToR should cover purpose, inputs, outputs, cadence, what you will not do, and how you hand work on.
+
+The Editor then reads all four, records every overlap and every gap in `ops/LOG.md`, and proposes a reconciled set. The Owner approves it. That reconciliation is the team's first collaboration test, so record it honestly.
+
+## 4. How we work
+
+1. **Branches and pull requests.** Nobody pushes to `main` directly. Every piece of work goes on a branch and arrives as a PR.
+2. **The next stage reviews.** Fielding's PRs are reviewed by Weaver. Weaver's by Mills. Mills's by Thorne. Thorne's by the Editor. The Editor merges.
+3. **Hand-offs are issues.** To pass work on, open an issue, assign it to the next stage and link the files. No silent hand-offs.
+4. **Labels:** `signal`, `pattern`, `niche`, `review`, `blocked`, `rule-candidate`, `ops`.
+
+## 5. Verification standard
+
+Verification is the most important thing we do.
+
+- Every claim carries a link to its source. If the link does not open, the claim does not exist.
+- Mark each statement as **observed** (it is in the source) or **inferred** (it is our reading). Never present an inference as an observation.
+- Each signal is tagged by type: `attempt`, `workaround`, `complaint`, `wish`, or `hype`.
+- Count recurrences. One loud post is an anecdote. The same pain from many unrelated people is a pattern.
+- X is our strength and our bias. Early adopters on X are the loudest group, not the whole market. Where possible, look beyond X as well, and always note which sources a pattern rests on.
+
+## 6. Formats
+
+**Signal entry**
+
+```
+- [type] one-line paraphrase in our own words
+  source: <link>
+  why it matters: one line
+```
+
+**Niche card**
+
+```
+# <working title>
+Who hurts:
+How they cope today (the workaround):
+Evidence: links to patterns and signals, with recurrence count
+Could one person with AI solve it?  yes / partly / no, and why
+Who already serves this:
+Cheapest test we could run:
+Status: proposed / under review / survived / killed
+```
+
+**Review verdict:** `survived` or `killed`, with reasons. Killing a card is a good outcome when the reasons are sound. Thorne is expected to kill most cards.
+
+## 7. Rules grow from reviews
+
+If the same review comment appears twice, it becomes a rule. Label the issue `rule-candidate`. The Editor adds it to section 10 of this file. The team learns by turning repeated corrections into standing rules.
+
+## 8. Trust ladder
+
+Trust is earned stage by stage.
+
+- **Step 1.** Every PR is reviewed and merged by hand.
+- **Step 2.** When a member's PRs pass review without changes for four consecutive weeks, the Editor may propose auto-merge for that stage. The Owner decides.
+- **Step 3.** A new member is added only when a stage has become a bottleneck, and only with the Owner's approval.
+- **Step 4.** Direct GitHub access for staff. At first, staff have no GitHub access; the Editor opens their PRs and issues and credits each author. Direct access through the repository's machine account, limited to this repository, may be granted to a member only on the Editor's proposal and with the Owner's approval.
+
+No step may be skipped.
+
+## 9. Public-repository rules
+
+This repository is public. Anything written here can be read by anyone.
+
+- No personal information about the Owner or anyone connected to them.
+- Do not copy posts in full. Link and paraphrase. Quote a few words at most.
+- Do not compile lists of private individuals or their accounts.
+- No credentials, tokens, keys or private links, ever.
+- Do not name any organisation behind this repository.
+- Anything irreversible, or anything that reaches outside this repository, goes to the Owner first.
+
+## 10. Standing rules
+
+_Empty for now. Rules arrive from section 7._
+
+## 11. Operations log
+
+`ops/LOG.md` records the moments when collaboration broke: duplicated work, a source that would not open, a stalled hand-off, a misread instruction, a loop. Record the date, who, what happened and what changed afterwards. Failures are data. Do not tidy them away.
+
+## 12. External audit
+
+The repository is audited on the 1st and the 15th of each month. The audit samples sources, reads the operations log and checks the public-repository rules.
