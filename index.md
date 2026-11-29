@@ -1,6 +1,6 @@
 # workaround-atlas
 
-A public log of how people actually work around the limits of AI tools, checked line by line and published weekly.
+We watch how early adopters actually use AI: where they get stuck, the workarounds they build, and the niche hypotheses those workarounds point to. Pain over hype. Evidence over enthusiasm.
 
 **Latest weekly:** none yet. The first one is due Friday 2026-12-04.
 
