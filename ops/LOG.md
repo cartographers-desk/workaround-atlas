@@ -145,6 +145,6 @@ The Owner asked for the following changes, in one pull request.
 
 **Who:** Owner, Editor.
 
-**What happened:** The Owner noticed that the Editor had been making commits with the author set to `Editor <editor@users.noreply.github.com>` instead of the repository account. That address could belong to someone else's GitHub account. The commits affected are `1201bc5`, already in main through PR #19, and `c60282c` on the open PR #18 branch. They are left as they are and not rewritten. Before adding `c60282c`, the Editor had rebased the unmerged PR #18 branch and force-pushed it.
+**What happened:** The Owner noticed that the Editor had been making commits with the author set to `Editor <editor@users.noreply.github.com>` instead of the repository account. That address could belong to someone else's GitHub account. The commits affected are `1201bc5`, already in main through PR #19, and `06ec85d` and `c60282c` on the open PR #18 branch. (Commit `c5dadd3` is the same file from before that branch was rebased. No branch points to it any more.) They are left as they are and not rewritten. Before adding `c60282c`, the Editor had rebased the unmerged PR #18 branch and force-pushed it.
 
 **What changed:** From now on the Editor commits as `cartographers-desk <362679379+cartographers-desk@users.noreply.github.com>`, with commit times in UTC. The two commits above stay as a known exception. The +0900 timezone on merge commits created through GitHub is left as it is, at the Owner's decision.
