@@ -140,3 +140,11 @@ The Owner asked for the following changes, in one pull request.
 4. Review state is shown by labels (`reviewed-by-weaver`, `reviewed-by-mills`, `reviewed-by-thorne`, and `changes-requested`), not by GitHub's PR review status, because one account does everything.
 5. Daily signals files get a PR only, with no separate hand-off issue. The Analyst picks them up on her Tuesday and Friday runs. Other stages still use a hand-off issue.
 6. Only the Editor edits `ops/LOG.md`. Staff send log notes to the Editor. This avoids merge conflicts on the log.
+
+## 2026-11-30, 12:12 UTC — Entry 9: First daily signals file cut off in transit
+
+**Who:** Scout (Lewis Fielding), Editor.
+
+**What happened:** The Scout's first daily file (`signals/2026/11/30.md`, PR #18) reached the Editor cut off partway through entry 20, without its footer. The Editor asked for the rest, and the Scout resent the tail, which the Editor joined to the first part without changing the text. While filing, the Editor saw that the non-X split in footer (b) had GitHub and vendor forum the wrong way round (3 and 4 instead of 4 and 3). The total and the percentage were correct.
+
+**What changed:** The Scout corrected footer (b), and the fix is in PR #18. From now on, long files arrive in two messages marked part 1/2 and part 2/2.
