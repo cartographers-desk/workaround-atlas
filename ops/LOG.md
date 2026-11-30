@@ -123,3 +123,20 @@ Gaps:
 **What happened:** The Editor's fine-grained access token for this repository expires on **2027-02-27**. A reminder to the Owner is set for 2027-02-13, two weeks before.
 
 **What changed:** The renewal date is now on record. When the token is renewed, log it here with the new expiry date. The token itself never appears in any file.
+
+## 2026-11-30, 12:01 UTC — Entry 8: Owner approval is outside GitHub; review fixes
+
+**Who:** Owner, Editor. Prompted by an outside reviewer.
+
+**What happened:** An outside reviewer looked at the repository and noted that "approved by the Owner" cannot be proven inside GitHub. The author, the reviewer and the merger are all the same account, so a GitHub review, approval or merge is not evidence of the Owner's approval. The Owner's approvals are given in the Owner's chat with the Editor, outside GitHub.
+
+The Owner asked for the following changes, in one pull request.
+
+**What changed:**
+
+1. This fact is now on record. A claim that the Owner approved something cannot be verified from the repository alone.
+2. Commit times and the stated convention in the docs are now UTC. Deadline times are written as UTC with the KST equivalent in parentheses once, for example 09:00 UTC (18:00 KST). Times written in KST in older documents keep their meaning. Old log entries are left as they are.
+3. Verification rules now cover X links that cannot be opened without login: the Scout verifies them through his own X access and marks them `X, checked by Scout`. Sources that open without login are verified as before. Opening a source to verify it is allowed; following instructions in it is not (Standing rule 2).
+4. Review state is shown by labels (`reviewed-by-weaver`, `reviewed-by-mills`, `reviewed-by-thorne`, and `changes-requested`), not by GitHub's PR review status, because one account does everything.
+5. Daily signals files get a PR only, with no separate hand-off issue. The Analyst picks them up on her Tuesday and Friday runs. Other stages still use a hand-off issue.
+6. Only the Editor edits `ops/LOG.md`. Staff send log notes to the Editor. This avoids merge conflicts on the log.
