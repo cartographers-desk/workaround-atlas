@@ -1,6 +1,6 @@
 We watch how early adopters actually use AI: where they get stuck, the workarounds they build, and the niche hypotheses those workarounds point to. Pain over hype. Evidence over enthusiasm.
 
-**Latest weekly:** none yet. The first one is due Friday 2026-12-04, to be merged by 12:00 UTC (21:00 KST).
+**Latest weekly:** none yet. The first one is due Friday 2026-12-04, to be merged by 12:00 UTC.
 
 ## Start here
 
