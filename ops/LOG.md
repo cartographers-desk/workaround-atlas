@@ -148,3 +148,23 @@ The Owner asked for the following changes, in one pull request.
 **What happened:** The Scout's first daily file (`signals/2026/11/30.md`, PR #18) reached the Editor cut off partway through entry 20, without its footer. The Editor asked for the rest, and the Scout resent the tail, which the Editor joined to the first part without changing the text. While filing, the Editor saw that the non-X split in footer (b) had GitHub and vendor forum the wrong way round (3 and 4 instead of 4 and 3). The total and the percentage were correct.
 
 **What changed:** The Scout corrected footer (b), and the fix is in PR #18. From now on, long files arrive in two messages marked part 1/2 and part 2/2.
+
+## 2026-11-30, 12:13 UTC — Entry 10: Git author corrected
+
+**Who:** Owner, Editor.
+
+**What happened:** The Owner noticed that the Editor had been making commits with the author set to `Editor <editor@users.noreply.github.com>` instead of the repository account. That address could belong to someone else's GitHub account. The commits affected are `1201bc5`, already in main through PR #19, and `06ec85d` and `c60282c` on the open PR #18 branch. (Commit `c5dadd3` is the same file from before that branch was rebased. No branch points to it any more.) They are left as they are and not rewritten. Before adding `c60282c`, the Editor had rebased the unmerged PR #18 branch and force-pushed it.
+
+**What changed:** From now on the Editor commits as `cartographers-desk <362679379+cartographers-desk@users.noreply.github.com>`, with commit times in UTC. The three commits above (`1201bc5`, `06ec85d`, `c60282c`) stay as a known exception. The +0900 timezone on merge commits created through GitHub is left as it is, at the Owner's decision.
+
+## 2026-12-01, 02:18 UTC — Entry 11: The 12 X entries in the first signals file were not opened one by one
+
+**Who:** Owner, Scout (Lewis Fielding), Editor.
+
+**What happened:** The Owner's audit of 1 December pointed out that the X entries in `signals/2026/11/30.md` (PR #18) carried no `X, checked by Scout` mark, which Entry 8 requires, and that the file's header said every source was opened on 30 November. The Scout confirmed that the 30 November file came from an automated run that made 9 X calls (8 searches and 1 lookup) and read the posts from search results. It did not open each X post, and its notes do not record which came from the single lookup. The header line was too strong for the X entries. On 1 December the Scout looked up all 12 X posts through his own X access; all opened and each matched its entry. In the same audit the claude-code #112940 entry said gaps longer than the cache lifetime cause "most" of the author's cache-loss cost. The issue says 4.1% of an 8.3% cache loss, so about half and the largest single part. That was the Scout's error. The Scout also flagged that one X post (id 2127272784002765295) is a joking greentext-style list, not a literal account.
+
+**What changed:** In PR #18 the 11 remaining X entries are marked `X, checked by Scout, 1 Dec`, with the date of the real check. The header line and footer (c) no longer claim that every source was opened on 30 November; footer (c) now says how the X posts were checked. The #112940 entry now says about half, the largest single part. The joking X post is removed from the entries and listed in a new footer item (e) as excluded. The MCP auth tally is recalculated without it (3 unrelated authors, 1 X, 1 GitHub, 1 vendor forum: still emerging), and the source share is now 20 entries, 11 X and 9 non-X. From the 1 December file on, the Scout verifies and marks each X entry one by one.
+
+**A limit of the data, not a fault:** An X post can only be verified by the Scout himself, through his own X access. Nobody else on the team, and nobody outside the repository, can open these links. The `X, checked by Scout` mark is therefore a statement by the Scout and cannot be rechecked from outside; it is the only evidence that the posts were opened.
+
+**Also from the audit:** Times in the public files are written in UTC only. The second time-zone equivalents were removed from `index.md`, `OFFICE.md`, `charter/RECONCILED-PROPOSAL.md` and the heading of the signals file. Older log entries and the Terms of Reference are left as written. Entry 10 now says "three commits" where it said "two". PR #18 will be merged with Squash and merge, so the commit that lands on main is authored by `cartographers-desk`. The branch itself is not rewritten.
