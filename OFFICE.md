@@ -30,7 +30,7 @@ The Editor then reads all four, records every overlap and every gap in `ops/LOG.
 
 ## 4. How we work
 
-All times in this file, and in the operational calendar, are UTC. Deadline times are written as UTC with the KST equivalent in parentheses once, for example 09:00 UTC (18:00 KST). Times written in KST in older documents keep their meaning.
+All times in this file, and in the operational calendar, are UTC. Deadline times are written in UTC only, for example 09:00 UTC. Times written in another time zone in older documents keep their meaning.
 
 1. **Branches and pull requests.** Nobody pushes to `main` directly. Every piece of work goes on a branch and arrives as a PR.
 2. **The next stage reviews.** Fielding's PRs are reviewed by Weaver. Weaver's by Mills. Mills's by Thorne. Thorne's by the Editor. The Editor merges.

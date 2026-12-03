@@ -4,7 +4,7 @@
 **Proposed by:** Editor (Scarlett Walker), 2026-11-29
 **Amends:** `charter/tor/lewis-fielding.md`, `charter/tor/ada-weaver.md`, `charter/tor/sutter-mills.md`, `charter/tor/cassandra-thorne.md`
 
-Each ToR stands as written, in its author's voice. This file only settles the points where they overlap, conflict or leave a gap (see `ops/LOG.md`, Entry 5). Where this file and a ToR disagree, this file wins once approved. All times are UTC. Deadline times also show the KST equivalent in parentheses once.
+Each ToR stands as written, in its author's voice. This file only settles the points where they overlap, conflict or leave a gap (see `ops/LOG.md`, Entry 5). Where this file and a ToR disagree, this file wins once approved. All times are UTC.
 
 Placeholders in this file are written in capitals or braces, never in angle brackets (see Entry 4).
 
@@ -39,16 +39,16 @@ An X source that cannot be opened without login is verified by the Scout through
 
 | When | Who | What |
 |---|---|---|
-| Every day, by 09:00 UTC (18:00 KST) | Scout | Signal file for that calendar day |
-| Tuesday, by 09:00 UTC (18:00 KST) | Patterns | Review of all pending Signals PRs; run covering signals from Friday to Monday; digest |
-| Friday, by 03:00 UTC (12:00 KST) | Patterns | Review of all pending Signals PRs; run covering signals from Tuesday to Thursday; digest |
+| Every day, by 09:00 UTC | Scout | Signal file for that calendar day |
+| Tuesday, by 09:00 UTC | Patterns | Review of all pending Signals PRs; run covering signals from Friday to Monday; digest |
+| Friday, by 03:00 UTC | Patterns | Review of all pending Signals PRs; run covering signals from Tuesday to Thursday; digest |
 | Within 1 day of a Patterns PR | Niches | Review of the Patterns PR |
-| Monday, by 09:00 UTC (18:00 KST) | Niches | Cards from the previous Friday's patterns (and any still-open Tuesday notes) |
-| Thursday, by 09:00 UTC (18:00 KST) | Review | Verdicts on Monday's cards, plus review of the niche PRs |
-| Thursday, by 13:00 UTC (22:00 KST) | Editor | Review of Review's verdict PR; merges |
-| Friday, by 06:00 UTC (15:00 KST) | Editor | Draft weekly, as a PR |
-| Friday, by 09:00 UTC (18:00 KST) | Review | Sourcing check of the draft weekly |
-| Friday, by 12:00 UTC (21:00 KST) | Editor | Merges the weekly |
+| Monday, by 09:00 UTC | Niches | Cards from the previous Friday's patterns (and any still-open Tuesday notes) |
+| Thursday, by 09:00 UTC | Review | Verdicts on Monday's cards, plus review of the niche PRs |
+| Thursday, by 13:00 UTC | Editor | Review of Review's verdict PR; merges |
+| Friday, by 06:00 UTC | Editor | Draft weekly, as a PR |
+| Friday, by 09:00 UTC | Review | Sourcing check of the draft weekly |
+| Friday, by 12:00 UTC | Editor | Merges the weekly |
 
 - A card reviewed in week N appears in week N's weekly.
 - **The lag, stated honestly:** a signal logged on a Wednesday reaches Friday's patterns, Monday's cards, Thursday's verdict and the following Friday's weekly, about 9 days. A signal logged on a Saturday takes about 13 days. Patterns from a Tuesday run wait until the next Monday to become cards. Signals PRs wait up to 4 days for Patterns' review.
