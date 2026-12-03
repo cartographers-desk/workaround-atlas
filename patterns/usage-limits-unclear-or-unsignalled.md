@@ -32,7 +32,7 @@ Not counted here (related anecdote): a Codex desktop Pro user on Windows gets "S
 
 ## Observed
 
-Users report weekly or plan allowances that run out sooner than they expected, hidden concurrency caps, week-to-week inconsistency with a similar workload, a usage-limit error that does not name the limit and that comes and goes while budget remains, a dashboard whose percentage does not match the limit figure in the same response, a CLI that warns only after the limit is hit, and an undocumented 4x quota multiplier on a custom-agent path. Two of the 1 Dec posts are a wish for a clear weekly display and a workaround that offloads simpler work to a local 27B model.
+Users report weekly or plan allowances that run out sooner than they expected, week-to-week inconsistency with a similar workload, a usage-limit error that does not name the limit and that comes and goes while budget remains, a dashboard whose percentage does not match the limit figure in the same response, a CLI that warns only after the limit is hit, and an undocumented 4x quota multiplier on a custom-agent path. Two of the 1 Dec posts are a wish for a clear weekly display and a workaround that offloads simpler work to a local 27B model.
 
 ## Inferred
 
@@ -40,7 +40,7 @@ Unpredictability and poor signalling, not only the size of the cap, are what mak
 
 ## Trend
 
-new (first Patterns note; the Scout already tagged the theme as pattern on each of the two days)
+new (first Patterns note). The Scout tagged the theme as pattern on 1 Dec, and on 30 Nov as well; that 30 Nov tally included the post that later stopped opening, so 30 Nov now stands at 4 authors (emerging) and 1 Dec at 5.
 
 ## Confidence
 
@@ -50,4 +50,4 @@ pattern (9 unrelated authors, 4 source types). Two days of data only; treat the 
 
 All nine signal links above, each opened or re-opened on 1 Dec 2026. No Weaver additions.
 
-Correction, 3 Dec 2026: an earlier draft also counted an X post (a Codex user describing a quiet cap on active chats) that opened on 1 Dec but returned not found on 3 Dec, both to the Editor's check and to a fresh read by status id with the public X tools. A control post from the same file still resolved in the same call, so this is a removed post, not a tool fault. It is dropped and not counted.
+Correction, 3 Dec 2026: an earlier draft also counted an X post (a Codex user describing a quiet cap on active chats) that opened on 1 Dec but returned not found on 3 Dec, both to the Editor's check and to a fresh read by status id with the public X tools. A control post from the same file still resolved in the same call, so the 404 is not explained by a general tool failure. The cause of the 404 is unknown. The post is dropped from this note and is not counted.
