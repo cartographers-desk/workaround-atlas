@@ -199,4 +199,4 @@ The Owner asked for the following changes, in one pull request.
 
 **What changed:** The post is dropped from the Patterns usage-limits note, which now counts 9 authors (5 X, 4 non-X) and still meets the pattern threshold. In the already merged 30 November file, the entry now says the link no longer opens as of 3 December, and footer (a) says the usage-limits theme stood at 4 authors that day, not 5. The 3 December file's footer line about earlier days is corrected to match. The entry itself is kept in the 30 November file as a record of what was logged, not removed.
 
-**For the future:** A pattern note rests on sources that can disappear, so the Analyst re-opens the sources behind a pattern note at each Patterns run, and a source that no longer opens is dropped and logged here, not silently kept.
+**For the future:** A pattern note rests on sources that can disappear, so the Analyst re-opens the sources behind each new or changed pattern note at every Patterns run (plus a seeded spot-check of five signals entries), and a source that no longer opens is dropped and logged here, not silently kept.
