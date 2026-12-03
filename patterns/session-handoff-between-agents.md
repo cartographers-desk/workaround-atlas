@@ -31,7 +31,7 @@ Logged wishes and workarounds ask for, or already use, a short written hand-off:
 
 ## Inferred
 
-Switching tools at a limit is becoming normal, and neither diffs nor a passing test carry the failed attempts or the decisions of the last session. Users are writing the missing hand-off themselves. Inferred from the set. Because every source is X, this may over-represent early-adopter chatter until a non-X source appears.
+Some users say they switch tools when a limit trips, and in the logged posts neither diffs nor a passing test carry the failed attempts or the decisions of the last session. Users are writing the missing hand-off themselves. Inferred from the set. Because every source is X, this may over-represent early-adopter chatter until a non-X source appears.
 
 ## Trend
 

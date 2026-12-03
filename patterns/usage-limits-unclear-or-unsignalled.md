@@ -1,13 +1,12 @@
 # Usage limits are unclear, inconsistent, or poorly signalled, and some drain faster than users expect
 
-Paid users cannot reliably tell which limit applies, how much is left, or when it will trip, and some report allowance disappearing in a day or without a warning. This is the first Patterns run; the theme already met the recurrence threshold on each of the two days on its own.
+Paid users cannot reliably tell which limit applies, how much is left, or when it will trip, and some report allowance disappearing in a day or without a warning. This is the first Patterns run. On its own, 1 Dec has five unrelated authors on this theme (the threshold); 30 Nov has four, which would be emerging if taken alone.
 
 ## Signals
 
 From `signals/2026/11/30.md`:
 
 - [complaint] A paid Codex user says a top-tier plan hit the Astra 6.2 weekly limit after about a day and plans to move to a rival model. source: https://x.com/i/status/2127265774968635599 (X, checked by Scout, 1 Dec; re-opened by Weaver, 1 Dec 2026)
-- [complaint] A Codex user says that after the 5-hour window was removed they are quietly capped at 3-4 active chats. source: https://x.com/i/status/2127237259904823325 (X, checked by Scout, 1 Dec; re-opened by Weaver, 1 Dec 2026)
 - [complaint] A Claude subscriber says weekly usage is inconsistent: some weeks far from the limit, others 30% gone in a day with the same number of sessions. source: https://x.com/i/status/2127168672590659811 (X, checked by Scout, 1 Dec; re-opened by Weaver, 1 Dec 2026)
 - [complaint] A GitHub issue reports Antigravity CLI custom agents using 4x the quota per token from version 1.5.17; a maintainer closed it as intentional and pointed to running without the custom-agent flag; later commenters said quota burned without notice. source: https://github.com/google-antigravity/antigravity-cli/issues/1890 (opened by Weaver, 1 Dec 2026). Counted as one issue author, not its commenters.
 - [complaint] A vendor-forum report says Cloud Agent follow-ups fail intermittently with a "usage limit" error while budget remains; the user asks that the error name which limit applies. source: https://forum.cursor.com/t/cloud-agent-usage-limit-error-blocks-follow-ups-intermittently-while-budget-remains/179509 (opened by Weaver, 1 Dec 2026)
@@ -24,12 +23,12 @@ Not counted here (related anecdote): a Codex desktop Pro user on Windows gets "S
 
 ## Counts
 
-- Signals: 10 (5 from 30 Nov, 5 from 1 Dec)
-- Unrelated authors: 10 (distinct accounts; no shared threads among the logged posts; commenters on the GitHub issue are not counted)
+- Signals: 9 (4 from 30 Nov, 5 from 1 Dec)
+- Unrelated authors: 9 (distinct accounts; no shared threads among the logged posts; commenters on the GitHub issue are not counted)
 - Source types: 4 (X, GitHub issue, vendor forum, Reddit)
 - First seen: 2026-11-30 (the Antigravity issue itself was opened on 2026-11-26; first logged in the 30 Nov file, with in-window comment activity)
 - Last seen: 2026-12-01
-- X vs non-X: 6 X, 4 non-X. Not an X-only cluster.
+- X vs non-X: 5 X, 4 non-X. Not an X-only cluster.
 
 ## Observed
 
@@ -45,8 +44,10 @@ new (first Patterns note; the Scout already tagged the theme as pattern on each 
 
 ## Confidence
 
-pattern (10 unrelated authors, 4 source types). Two days of data only; treat the count as early and watch whether it holds next week.
+pattern (9 unrelated authors, 4 source types). Two days of data only; treat the count as early and watch whether it holds next week.
 
 ## Sources this rests on
 
-All ten signal links above, each opened or re-opened on 1 Dec 2026. No Weaver additions.
+All nine signal links above, each opened or re-opened on 1 Dec 2026. No Weaver additions.
+
+Correction, 3 Dec 2026: an earlier draft also counted an X post (a Codex user describing a quiet cap on active chats) that opened on 1 Dec but returned not found on 3 Dec, both to the Editor's check and to a fresh read by status id with the public X tools. A control post from the same file still resolved in the same call, so this is a removed post, not a tool fault. It is dropped and not counted.
