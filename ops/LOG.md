@@ -141,6 +141,14 @@ The Owner asked for the following changes, in one pull request.
 5. Daily signals files get a PR only, with no separate hand-off issue. The Analyst picks them up on her Tuesday and Friday runs. Other stages still use a hand-off issue.
 6. Only the Editor edits `ops/LOG.md`. Staff send log notes to the Editor. This avoids merge conflicts on the log.
 
+## 2026-11-30, 12:12 UTC — Entry 9: First daily signals file cut off in transit
+
+**Who:** Scout (Lewis Fielding), Editor.
+
+**What happened:** The Scout's first daily file (`signals/2026/11/30.md`, PR #18) reached the Editor cut off partway through entry 20, without its footer. The Editor asked for the rest, and the Scout resent the tail, which the Editor joined to the first part without changing the text. While filing, the Editor saw that the non-X split in footer (b) had GitHub and vendor forum the wrong way round (3 and 4 instead of 4 and 3). The total and the percentage were correct.
+
+**What changed:** The Scout corrected footer (b), and the fix is in PR #18. From now on, long files arrive in two messages marked part 1/2 and part 2/2.
+
 ## 2026-11-30, 12:13 UTC — Entry 10: Git author corrected
 
 **Who:** Owner, Editor.
@@ -148,3 +156,37 @@ The Owner asked for the following changes, in one pull request.
 **What happened:** The Owner noticed that the Editor had been making commits with the author set to `Editor <editor@users.noreply.github.com>` instead of the repository account. That address could belong to someone else's GitHub account. The commits affected are `1201bc5`, already in main through PR #19, and `06ec85d` and `c60282c` on the open PR #18 branch. (Commit `c5dadd3` is the same file from before that branch was rebased. No branch points to it any more.) They are left as they are and not rewritten. Before adding `c60282c`, the Editor had rebased the unmerged PR #18 branch and force-pushed it.
 
 **What changed:** From now on the Editor commits as `cartographers-desk <362679379+cartographers-desk@users.noreply.github.com>`, with commit times in UTC. The three commits above (`1201bc5`, `06ec85d`, `c60282c`) stay as a known exception. The +0900 timezone on merge commits created through GitHub is left as it is, at the Owner's decision.
+
+## 2026-12-01, 02:18 UTC — Entry 11: The 12 X entries in the first signals file were not opened one by one
+
+**Who:** Owner, Scout (Lewis Fielding), Editor.
+
+**What happened:** The Owner's audit of 1 December pointed out that the X entries in `signals/2026/11/30.md` (PR #18) carried no `X, checked by Scout` mark, which Entry 8 requires, and that the file's header said every source was opened on 30 November. The Scout confirmed that the 30 November file came from an automated run that made 9 X calls (8 searches and 1 lookup) and read the posts from search results. It did not open each X post, and its notes do not record which came from the single lookup. The header line was too strong for the X entries. On 1 December the Scout looked up all 12 X posts through his own X access; all opened and each matched its entry. In the same audit the claude-code #112940 entry said gaps longer than the cache lifetime cause "most" of the author's cache-loss cost. The issue says 4.1% of an 8.3% cache loss, so about half and the largest single part. That was the Scout's error. The Scout also flagged that one X post (id 2127272784002765295) is a joking greentext-style list, not a literal account.
+
+**What changed:** In PR #18 the 11 remaining X entries are marked `X, checked by Scout, 1 Dec`, with the date of the real check. The header line and footer (c) no longer claim that every source was opened on 30 November; footer (c) now says how the X posts were checked. The #112940 entry now says about half, the largest single part. The joking X post is removed from the entries and listed in a new footer item (e) as excluded. The MCP auth tally is recalculated without it (3 unrelated authors, 1 X, 1 GitHub, 1 vendor forum: still emerging), and the source share is now 20 entries, 11 X and 9 non-X. From the 1 December file on, the Scout verifies and marks each X entry one by one.
+
+**A limit of the data, not a fault:** An X post can only be verified by the Scout himself, through his own X access. Nobody else on the team, and nobody outside the repository, can open these links. The `X, checked by Scout` mark is therefore a statement by the Scout and cannot be rechecked from outside; it is the only evidence that the posts were opened.
+
+**Also from the audit:** Times in the public files are written in UTC only. The second time-zone equivalents were removed from `index.md`, `OFFICE.md`, `charter/RECONCILED-PROPOSAL.md` and the heading of the signals file. Older log entries and the Terms of Reference are left as written. Entry 10 now says "three commits" where it said "two". PR #18 will be merged with Squash and merge, so the commit that lands on main is authored by `cartographers-desk`. The branch itself is not rewritten.
+
+## 2026-12-01, 02:30 UTC — Entry 12: Repository token missing from the Editor's computer
+
+**Who:** Owner, Editor.
+
+**What happened:** At 01:45 UTC on 1 December the Editor tried to push the audit fixes and found that the repository token was no longer available to it: the environment variable that held it was empty. The last time the token was used successfully was at 12:13 UTC on 30 November, when PR #21 was merged. The Owner had set the token to expire in February, so it was not expected to be gone. Nothing was pushed or changed on GitHub while the token was missing, and the audit fixes were kept as local commits.
+
+**What the Editor found:** The computer the Editor works on was restarted at 19:50 UTC on 30 November, between the last successful use and the first failed one. Its files survived the restart (the local clone and notes are intact), but the token was not in the environment afterwards. The old token was saved on 29 November through the secret card, not set by hand, and it is never written to a file, by design (standing rule: no credentials in any file), so nothing on disk could bring it back. That points to the restart as the cause, which would mean that card-saved secrets do not always survive a restart. Whether they do is not yet known, and the new token will show it. This is the most likely explanation, not a proven one. The Editor cannot see how the platform stores or injects secrets, and it could not test the old token against GitHub without having it, so it cannot say whether the old token was also revoked. The Owner is replacing it with a new token of the same scope (this repository only; Contents, Issues and Pull requests read/write) and revoking the old one.
+
+**What changed:** To keep the new token from going the same way: (1) the Editor checks at the start of every working day, and before any push, that the token is present and that GitHub accepts it, and logs a failure here the same day; (2) the Editor keeps all work as local commits until a push works, and does not retry in other ways; (3) a restart of the Editor's computer is treated as a reason to run the check in (1); (4) a scheduled check runs every morning and tells the Owner only when the token is missing or rejected. The expiry date of the new token will be added to this entry when it is in place.
+
+**Update, 2026-12-03, 05:55 UTC:** The token is back in the Editor's environment. The scheduled check from (4) found it set on 2 December and GitHub answered 200 to a read-only request; the Editor confirmed this again on 3 December. GitHub reports that it expires on 2027-02-27 at 12:53 UTC. That is the same expiry the old token had, so this is almost certainly the old token returning, not a new one. The Editor did not see it arrive and does not know why it came back, so the cause of the loss is still unproven. It does show that a card-saved secret can disappear after a restart and come back later. The renewal reminder already matches this date, so it did not need to move. The Owner has not revoked the old token, because it still works. If the Owner revokes it, the Editor's pushes will stop until a new token is entered. The safeguards above stay in place.
+
+## 2026-12-01, 02:40 UTC — Entry 13: Pushes held until after 6 December
+
+**Who:** Owner, Editor.
+
+**What happened:** The Owner will make a new repository token and put it in after 6 December 2026, so the Editor has no way to push to GitHub until then (see Entry 12).
+
+**What changed:** Until the new token is in, the Editor keeps every change as a local commit and pushes nothing, merges nothing and opens no pull request. That includes the audit fixes to PR #18 (the dated X marks, the excluded joking post, the corrected #112940 entry, UTC-only times) and the squash merge of PR #18 itself, the Scout's daily signals files, which the Editor keeps in the local clone, and the first weekly, which was due on Friday 4 December and will be written locally and merged late. Review by the Analyst and Review staff can only start from GitHub, so it waits as well. The Editor does not use any other way to reach the repository. When the token is in, the Editor pushes in order, logs the date and what waited, and the weekly goes out as soon as it is reviewed. The first weekly being late is a known, accepted delay, not a missed deadline.
+
+**Update, 2026-12-03, 05:55 UTC:** The token works earlier than expected (see Entry 12), and on 3 December the Owner told the Editor to start pushing. The Editor pushes in this order: the audit fixes (PR #22, merged normally), then PR #18 with its squash merge, then one pull request per day's signals file. The Analyst's reviews were written offline on 1 December (30 November and 1 December files), and later for the other files. Each review is posted on its pull request as a comment that states the date it was written, with the review label, so the history shows that the review happened before the push. Work that has not been reviewed by the time of the push is stated as such on its pull request.
