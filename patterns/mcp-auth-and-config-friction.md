@@ -17,31 +17,39 @@ From `signals/2026/12/01.md`:
 - [complaint] An X user says removing an MCP server does not revoke its token, that the auth spec does not mention revocation, and that they advise assuming a disconnected server stays signed in. source: https://x.com/i/status/2127399395926659517 (X, checked by Scout, 1 Dec; re-opened by Weaver, 1 Dec 2026)
 - [complaint] A Codex/ChatGPT desktop user on Windows reports that the option to add another OAuth connection to an installed MCP plugin disappeared after a settings change. source: https://github.com/openai/codex/issues/64913 (opened by Weaver, 1 Dec 2026)
 
+From `signals/2026/12/03.md`:
+
+- [wish] An X user says each coding CLI keeps its own config, MCP servers and permissions, and wants one registry to tick which agents get what. source: https://x.com/i/status/2128282259556016603 (X, checked by Scout, 3 Dec; re-opened by Weaver, 3 Dec 2026)
+- [workaround] An X user says MCP servers defined in one tool's config file are not passed to its Gemini delegates, so their agent registered the server through another tool instead. source: https://x.com/i/status/2128347684167933984 (X, checked by Scout, 3 Dec; re-opened by Weaver, 3 Dec 2026)
+
+Not counted here (anecdotes, 3 Dec): a Reddit user who built a custom MCP server on a home server to reach iCloud mail and calendar because a hosted assistant could not connect (a connector gap, not auth or config wiring; https://www.reddit.com/r/ClaudeAI/comments/1ybjmk6/), and an X test showing long MCP tool descriptions silently cut short (https://x.com/i/status/2128140894909898920).
+
 ## Counts
 
-- Signals: 7
-- Unrelated authors: 7 (all distinct; the shared-gateway post is a reply to an open "what are you building" prompt, not to another logged signal)
+- Signals: 9
+- Types: 6 complaint, 2 workaround, 1 wish
+- Unrelated authors: 9 (all distinct; no shared threads)
 - Source types: 3 (X, GitHub issue, vendor forum)
 - First seen: 2026-11-30
-- Last seen: 2026-12-01
-- X vs non-X: 4 X, 3 non-X.
+- Last seen: 2026-12-03
+- X vs non-X: 6 X, 3 non-X.
 
 ## Observed
 
-Reported problems include per-agent sign-in chores, daily re-auth, tokens that survive disconnect, a missing UI control for adding a second OAuth account, env/header expansion that silently truncates values containing `$`, and an OAuth callback that left a full second desktop instance running. One logged workaround is a user-built shared gateway with fewer, scoped tools.
+Earlier: per-agent sign-in chores, daily re-auth, tokens that survive disconnect, a missing control for a second OAuth account, env and header expansion that cuts values containing a dollar sign, an OAuth callback that left a second desktop instance running, and a user-built shared gateway. New on 3 Dec: per-client config, MCP servers and permissions that must be set up again in each tool, and MCP config not inherited by sub-agents. No new sign-in or re-auth signals appeared on 2-3 Dec.
 
 ## Inferred
 
-MCP is being used across several clients, and the auth and secret-wiring layer is not keeping up with that. Users respond by consolidating tools themselves or by treating disconnect as incomplete. Inferred; not a vendor admission in these sources.
+MCP is used across several clients, and neither the auth layer nor the config layer travels between them. Users consolidate by hand or register servers by roundabout routes. Inferred; no vendor admission in these sources.
 
 ## Trend
 
-new (first Patterns note; already emerging on each day, and pattern only when the two days are taken together)
+steady (the sign-in side was quiet on 2-3 Dec; the config-across-clients side grew).
 
 ## Confidence
 
-pattern (7 unrelated authors, 3 source types). Early: two calendar days only. The env-expansion issue is config rather than a sign-in flow; it is kept here because it is credential wiring into MCP, as in the 30 Nov footer. If the next run is all sign-in and no config, consider splitting it out.
+pattern (9 unrelated authors, 3 source types). If the next runs bring only config signals, consider splitting a config-across-clients note out under a new slug. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is not yet written into OFFICE.md.
 
 ## Sources this rests on
 
-All seven signal links above, each opened or re-opened on 1 Dec 2026. No Weaver additions.
+All nine signal links above, opened or re-opened on 3 Dec 2026 (six X posts re-read by status id, all returned; two GitHub issues and one forum topic opened). No Weaver additions.

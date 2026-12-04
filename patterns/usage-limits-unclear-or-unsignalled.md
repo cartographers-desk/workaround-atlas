@@ -1,6 +1,6 @@
 # Usage limits are unclear, inconsistent, or poorly signalled, and some drain faster than users expect
 
-Paid users cannot reliably tell which limit applies, how much is left, or when it will trip, and some report allowance disappearing in a day or without a warning. This is the first Patterns run. On its own, 1 Dec has five unrelated authors on this theme (the threshold); 30 Nov has four, which would be emerging if taken alone.
+Paid users cannot reliably tell which limit applies, how much is left, or when it will trip, and some report allowance disappearing in a day or without a warning. Updated 3 Dec 2026 with the 2 and 3 Dec files. Per day: 4 unrelated authors on 30 Nov, 5 on 1 Dec, 5 on 2 Dec, 7 on 3 Dec.
 
 ## Signals
 
@@ -21,33 +21,54 @@ From `signals/2026/12/01.md`:
 
 Not counted here (related anecdote): a Codex desktop Pro user on Windows gets "Selected model is at capacity" with quota left and a "Reconnecting 3/5" loop (https://github.com/openai/codex/issues/64921). That is a capacity error, not a plan-limit signal, as the 1 Dec footer already says.
 
+From `signals/2026/12/02.md`:
+
+- [complaint] An X user asks how their weekly Claude limit can already be used up on a Tuesday. source: https://x.com/i/status/2127880783377641786 (X, checked by Scout, 2 Dec; re-opened by Weaver, 3 Dec 2026)
+- [wish] An X user wants an estimate up front of whether a long job will fit in the remaining allowance, and a way to resume after a reset. source: https://x.com/i/status/2127785563344310331 (X, checked by Scout, 2 Dec; re-opened by Weaver, 3 Dec 2026)
+- [complaint] A GitHub issue reports the 5-hour limit shown as fully used after more than 12 hours without activity. source: https://github.com/anthropics/claude-code/issues/113318 (opened by Weaver, 3 Dec 2026)
+- [attempt] A Max-plan user measured one 5-hour window from local session logs (about 159M cache-read tokens across 4 sessions and their subagents) to explain months of early exhaustion. source: https://github.com/anthropics/claude-code/issues/113339 (opened by Weaver, 3 Dec 2026)
+- [complaint] A Reddit user says subagents spawned without a model setting started 181 copies on the expensive model, each with forked context, and drained a weekly allowance overnight. source: https://www.reddit.com/r/codex/comments/1yalcqm/ (opened by Weaver in a browser, 3 Dec 2026)
+
+From `signals/2026/12/03.md`:
+
+- [workaround] An X developer built a tool that waits for the limit reset and resumes the same coding session overnight (the author is announcing their own tool). source: https://x.com/i/status/2128121817252626848 (X, checked by Scout, 3 Dec; re-opened by Weaver, 3 Dec 2026)
+- [wish] An X user wants to throttle one of several parallel sessions near the limit so that a more important one can finish. source: https://x.com/i/status/2128036598516273324 (X, checked by Scout, 3 Dec; re-opened by Weaver, 3 Dec 2026)
+- [complaint] An X user on a $100 Max plan says they are about to hit the weekly limit early for the second week running. source: https://x.com/i/status/2128183768473063815 (X, checked by Scout, 3 Dec; re-opened by Weaver, 3 Dec 2026)
+- [workaround] An X user built a terminal dashboard to watch Claude and Codex limits in one place. source: https://x.com/i/status/2128256534253625467 (X, checked by Scout, 3 Dec; re-opened by Weaver, 3 Dec 2026)
+- [complaint] A GitHub issue says a stale "usage limit reached" display led the author to spend two limit resets with almost the whole limit unused. source: https://github.com/anthropics/claude-code/issues/113689 (opened by Weaver, 3 Dec 2026)
+- [complaint] A GitHub issue says weekly usage jumped from 13% to 70% after a plan upgrade carried over old usage, and that there are no per-session logs to check it against. source: https://github.com/anthropics/claude-code/issues/113673 (opened by Weaver, 3 Dec 2026)
+- [complaint] A Reddit user says one short planning prompt (2.3M tokens) took 35% of a monthly legacy plan; joking in tone, figures read as literal. source: https://www.reddit.com/r/CursorAI/comments/1yazv7z/ (opened by Weaver in a browser, 3 Dec 2026)
+
+Not counted here: capacity waits and "at capacity" errors (2 Dec Reddit and GitHub, 3 Dec X; quota left is stated in the two GitHub issues only). Those now have their own note, [capacity-errors-hidden-from-paid-users](capacity-errors-hidden-from-paid-users.md).
+
 ## Counts
 
-- Signals: 9 (4 from 30 Nov, 5 from 1 Dec)
-- Unrelated authors: 9 (distinct accounts; no shared threads among the logged posts; commenters on the GitHub issue are not counted)
+- Signals: 21 (4 from 30 Nov, 5 from 1 Dec, 5 from 2 Dec, 7 from 3 Dec)
+- Types: 14 complaint, 3 wish, 3 workaround, 1 attempt
+- Unrelated authors: 21 (all 11 X posts are from distinct accounts, checked by author id on 3 Dec; GitHub, forum and Reddit authors all distinct; issue commenters not counted)
 - Source types: 4 (X, GitHub issue, vendor forum, Reddit)
-- First seen: 2026-11-30 (the Antigravity issue itself was opened on 2026-11-26; first logged in the 30 Nov file, with in-window comment activity)
-- Last seen: 2026-12-01
-- X vs non-X: 5 X, 4 non-X. Not an X-only cluster.
+- First seen: 2026-11-30 (the Antigravity issue itself was opened on 2026-11-26)
+- Last seen: 2026-12-03
+- X vs non-X: 11 X, 10 non-X (5 GitHub, 4 Reddit, 1 forum). Not an X-only cluster.
 
 ## Observed
 
-Users report weekly or plan allowances that run out sooner than they expected, week-to-week inconsistency with a similar workload, a usage-limit error that does not name the limit and that comes and goes while budget remains, a dashboard whose percentage does not match the limit figure in the same response, a CLI that warns only after the limit is hit, and an undocumented 4x quota multiplier on a custom-agent path. Two of the 1 Dec posts are a wish for a clear weekly display and a workaround that offloads simpler work to a local 27B model.
+Earlier signals: allowances that run out sooner than expected, week-to-week inconsistency, a limit error that does not name the limit, a dashboard percentage that does not match its own limit figure, a CLI that warns only after the limit is hit, and an undocumented 4x multiplier. New on 2-3 Dec, as users report it: weekly limits gone early in the week, two weeks running for one user; a meter showing exhaustion after a long idle spell, and one showing two contradictory states, which cost a user two resets; one user's account of a plan upgrade carrying old usage over, with no per-session record to check; one user's account of subagent defaults multiplying spend overnight. Users now report building things: a log audit of one 5-hour window, a reset-and-resume tool, a terminal dashboard. Wishes ask for forecasting and per-session throttling, not just more quota.
 
 ## Inferred
 
-Unpredictability and poor signalling, not only the size of the cap, are what make planning and tool-switching hard. Heavy users respond by reading raw API responses, comparing indicators across tools, or splitting work onto a local model. This reading is inferred from the set, not stated as a single shared claim in any one source.
+Unpredictability and poor signalling, more than the size of the cap, are what users fight. The response is moving from complaint to self-built tooling (audits, dashboards, resume tools), which suggests demand for metering visibility and scheduling around resets. Caution: two of the three workarounds come from people announcing their own tools, so builders are over-represented. Inferred from the set, not stated as one shared claim in any source.
 
 ## Trend
 
-new (first Patterns note). The Scout tagged the theme as pattern on 1 Dec, and on 30 Nov as well; that 30 Nov tally included the post that later stopped opening, so 30 Nov now stands at 4 authors (emerging) and 1 Dec at 5.
+rising, modestly (4, 5, 5 and 7 unrelated authors per day from 30 Nov to 3 Dec; four days of data).
 
 ## Confidence
 
-pattern (9 unrelated authors, 4 source types). Two days of data only; treat the count as early and watch whether it holds next week.
+pattern (21 unrelated authors, 4 source types). The strongest note in the atlas so far. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is not yet written into OFFICE.md.
 
 ## Sources this rests on
 
-All nine signal links above, each opened or re-opened on 1 Dec 2026. No Weaver additions.
+All 21 signal links above, opened or re-opened on 3 Dec 2026: the 11 X posts re-read by status id with the public X tools (all returned), the 5 GitHub issues and the forum topic opened directly, the 4 Reddit posts opened read-only in a browser because Reddit refuses direct fetches. All matched their paraphrases. No Weaver additions.
 
-Correction, 3 Dec 2026: an earlier draft also counted an X post (a Codex user describing a quiet cap on active chats) that opened on 1 Dec but returned not found on 3 Dec, both to the Editor's check and to a fresh read by status id with the public X tools. A control post from the same file still resolved in the same call, so the 404 is not explained by a general tool failure. The cause of the 404 is unknown. The post is dropped from this note and is not counted.
+Correction, 3 Dec 2026: an earlier draft also counted an X post (a Codex user describing a quiet cap on active chats) that opened on 1 Dec but returned not found on 3 Dec, both to the Editor's check and to a fresh read by status id with the public X tools. A control post from the same file still resolved in the same call, so the 404 is not explained by a general tool failure. The cause of the 404 is unknown. The post is dropped from this note and is not counted. It still did not return at the Friday 4 Dec run.
