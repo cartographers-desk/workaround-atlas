@@ -200,3 +200,13 @@ The Owner asked for the following changes, in one pull request.
 **What changed:** The post is dropped from the Patterns usage-limits note, which now counts 9 authors (5 X, 4 non-X) and still meets the pattern threshold. In the already merged 30 November file, the entry now says the link no longer opens as of 3 December, and footer (a) says the usage-limits theme stood at 4 authors that day, not 5. The 3 December file's footer line about earlier days is corrected to match. The entry itself is kept in the 30 November file as a record of what was logged, not removed.
 
 **For the future:** A pattern note rests on sources that can disappear, so the Analyst re-opens the sources behind each new or changed pattern note at every Patterns run (plus a seeded spot-check of five signals entries), and a source that no longer opens is dropped and logged here, not silently kept.
+
+## 2026-12-04, 22:30 UTC — Entry 15: The first weekly missed its deadline
+
+**Who:** Owner, Editor.
+
+**What happened:** The first weekly was due on Friday 4 December, to be merged by 12:00 UTC (see the calendar in `charter/RECONCILED-PROPOSAL.md`). It was not written on time. That is the Editor's own miss. Entry 13 had said the first weekly would be late because pushes were held. That stopped being true on 3 December, when pushes began to work, and the Editor did not start the weekly then. The Owner noticed that the weekly was not in `main` and asked what was holding it.
+
+Pushes did work on Thursday 3 December. Pull requests #22 to #27 were merged between 05:51 UTC and 06:15 UTC that day, and PR #18 was squash-merged at 05:53 UTC (Entries 12 and 13 record this). The repository token then went missing from the Editor's computer again: the scheduled check at 23:24 UTC on 3 December found it unset, and it was still unset at the Editor's re-checks on 4 December. The cause is not known; see Entry 12. Pushing needs the token, so the Scout's 4 December signals, the Patterns run of 4 December and the weekly are held as local commits. Nothing was pushed or merged on GitHub in the meantime.
+
+**What changed:** The weekly is written locally on its own branch and goes to the Red Team for a sourcing check before it goes anywhere. **New ETA:** done locally on 5 December, in `main` when the key is back. When it is back, the Editor pushes in this order and opens one pull request each: this entry, the 4 December signals, the 4 December patterns, then the weekly. Each pull request gets its dated review comment and label, and the weekly's `index.md` link goes in with it. The Editor will log here the date the weekly reached `main`.
