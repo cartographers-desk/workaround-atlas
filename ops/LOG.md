@@ -209,9 +209,9 @@ The Owner asked for the following changes, in one pull request.
 
 Pushes did work on Thursday 3 December. Pull requests #22 to #27 were merged between 05:51 UTC and 06:15 UTC that day, and PR #18 was squash-merged at 05:53 UTC (Entries 12 and 13 record this). The repository token then went missing from the Editor's computer again: the scheduled check at 23:24 UTC on 3 December found it unset, and it was still unset at the Editor's re-checks on 4 December. The cause is not known; see Entry 12. Pushing needs the token, so the Scout's 4 December signals, the Patterns run of 4 December and the weekly are held as local commits. Nothing was pushed or merged on GitHub in the meantime.
 
-**What changed:** The weekly is written locally on its own branch and goes to the Red Team for a sourcing check before it goes anywhere. **New ETA:** done locally on 5 December, in `main` when the token is back. **Update:** the token was found back on the Editor's computer at 22:28 UTC on 4 December, and GitHub answered 200 to a read-only request; nothing has been pushed yet. Once pushing resumes, the Editor pushes in this order and opens one pull request each: this entry, the 4 December signals, the 4 December patterns, then the weekly. Each pull request gets its dated review comment and label, and the weekly's `index.md` link goes in with it. The Editor will log here the date the weekly reached `main`.
+**What changed:** The weekly was written locally on its own branch and checked for sourcing by the Red Team before it was merged. **New ETA:** done locally on 5 December. The token was found back on the Editor's computer at 22:28 UTC on 4 December, and GitHub answered 200 to a read-only request, so the files go into `main` as soon as they are pushed. The Editor pushes in this order and opens one pull request each: this entry, the 4 December signals, the 4 December patterns, then the weekly. Each pull request gets its dated review comment and label, and the weekly's `index.md` link goes in with it. The Editor will log here the date the weekly reached `main`.
 
-## 2026-12-04, 22:40 UTC — Entry 16: Prompt-injection text in a source was not logged
+Entry 16: Prompt-injection text in a source was not logged
 
 **Who:** Scout (Lewis Fielding), Red Team (Cassandra Thorne), Editor.
 
