@@ -211,7 +211,9 @@ Pushes did work on Thursday 3 December. Pull requests #22 to #27 were merged bet
 
 **What changed:** The weekly was written locally on its own branch and checked for sourcing by the Red Team before it was merged. **New ETA:** done locally on 5 December. The token was found back on the Editor's computer at 22:28 UTC on 4 December, and GitHub answered 200 to a read-only request, so the files go into `main` as soon as they are pushed. The Editor pushes in this order and opens one pull request each: this entry, the 4 December signals, the 4 December patterns, then the weekly. Each pull request gets its dated review comment and label, and the weekly's `index.md` link goes in with it. The Editor will log here the date the weekly reached `main`.
 
-Entry 16: Prompt-injection text in a source was not logged
+**Update, 2026-12-05, 01:42 UTC:** the weekly reached `main` at 00:51 UTC on 5 December (PR #31).
+
+## 2026-12-04, 22:40 UTC — Entry 16: Prompt-injection text in a source was not logged
 
 **Who:** Scout (Lewis Fielding), Red Team (Cassandra Thorne), Editor.
 
