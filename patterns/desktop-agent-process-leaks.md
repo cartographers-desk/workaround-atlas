@@ -9,31 +9,39 @@ From `signals/2026/11/30.md`:
 - [complaint] After OAuth sign-in to a remote MCP server, an orphaned second Cursor instance kept running for about four days at roughly 150% CPU until the user killed it. source: https://forum.cursor.com/t/mcp-oauth-leaves-full-cursor-instance-on-oauth-return-burning-150-cpu-for-days/179536 (opened by Weaver, 1 Dec 2026). Also counted under mcp-auth-and-config-friction.
 - [workaround] A Reddit user says Cursor 3.32 starts a local worker for every repo they have opened (about 30, 7-8 GB of RAM), the UI toggle cannot be switched off, and setting an environment variable stopped the workers. source: https://www.reddit.com/r/cursor/comments/1y8q3l1/cursor_memory_consumption_due_to_enable_my/ (opened by Weaver, 1 Dec 2026)
 
+From `signals/2026/12/03.md`:
+
+- [complaint] A forum user says that since the 1 Dec update the app starts one agent worker for each of their 94 known workspaces at launch, filling RAM and swap within seconds, and the workers keep running after a force quit. A second user in the thread reports the same; not counted (same thread). source: https://forum.cursor.com/t/179873 (opened by Weaver, 3 Dec 2026)
+- [workaround] A forum user says background workers, each starting every MCP server, stay resident for every project in the sidebar and keep the CPU at 75-80°C; staff confirmed the cause, and removing old projects from the sidebar lowered the temperature. source: https://forum.cursor.com/t/179811 (opened by Weaver, 3 Dec 2026)
+
+Both 3 Dec signals are also listed under [editor-migration-update-breakage](editor-migration-update-breakage.md), as the OAuth item is also listed under MCP auth.
+
 ## Counts
 
-- Signals: 2
-- Unrelated authors: 2
+- Signals: 4
+- Types: 2 complaint, 2 workaround
+- Unrelated authors: 4
 - Source types: 2 (vendor forum, Reddit)
 - First seen: 2026-11-30
-- Last seen: 2026-11-30
-- X vs non-X: 0 X, 2 non-X.
+- Last seen: 2026-12-03
+- X vs non-X: 0 X, 4 non-X.
 
 ## Observed
 
-One report is a leftover full desktop instance from an MCP OAuth callback, visible in the process list and stopped by killing that process. The other is a per-repo local worker that the in-app toggle could not disable, stopped by an environment variable the user found for themselves. Both are on the same desktop product, in the same day's file.
+A leftover desktop instance after an MCP OAuth callback; a per-repo worker that the in-app toggle could not switch off, stopped by an environment variable; and on 3 Dec, one worker per known workspace filling RAM at launch and surviving a force quit, and resident workers keeping a laptop hot until the user pruned the sidebar. All four are on the same desktop product.
 
 ## Inferred
 
-Users fall back to undocumented or out-of-band switches when a setting in the app does not work. Inferred. Two authors, one product, one day: this stays emerging, not a cross-tool pattern.
+The per-workspace worker design scales badly for people with many projects, and the fixes users have are manual: kill the process, set an undocumented variable, or prune projects. Inferred. One product, so this is not a cross-tool pattern.
 
 ## Trend
 
-new (no follow-up in the 1 Dec file)
+no clear trend (2 authors on 30 Nov, none on 1-2 Dec, 2 on 3 Dec after the update).
 
 ## Confidence
 
-emerging (2 unrelated authors, 2 source types, one product)
+emerging (4 unrelated authors, 2 source types, one product).
 
 ## Sources this rests on
 
-The two links above, opened on 1 Dec 2026. No Weaver additions.
+The four links above, opened on 3 Dec 2026 (the 30 Nov Reddit post read-only in a browser). No Weaver additions.
