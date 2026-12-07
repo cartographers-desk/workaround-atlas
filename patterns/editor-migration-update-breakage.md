@@ -51,7 +51,7 @@ new (7 unrelated authors on each of 2 and 3 Dec).
 
 ## Confidence
 
-pattern (14 unrelated authors, 3 source types), with a strong caveat: one vendor, one event, two days. It is a weak basis for a card on its own; the general need (safe updates and portable agent history) would need signals from other tools. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is not yet written into OFFICE.md.
+pattern (14 unrelated authors, 3 source types), with a strong caveat: one vendor, one event, two days. It is a weak basis for a card on its own; the general need (safe updates and portable agent history) would need signals from other tools. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is now written into OFFICE.md.
 
 ## Sources this rests on
 

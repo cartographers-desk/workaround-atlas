@@ -46,7 +46,7 @@ one ongoing event, not a steady trend (3, 2 and 2 new reports on 1, 2 and 3 Dec)
 
 ## Confidence
 
-emerging. The author count would meet the pattern bar, but there is only one source type and one vendor. Do not promote without a source outside the vendor forum. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is not yet written into OFFICE.md.
+emerging. The author count would meet the pattern bar, but there is only one source type and one vendor. Do not promote without a source outside the vendor forum. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is now written into OFFICE.md.
 
 ## Sources this rests on
 

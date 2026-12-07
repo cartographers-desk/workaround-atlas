@@ -48,7 +48,7 @@ steady (the sign-in side was quiet on 2-3 Dec; the config-across-clients side gr
 
 ## Confidence
 
-pattern (9 unrelated authors, 3 source types). If the next runs bring only config signals, consider splitting a config-across-clients note out under a new slug. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is not yet written into OFFICE.md.
+pattern (9 unrelated authors, 3 source types). If the next runs bring only config signals, consider splitting a config-across-clients note out under a new slug. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is now written into OFFICE.md.
 
 ## Sources this rests on
 
