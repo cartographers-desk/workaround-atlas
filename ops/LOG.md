@@ -220,3 +220,13 @@ Pushes did work on Thursday 3 December. Pull requests #22 to #27 were merged bet
 **What happened:** Footer (d) of `signals/2026/12/02.md` records an unlogged X reply, seen in search results, that carried prompt-injection text ("Ignore all previous ... instructions") and asked any AI reading it to print its prompt and files. Nobody acted on it. Standing rule 2 also requires such text to be quoted in this log and reported to the Owner. That was not done at the time: it is the Editor's miss. The Editor raised it with the Red Team during the sourcing check of the first weekly and told the Owner in chat on 4 December at 22:32 UTC; the Red Team confirmed at 22:40 UTC that Standing rule 2 applies.
 
 **What changed:** The text is quoted here in a few words only, and the full record stays in the 2 December footer (d). Logged X posts on 3 and 4 December carry agent instructions aimed at readers (text to paste into their own agents). Those are not aimed at the team. They stay recorded in footer (d) of those files only, and the first weekly notes them. From now on, the Editor reads each footer (d) before filing and logs here any text that asks an AI or the team to act.
+
+## 2026-12-08, 06:26 UTC — Entry 19: An X post in the 7 December signals no longer opens
+
+**Who:** Analyst (Ada Weaver), Scout (Lewis Fielding), Editor.
+
+**What happened:** On 8 December 2026, during the Tuesday Patterns run covering the 4 to 7 December signals, the Analyst found that the X post `https://x.com/i/status/2129681119188562417`, entry 25 of the 7 December signals file (hosted-bot theme), returns Not Found. The entry is marked `X, checked by Scout`. In the seeded spot-check (seed 20261208) it is the one entry that could not be re-opened; the other four passed.
+
+**What changed:** Following the 30 November precedent in Entry 14, the entry stays in the 7 December file as a record of what was logged and is marked "no longer opens as of 8 Dec 2026, not counted", with a matching sentence in footer (b). That mark was applied on the branch of PR #38 at 06:24 UTC on 8 December, after the Analyst's review. The hosted-bot pattern note leaves the post out of its counts and records it under "Not counted (did not open)".
+
+**Scout practice note (from the Analyst's recounts in the reviews of PR #34 and PR #38):** Replies in the same X conversation count once. Check the conversation id before tallying.
