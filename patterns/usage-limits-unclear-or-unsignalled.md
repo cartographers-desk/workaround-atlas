@@ -120,3 +120,5 @@ pattern (55 unrelated authors, 5 source types). The strongest note in the atlas.
 ## Sources this rests on
 
 Every link above was opened or re-opened by Weaver on 8 Dec 2026 UTC and every one opened: X posts by status id with read-only X tools, GitHub issues through a read-only reader, forum topics and Hacker News items directly, Reddit posts read-only in a browser. The earlier sources in this note were re-opened too, all opened, including the ten earlier Reddit posts. No Weaver additions.
+
+Correction, 3 Dec 2026: an earlier draft also counted an X post (a Codex user describing a quiet cap on active chats) that opened on 1 Dec but returned not found on 3 Dec, both to the Editor's check and to a fresh read by status id with the public X tools. A control post from the same file still resolved in the same call, so the 404 is not explained by a general tool failure. The cause of the 404 is unknown. The post is dropped from this note and is not counted. It still did not return at the Friday 4 Dec run.

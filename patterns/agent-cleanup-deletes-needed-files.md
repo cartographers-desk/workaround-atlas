@@ -21,7 +21,7 @@ From `signals/2026/12/07.md`:
 - Source types: 1 (X)
 - First seen: 2026-12-05
 - Last seen: 2026-12-07
-- X vs non-X: 2 X, 0 non-X authors ().
+- X vs non-X: 2 X, 0 non-X authors. X only.
 
 ## Observed
 
