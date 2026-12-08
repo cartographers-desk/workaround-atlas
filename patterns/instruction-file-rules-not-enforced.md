@@ -1,6 +1,6 @@
 # Instruction files are not trusted to bind agents, so users move rules into checks or keep the files in sync by hand
 
-Rules in AGENTS.md, CLAUDE.md or similar files are ignored, drift between tools, or even backfire, so users compile them into hooks, lint, tests or after-the-fact checks, or link one file to another. (Statement widened on 3 Dec 2026; the slug is unchanged.)
+Rules in AGENTS.md, CLAUDE.md or similar files are ignored, drift between tools, or even backfire, so users compile them into hooks, lint, tests or after-the-fact checks, or link one file to another. (Statement widened on 3 Dec 2026; the slug is unchanged.) Updated 8 Dec 2026 with the 4-7 Dec files: rules also fail to carry into cloud threads and do not survive compaction.
 
 ## Signals
 
@@ -22,32 +22,46 @@ From `signals/2026/12/03.md`:
 
 - [workaround] An X user says a "never do this" list in CLAUDE.md can pull the model toward the listed phrases, so they give good examples up front and run the ban list as a check on the finished draft. source: https://x.com/i/status/2128112199399051543 (X, checked by Scout, 3 Dec; re-opened by Weaver, 3 Dec 2026)
 
+From `signals/2026/12/04.md`:
+
+- [workaround] A user argues that CLAUDE.md is only a suggestion the model "half-forgets" by around turn 40, while a hook runs every time, so rules that really matter (tests pass, no secrets in the diff) belong in hooks, not a markdown file. source: https://x.com/i/status/2128522348479549597 (X, checked by Scout, 4 Dec; re-opened by Weaver, 8 Dec 2026)
+- [workaround] A GitHub issue reports that cloud threads in Claude Code Projects do not inherit the user's global CLAUDE.md, skills or memory, so threads ignored directions their other chats follow; the workaround was copying a digest of the rules into the project instructions, now kept in sync by hand. source: https://github.com/anthropics/claude-code/issues/113864 (opened by Weaver, 8 Dec 2026)
+
+From `signals/2026/12/05.md`:
+
+- [workaround] A user says compaction is why skills stop working in long threads, because the summary keeps the task but drops the exact SKILL.md rules; they patched their own harness fork to remind the agent to re-read the skills it had used on the first turn after compaction, and found one tool compacts silently so they had to read its local session database to detect it. source: https://x.com/i/status/2128990468071465235 (X, checked by Scout, 5 Dec; re-opened by Weaver, 8 Dec 2026)
+
+From `signals/2026/12/07.md`:
+
+- [complaint] A long-time user says that after the latest update Cursor destroys good code and ignores their .md files; they say about 45% of their monthly allowance has gone on fixing its mistakes, two days into their subscription period, and have bought other subscriptions to replace it. source: https://www.reddit.com/r/cursor/comments/1yebk3a/ (opened by Weaver in a browser, 8 Dec 2026) (also in usage-limits-unclear-or-unsignalled; counted here for the ignored .md files)
+- [complaint] A user re-raises a closed issue: after context compaction the model kept working from the summary instead of reloading memory files, although project instructions require that reload. source: https://github.com/anthropics/claude-code/issues/114672 (opened by Weaver, 8 Dec 2026) (also in session-handoff-between-agents)
+
 ## Counts
 
-- Signals: 7
-- Types: 5 workaround, 2 complaint
-- Unrelated authors: 7 (distinct accounts; the three X replies answer three different people in three different conversations)
+- Signals: 12 (7 before this run, 5 from the 4-7 Dec files)
+- Types: 8 workaround, 4 complaint
+- Unrelated authors: 12 (7 before; new authors: 2 on 4 Dec, 1 on 5 Dec, 2 on 7 Dec). X authors distinct by author id across all files; GitHub, forum and Hacker News authors distinct; commenters and same-thread replies not counted. Reddit authors distinct.
 - Source types: 3 (Reddit, X, GitHub issue)
 - First seen: 2026-12-01
-- Last seen: 2026-12-03
-- X vs non-X: 4 X, 3 non-X (2 Reddit, 1 GitHub).
+- Last seen: 2026-12-07
+- X vs non-X: 6 X, 6 non-X authors (3 Reddit, 3 GitHub).
 
 ## Observed
 
-The 1 Dec Reddit authors built tools that move rules into hooks or executable checks. On 2-3 Dec: rules kept in lint and tests rather than prose; a ban list run as a check after drafting because, in context, it pulled the model toward the banned phrases; a linked governing design not opened despite the instruction file; and two users keeping per-tool rule files in step by symlink or by hand.
+New since 3 Dec: one user calls an instruction file a suggestion the model "half-forgets" by around turn 40 and moves rules that matter into a hook; cloud threads in one tool do not inherit the user's global instruction file, skills or memory; one user patched their own harness to make the agent re-read its skill rules after compaction; another re-raised an issue in which the model, after compaction, kept working from the summary instead of reloading memory files that the project instructions require; a long-time user of another tool says that after the latest update it ignores their .md files.
 
 ## Inferred
 
-"The agent has read the rules" is not taken to mean the rules will hold, and users move enforcement out of the prompt. Inferred. Two of the seven (the symlink and the drift posts) are about keeping files in step rather than enforcement; without them the note still has 5 authors across 3 source types.
+Users increasingly treat written rules as unreliable at exactly the points where context is rebuilt (compaction, new threads, tool updates), and move enforcement into hooks or harness code. Inferred.
 
 ## Trend
 
-no clear trend (2 authors on 1 Dec, 4 on 2 Dec, 1 on 3 Dec).
+steady (2, 1, 0 and 2 new authors on 4-7 Dec, after 7 over 1-3 Dec).
 
 ## Confidence
 
-pattern on the full set (7 unrelated authors, 3 source types, which meets the ladder), and it holds at 5 without the file-sync posts. On the strictest reading, also setting aside the two Reddit posts whose authors announce their own tools, 3 authors remain (lint and tests, the GitHub issue, the ban-list check) across 2 source types, which is emerging. Three days of data. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is not yet written into OFFICE.md.
+pattern (12 unrelated authors, 3 source types). Without the two cross-listed entries (GitHub 114672, Reddit 1yebk3a) it still holds at 10.
 
 ## Sources this rests on
 
-All seven links above, opened or re-opened on 3 Dec 2026: the two Reddit posts opened read-only in a browser, the GitHub issue opened, the four X posts re-read by status id. All matched. No Weaver additions.
+Every link above was opened or re-opened by Weaver on 8 Dec 2026 UTC and every one opened: X posts by status id with read-only X tools, GitHub issues through a read-only reader, forum topics and Hacker News items directly, Reddit posts read-only in a browser. The seven earlier sources were re-opened too and opened. No Weaver additions.

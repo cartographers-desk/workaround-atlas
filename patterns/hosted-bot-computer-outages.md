@@ -1,6 +1,6 @@
 # Hosted bot computers go down or stop answering for days, and resets and updates often do not help
 
-On one vendor's hosted bot machines, users report multi-day outages, a machine that answers shell commands but not screen or browser actions, or a replacement machine that started blank; official updates and resets often did not help, and some users avoid the reset for fear of losing files. Staff restored the machine in all seven threads within about 12 hours of the post. (Statement updated on 3 Dec 2026.)
+On one vendor's hosted bot machines, users report multi-day outages, a machine that answers shell commands but not screen or browser actions, or a replacement machine that started blank; official updates and resets often did not help, and some users avoid the reset for fear of losing files. Staff restored the machine in all seven threads within about 12 hours of the post. (Statement updated on 3 Dec 2026.) Updated 8 Dec 2026: from 5 Dec reports multiply, now appear on X as well as the forum, and include machines replaced without any action by the user and coming back without their files; staff reply times were not re-measured for the new threads.
 
 ## Signals
 
@@ -22,32 +22,72 @@ From `signals/2026/12/03.md`:
 - [complaint] A forum user says their bot's computer has been unreachable since 30 Nov (secret cards, downloads, screen and desktop fail, shell works, update has no effect) and asks for the server-side migration other users received. source: https://forum.cursor.com/t/179789 (opened by Weaver, 3 Dec 2026)
 - [complaint] A forum user says since about 1 Dec every screen and browser action fails while shell, files and connectors work; update and reset had no effect. source: https://forum.cursor.com/t/179879 (opened by Weaver, 3 Dec 2026)
 
+From `signals/2026/12/04.md`:
+
+- [complaint] A user reports their hosted bot computer has been unresponsive since about midday 2 December, with every command timing out after 14 minutes and resets failing; a second user replies with the same issue. source: https://forum.cursor.com/t/179951 (opened by Weaver, 8 Dec 2026)
+- [complaint] Another user reports their hosted bot computer stopped responding on the evening of 2 December after its disk reached 100% (128 GB); chat works, but commands, file reads and screenshots time out or say it is still starting. source: https://forum.cursor.com/t/179957 (opened by Weaver, 8 Dec 2026)
+
+From `signals/2026/12/05.md`:
+
+- [complaint] A top-plan user reports their hosted bot computer stuck on "starting up" for more than 4 days since 30 November, with every command failing and all bots and routines that need it stopped; inside the window a staff reply said the computer was running again and asked them to confirm. source: https://forum.cursor.com/t/179969 (opened by Weaver, 8 Dec 2026)
+- [complaint] A user reports their hosted bot computer stuck starting for two days with all bots blocked and support asking them not to reset; a staff reply inside the window says it was rebuilt from saved files on a larger disk as a temporary measure. source: https://forum.cursor.com/t/180021 (opened by Weaver, 8 Dec 2026)
+- [complaint] A user reports their hosted bot computer frozen since 3 December, blocking all their bots, with follow-up emails closed as duplicates; they point to another thread fixed by a rebuild on a larger disk and ask for the same. source: https://forum.cursor.com/t/180035 (opened by Weaver, 8 Dec 2026)
+- [complaint] A new subscriber says their bot's computer (desktop and browser) has never worked since they paid on 30 November, and both "Update" and "Reset" fail. source: https://forum.cursor.com/t/180040 (opened by Weaver, 8 Dec 2026)
+- [complaint] A user reports their hosted computer's desktop and browser not answering for 24h+ while shell commands still work; "Update" silently reverts and "Reset" fails at "Starting computer", and they state the disk is not full. source: https://forum.cursor.com/t/180043 (opened by Weaver, 8 Dec 2026)
+- [complaint] A user reports lost desktop, browser and screenshot tools and a failing reset; their own diagnostics show a restore that needs about 232 GiB against about 120 GiB free. source: https://forum.cursor.com/t/180052 (opened by Weaver, 8 Dec 2026)
+- [complaint] A user says their hosted bot computer has been stuck restarting for 24+ hours after four resets, none of their bots can reach it, and all their work has stalled. source: https://x.com/i/status/2129042688108363844 (X, checked by Scout, 5 Dec; re-opened by Weaver, 8 Dec 2026)
+
+From `signals/2026/12/06.md`:
+
+- [complaint] A user says their agents keep getting stuck and they reset their bot computer 4 times in 10 minutes. source: https://x.com/i/status/2129200608683147332 (X, checked by Scout, 6 Dec; re-opened by Weaver, 8 Dec 2026)
+- [complaint] A user says browser tasks have failed for months with "All screens on the shared computer are in use"; Reset and Update do not fix it, new bots fail the same way and support has not replied. source: https://x.com/i/status/2129255280265290032 (X, checked by Scout, 6 Dec; re-opened by Weaver, 8 Dec 2026)
+- [complaint] A user says their bot computer has been stuck on "starting up" since the previous night, every command times out, two bots share it so all their work is stalled, and updating the computer is stuck too. source: https://x.com/i/status/2129333629780410453 (X, checked by Scout, 6 Dec; re-opened by Weaver, 8 Dec 2026)
+- [complaint] A user reports no outbound internet on their bot computer since 1 December; Reset and Update had no effect, a ticket was handed to a person on 1 December with no human reply since, and follow-ups are auto-marked as duplicates; their own checks show 10 of 11 health checks passing, only outbound traffic failing. source: https://forum.cursor.com/t/180088 (opened by Weaver, 8 Dec 2026)
+- [complaint] A user says that on 5 December their bot computer's work disk was replaced with an empty one on its own, losing weeks of project files, the browser profile and site logins, after which the screen and browser stayed unreachable while the shell worked; they ask for a restore from the old disk. source: https://forum.cursor.com/t/180084 (opened by Weaver, 8 Dec 2026)
+- [complaint] A user reports their bot computer's screen unreachable on every device and network, with Reset failing; inside the window staff moved them to a fresh computer started from an empty disk, and the author confirmed the screen loads. source: https://forum.cursor.com/t/180061 (opened by Weaver, 8 Dec 2026)
+- [complaint] A user reports their bot computer unreachable with the host service down, so browser and sign-in tools fail while chat and shell work, and Update and Reset revert; inside the window staff replied that a working computer had been started from an empty disk. source: https://forum.cursor.com/t/180056 (opened by Weaver, 8 Dec 2026)
+- [workaround] A user says each bot computer update moves them to a new disk with a new filesystem ID and drops installed packages; their file-sync client disabled its syncs once and on 29 November deleted about 1,340 empty folders into the cloud bin, so they took file sync off the box. Staff merged the posts into an existing topic inside the window. source: https://forum.cursor.com/t/180078 (opened by Weaver, 8 Dec 2026) (about a computer moved to a new disk on update and losing packages; counted as an author here because the failure is the same machine-replacement family)
+
+From `signals/2026/12/07.md`:
+
+- [complaint] A top-tier customer says their bot computer keeps being reset without notice, which reverts locked-down folder permissions and removes protected files, and says support does not take it seriously. source: https://x.com/i/status/2129742129425522885 (X, checked by Scout, 7 Dec; re-opened by Weaver, 8 Dec 2026)
+- [complaint] A user says their bot computer has been very unreliable in recent days, sometimes offline for hours without the bots telling them. source: https://x.com/i/status/2129636135177540095 (X, checked by Scout, 7 Dec; re-opened by Weaver, 8 Dec 2026)
+- [complaint] On the vendor forum, a user reports their bot computer unresponsive since 6 December, every command timing out after 840 seconds; it came back for a few hours with a very high load average and then stopped again, affecting 7 bots. Staff replied inside the window that files are saved, the computer is short of memory, it is a known issue since 5 December, and offered a rebuild. source: https://forum.cursor.com/t/180136 (opened by Weaver, 8 Dec 2026)
+- [complaint] A forum user reports their bot computer frozen for more than 19 hours, commands failing after about 14 minutes, and Update blocked because it waits for work stuck on the same computer. Staff replied inside the window that it was on their side, rebuilt it from the last full save, and said apps and packages outside the saved files need reinstalling. source: https://forum.cursor.com/t/180127 (opened by Weaver, 8 Dec 2026)
+- [complaint] A forum user says their bot computer was replaced without any action on their part on 6 December, its work folders came back empty so their agents' files are gone, and it no longer answers; they say it is the second time. source: https://forum.cursor.com/t/180120 (opened by Weaver, 8 Dec 2026)
+- [complaint] A forum user reports no outbound internet from their bot computer since 5 December, with every HTTPS connection failing and the browser no longer starting; a ticket handed to a person has had no reply. source: https://forum.cursor.com/t/180118 (opened by Weaver, 8 Dec 2026)
+- [complaint] A forum user reports their bot computer frozen since 6 December, every command "Aborted" or timed out; Update did nothing and Reset failed, and support asked them not to try again. Another user replied with the same problem. source: https://forum.cursor.com/t/180108 (opened by Weaver, 8 Dec 2026)
+
+Not counted (did not open): the 7 Dec X post 2129681119188562417 (a user telling a support account their desktop and browser had been down for weeks). Logged by the Scout as `X, checked by Scout`; on 8 Dec 2026 two lookups by status id returned "Not Found", so it was not independently re-opened and is left out of the counts until the Scout re-checks it.
+
 ## Counts
 
-- Signals: 7
-- Types: 7 complaint
-- Unrelated authors: 7 (seven distinct forum accounts in seven separate threads; staff replies not counted)
-- Source types: 1 (vendor forum only)
-- First seen: 2026-12-01 (reported incidents start on 28-30 Nov)
-- Last seen: 2026-12-03
-- X vs non-X: 0 X, 7 non-X.
+- Signals: 31 (7 before this run, 24 from the 4-7 Dec files)
+- Types: 30 complaint, 1 workaround
+- Unrelated authors: 31 (7 before; new authors: 2 on 4 Dec, 7 on 5 Dec, 8 on 6 Dec, 7 on 7 Dec). X authors distinct by author id across all files; GitHub, forum and Hacker News authors distinct; commenters and same-thread replies not counted. Staff replies and "same problem" replies (180108) not counted.
+- Source types: 2 (vendor forum, X)
+- First seen: 2026-12-01
+- Last seen: 2026-12-07
+- X vs non-X: 6 X, 25 non-X authors (25 vendor forum).
+
+Within it: a computer reset or replaced without the user's action, losing files, packages, logins or settings, 4 authors (forum 180084, 180120 and 180078; X 2129742129425522885); no outbound internet, 2 authors (forum 180088, 180118).
 
 ## Observed
 
-Across 1-3 Dec, seven users on one vendor forum describe the same family of failure: a machine down entirely, or answering shell commands while screen, browser, secret and download actions fail; updates and resets reported as having no effect; one machine replaced with a blank disk and later restored. One user cites another's server-side fix and asks for the same. Staff replied in all seven threads within about 12 hours of the post (about 1 to 11.5 hours) and restored the machine, or explained the restoration, in each; the last was on 3 Dec. Staff tied two threads (179646, 179789) to saved files over about 100 GB; in 179646 the user's own post reports about 4 GB of saved files, and in 179789 about 73 GB in use, so the staff statements and the posts differ. Thread 179879 shows about 5% disk use and staff gave no cause. For 179643, 179624 and 179768 staff gave no cause; for 179771 staff described an automatic rebuild from the saved copy after a temporary replacement computer.
+From 4 to 7 Dec users report machines stuck on "starting up" for one to four days, screen and browser dead while the shell still answers, every command timing out (after about 14 minutes, or 840 seconds), Update and Reset failing or reverting, and outbound internet failing while other checks pass. Four users report a machine swapped or reset on its own: work folders back empty, a browser profile and sign-ins lost, locked-down folder permissions undone, installed packages gone after each update (one user moved file sync off the machine after empty folders were deleted to the cloud bin). Several say support closed follow-ups as duplicates, asked them not to reset, or has not replied. Staff replies inside the windows: machines rebuilt from saved files, sometimes on a larger disk or a fresh empty disk; on 7 Dec staff called it a known issue since 5 Dec with machines short of memory; one rebuild needed apps and packages reinstalling. User diagnostics vary: one restore needed about 232 GiB against about 120 GiB free; another user states the disk is not full; another's disk was at 100% of 128 GB.
 
 ## Inferred
 
-Reports run from 30 Nov to 3 Dec; staff restored each machine within about 12 hours of the post. Cause: stated by staff for two threads (saved files over about 100 GB), not established for the others. This is still one vendor and one forum, so it cannot show a gap across the market. Users who cannot see which disk or state survives a replacement fall back on asking support for another user's remedy. Inferred.
+The failure is not one cause (disk size, memory, network and automatic replacement all appear, as users and staff report it), and recovery still needs staff. Users who treat the machine as durable storage lose work when it is swapped, so some move anything stateful off it. One vendor's product only: this note shows a reliability gap in one service, not yet a market-wide need. Inferred.
 
 ## Trend
 
-one ongoing event, not a steady trend (3, 2 and 2 new reports on 1, 2 and 3 Dec).
+rising. New authors per day: 3, 2 and 2 on 1-3 Dec, 2 on 4 Dec, then 7, 8 and 7 on 5-7 Dec (the 7 Dec count excludes the post that did not open). Staff named a known issue from 5 Dec, which fits the step up.
 
 ## Confidence
 
-emerging. The author count would meet the pattern bar, but there is only one source type and one vendor. Do not promote without a source outside the vendor forum. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is not yet written into OFFICE.md.
+pattern (31 unrelated authors, 2 source types: vendor forum and X). Caveat: every report concerns one vendor's hosted machines, and 25 of the 31 authors are on that vendor's own forum.
 
 ## Sources this rests on
 
-All seven forum links above, opened on 3 Dec 2026 (the three 1 Dec topics re-opened). The staff replies, their timings and the disk figures quoted above were checked again against all seven threads on 4 Dec 2026 UTC. No Weaver additions.
+Every link above was opened or re-opened by Weaver on 8 Dec 2026 UTC and every one opened: X posts by status id with read-only X tools, GitHub issues through a read-only reader, forum topics and Hacker News items directly, Reddit posts read-only in a browser. The seven earlier forum topics were re-opened too and opened. No Weaver additions.

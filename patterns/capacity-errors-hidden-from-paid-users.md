@@ -1,6 +1,6 @@
 # Capacity errors and silent waits stall agent runs, and the product does not say so
 
-Users get "at capacity" or high-traffic errors, long silent waits or stalled runs, and cannot tell an outage from an account problem.
+Users get "at capacity" or high-traffic errors, long silent waits or stalled runs, and cannot tell an outage from an account problem. Updated 8 Dec 2026 with the 4-7 Dec files: most new reports say quota was left and the errors follow the account, as users report it.
 
 ## Signals
 
@@ -17,32 +17,61 @@ From `signals/2026/12/03.md`:
 
 - [complaint] An X user lists frustrations with one agent tool, including high-traffic errors that stop the agent overnight so hours pass without progress. source: https://x.com/i/status/2128360436693135825 (X, checked by Scout, 3 Dec; re-opened by Weaver, 3 Dec 2026) The same post also complains of a security policy with no override; that part is not counted here.
 
+From `signals/2026/12/05.md`:
+
+- [complaint] A Codex user says Codex keeps going into cooldown; after having another model look into it, they believe their account sits in a small capacity pool where every call to one model returns 503 "service overloaded" while another model works, and that switching machines or IP addresses does not change it. source: https://x.com/i/status/2128782283867893892 (X, checked by Scout, 5 Dec; re-opened by Weaver, 8 Dec 2026)
+- [complaint] A Pro subscriber says that since 4 December every model in Codex returns "Selected model is at capacity" while their quota is fine, and that a support case told them their access is "temporarily limited"; it blocks their daily work. (The post includes personal contact details, not reproduced.) source: https://x.com/i/status/2128783481518149676 (X, checked by Scout, 5 Dec; re-opened by Weaver, 8 Dec 2026)
+- [workaround] Replying "same" about one model, a user says backend rejections were happening every few messages, so they built logic into their own proxy to break session-to-account affinity and force a switch to another account; they also wrote a workaround for Codex on Windows re-uploading images after compaction until chats time out. source: https://x.com/i/status/2128786041746124967 (X, checked by Scout, 5 Dec; re-opened by Weaver, 8 Dec 2026) (also counted by the Scout under compaction; here for the account-rotation workaround)
+- [complaint] A user praising Gemini 4 Neon adds that the model is "at capacity already" and hopes the team improves it. source: https://x.com/i/status/2128734165486985636 (X, checked by Scout, 5 Dec; re-opened by Weaver, 8 Dec 2026)
+- [complaint] A GitHub issue reports Codex Desktop becoming unusable on long tasks with "Selected model is at capacity"; local logs for one afternoon show 16, 9 and 3 capacity failures on three models, with automatic retries about 300 to 370 seconds apart, and a clean reinstall and switching models did not reliably help. source: https://github.com/openai/codex/issues/65655 (opened by Weaver, 8 Dec 2026)
+- [complaint] A Pro user reports Codex unusable for about a week up to 4 December: persistent "at capacity" errors and the cloud environment also unavailable; they ask that the error separate capacity, account routing, usage limits and cloud provisioning. source: https://github.com/openai/codex/issues/65693 (opened by Weaver, 8 Dec 2026)
+- [complaint] A Pro user says their account has been effectively unusable every day for over a week: at best about 20% of requests get through, waits of 5 to 6 minutes follow each rejection, two-minute tasks take two hours or more, and 94% of the weekly allowance is unused; on 4 December they switched to a Claude subscription. source: https://github.com/openai/codex/issues/65771 (opened by Weaver, 8 Dec 2026)
+- [attempt] A Plus user ran a side-by-side test on one machine and network: one account hit 46 capacity disconnects across 270+ requests on all models and both service tiers despite plenty of quota left, while a second account had 0 in 558+ requests. source: https://github.com/openai/codex/issues/65794 (opened by Weaver, 8 Dec 2026)
+
+From `signals/2026/12/06.md`:
+
+- [complaint] Replying to a Codex team member, a user says their account cannot use any model at all and gets a capacity error on everything. source: https://x.com/i/status/2129124205212151970 (X, checked by Scout, 6 Dec; re-opened by Weaver, 8 Dec 2026)
+- [complaint] A user says the same top model at maximum reasoning works in the web chat, while Codex keeps returning "Selected model is at capacity" for advanced models and high reasoning levels. source: https://x.com/i/status/2129301488392716473 (X, checked by Scout, 6 Dec; re-opened by Weaver, 8 Dec 2026) (same X conversation as the entry above; counted once with it)
+- [complaint] A user says Codex time to first token is 25 minutes on the fastest tier and recommends the vendor cancel a building event until capacity errors are fixed, or people will code by hand or use other agents. source: https://x.com/i/status/2129259888790634498 (X, checked by Scout, 6 Dec; re-opened by Weaver, 8 Dec 2026) (same X conversation; counted once)
+- [complaint] A developer says that with the same key and project, the free Flash models answer but gemini-4-hydrogen came back 503 "overloaded" twice: "free on paper, gated in practice". source: https://x.com/i/status/2129408567585476816 (X, checked by Scout, 6 Dec; re-opened by Weaver, 8 Dec 2026)
+- [complaint] A Plus user on Codex Desktop (Windows) logged 163 "Selected model is at capacity" errors from 2 to 6 December across 52 threads and all six models, each followed by a server-directed retry wait of about 300 to 375 seconds, while their usage allowance was nearly untouched. source: https://github.com/openai/codex/issues/65927 (opened by Weaver, 8 Dec 2026)
+- [complaint] A user on the $500 plan reports 44 capacity rejections across 9 turns between 4 and 5 December, with waits of 301 to 374 seconds (median 346) adding up to 251 minutes; all 163 requests returned HTTP 200 and peak usage was 38%. source: https://github.com/openai/codex/issues/65943 (opened by Weaver, 8 Dec 2026)
+- [complaint] A Pro user with 0% of weekly quota used reports account-specific capacity errors on Codex Desktop and CLI with 300 to 374 second backoffs, while the same account works on the web; inside the window the author added that it still reproduces after a full reboot and switching models. source: https://github.com/openai/codex/issues/65901 (opened by Weaver, 8 Dec 2026)
+- [wish] A user whose Codex keeps stalling on "Reconnecting... 1/5" for five to six minutes wanted a session viewer to count how often and why turns stall, but found Codex writes the reason (including "model at capacity") only to a local log database, and asks the viewer to read it. source: https://github.com/kenn-io/agentsview/issues/3656 (opened by Weaver, 8 Dec 2026)
+
+From `signals/2026/12/07.md`:
+
+- [complaint] Replying to a Codex team member, a user says that since the second global Codex reset every model returns "Selected model is at capacity", while ChatGPT on the web works normally; they tested several models and clients. source: https://x.com/i/status/2129735618649596339 (X, checked by Scout, 7 Dec; re-opened by Weaver, 8 Dec 2026)
+- [complaint] A Pro user on Windows reports that since 3 December (more than 86 hours) almost every request ends in "Selected model is at capacity" with a server-directed 300 to 374 second backoff, only 1 to 2 steps succeeding about every 5.5 minutes, across all seven models tried, with about 10% of weekly quota used. Another user added "same" inside the window. source: https://github.com/openai/codex/issues/66102 (opened by Weaver, 8 Dec 2026)
+- [complaint] A Plus user says the Codex desktop app has been virtually unusable since 5 December: every attempt returns the capacity error, switching models does not help, and work was cut off mid-change while regular ChatGPT works. Two other users in the thread, inside the window, report the same for 3 and for 5 to 6 days. source: https://github.com/openai/codex/issues/66017 (opened by Weaver, 8 Dec 2026)
+- [complaint] A user who pays $500 a month says that for five days most requests end in the capacity error, sometimes after a seven-minute wait, with 41 minutes for a simple answer; two Plus accounts on the same computer and network work fine, and support has not ruled out account-specific restrictions. source: https://www.reddit.com/r/codex/comments/1yetkpy/ (opened by Weaver in a browser, 8 Dec 2026)
+
 ## Counts
 
-- Signals: 4
-- Types: 4 complaint
-- Unrelated authors: 4
+- Signals: 24 (4 before this run, 20 from the 4-7 Dec files)
+- Types: 21 complaint, 1 workaround, 1 attempt, 1 wish
+- Unrelated authors: 22 (4 before; new authors: 8 on 5 Dec, 6 on 6 Dec, 4 on 7 Dec). Three 6 Dec X replies sit in one conversation under one post and count as one author; "same here" commenters on 65693, 65794, 66102 and 66017 are not counted. X authors distinct by author id across all files; GitHub, forum and Hacker News authors distinct; commenters and same-thread replies not counted.
 - Source types: 3 (GitHub issue, Reddit, X)
 - First seen: 2026-12-01
-- Last seen: 2026-12-03
-- X vs non-X: 1 X, 3 non-X.
+- Last seen: 2026-12-07
+- X vs non-X: 8 X, 14 non-X authors (12 GitHub, 2 Reddit).
 
 ## Observed
 
-Users report capacity errors, reconnect loops, stalled runs, silent capacity waits that made a premium speed tier slower than the standard one, and overnight runs stopped by high-traffic errors. One user found the waits only by asking another agent to inspect the run; another found the errors follow one account and not another. Two of the four sources (GitHub issues 64921 and 65150) say quota was left; the Reddit and X posts do not say either way, and the X post names no paid plan.
+From 5 Dec the reports multiply and sharpen. Most name Codex (desktop, CLI or cloud); two name Gemini models (one X post on Gemini 4 Neon, one on a Gemini API model returning 503 "overloaded" while free models answer). Users report "Selected model is at capacity" on every model, followed by server-directed waits of about 300 to 375 seconds, so that one or two steps get through every few minutes. Several say quota was largely unused (for example 94%, about 90% and 0% of the weekly allowance left). Users ran their own tests: one account against another on the same machine and network (GitHub 65794, Reddit 1yetkpy), web chat against Codex with the same model (X and GitHub 65901), and multi-day log counts (163 errors over 52 threads; 44 rejections adding up to 251 minutes, all inside HTTP 200 responses). One user says support told them access was "temporarily limited"; one moved to a competitor on 4 Dec; one built proxy logic to rotate accounts; one asked a session viewer to read the stall reasons from a local log database. Users ask for errors that say which layer failed.
 
 ## Inferred
 
-When capacity is not shown, a paid tier looks broken and an overnight run fails quietly; users cannot tell whether to wait, switch account or switch vendor. Kept apart from usage limits because two of the four sources say quota remained; the others report waits or errors without naming a limit. Inferred.
+As users report it, "at capacity" behaves like a per-account restriction or routing problem rather than global load; that is the users' reading and is not shown by the vendor. Either way, the product does not say which it is, so users spend effort building evidence and workarounds (side-by-side accounts, log mining, proxy rotation). The multi-minute retry wait, not the error itself, is what stops long agent runs. This sits next to the usage-limits note but is kept apart: these users mostly say quota was left. Inferred.
 
 ## Trend
 
-new (1 author on 1 Dec, 2 on 2 Dec, 1 on 3 Dec).
+no clear trend. New authors per day: 1, 2 and 1 on 1-3 Dec, none on 4 Dec, then 8, 6 and 4 on 5-7 Dec. The jump on 5 Dec is clear; the fall after it is not, because the 6 Dec file left out eight more reports seen in the window to keep the file to size, and several posts describe one continuing problem since about 3 Dec rather than new ones.
 
 ## Confidence
 
-emerging (4 unrelated authors, 3 source types).
+pattern (22 unrelated authors, 3 source types). Caveat: almost all of it concerns one vendor's coding agent in one week.
 
 ## Sources this rests on
 
-All four links above, opened or re-opened on 3 Dec 2026. No Weaver additions.
+Every link above was opened or re-opened by Weaver on 8 Dec 2026 UTC and every one opened: X posts by status id with read-only X tools, GitHub issues through a read-only reader, forum topics and Hacker News items directly, Reddit posts read-only in a browser. No Weaver additions.

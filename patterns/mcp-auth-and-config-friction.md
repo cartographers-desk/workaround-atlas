@@ -1,6 +1,6 @@
 # MCP authentication and credential wiring is a recurring source of friction
 
-Users get stuck on sign-in, token lifetime, revocation, and fragile credential config when they connect MCP servers to coding agents.
+Users get stuck on sign-in, token lifetime, revocation, and fragile credential config when they connect MCP servers to coding agents. Updated 8 Dec 2026 with the 4 Dec file.
 
 ## Signals
 
@@ -24,32 +24,38 @@ From `signals/2026/12/03.md`:
 
 Not counted here (anecdotes, 3 Dec): a Reddit user who built a custom MCP server on a home server to reach iCloud mail and calendar because a hosted assistant could not connect (a connector gap, not auth or config wiring; https://www.reddit.com/r/ClaudeAI/comments/1ybjmk6/), and an X test showing long MCP tool descriptions silently cut short (https://x.com/i/status/2128140894909898920).
 
+From `signals/2026/12/04.md`:
+
+- [complaint] A user reports that environment variables in the MCP config are left unresolved when the name ends in _TOKEN or _KEY, so the literal placeholder is sent; a staff reply confirms such names (and _SECRET) are not passed to MCP servers in the new Agents Window on macOS and Linux. source: https://forum.cursor.com/t/179948 (opened by Weaver, 8 Dec 2026) (also in editor-migration-update-breakage)
+
+Related, not counted: on 6 Dec a Hacker News user wanted read-only email access for an assistant, but the connector asks for send permission with no way to turn write access off (https://news.ycombinator.com/item?id=50773479, opened by Weaver, 8 Dec 2026). It is about permission scope, not sign-in or config; an anecdote.
+
 ## Counts
 
-- Signals: 9
-- Types: 6 complaint, 2 workaround, 1 wish
-- Unrelated authors: 9 (all distinct; no shared threads)
+- Signals: 10 (9 before this run, 1 from the 4-7 Dec files)
+- Types: 7 complaint, 2 workaround, 1 wish
+- Unrelated authors: 10 (9 before; new authors: 1 on 4 Dec). All distinct; no shared threads.
 - Source types: 3 (X, GitHub issue, vendor forum)
 - First seen: 2026-11-30
-- Last seen: 2026-12-03
-- X vs non-X: 6 X, 3 non-X.
+- Last seen: 2026-12-04
+- X vs non-X: 6 X, 4 non-X authors (2 GitHub, 2 vendor forum).
 
 ## Observed
 
-Earlier: per-agent sign-in chores, daily re-auth, tokens that survive disconnect, a missing control for a second OAuth account, env and header expansion that cuts values containing a dollar sign, an OAuth callback that left a second desktop instance running, and a user-built shared gateway. New on 3 Dec: per-client config, MCP servers and permissions that must be set up again in each tool, and MCP config not inherited by sub-agents. No new sign-in or re-auth signals appeared on 2-3 Dec.
+One new signal in four days: environment variables in an MCP config left unresolved when the name ends in _TOKEN or _KEY, so the literal placeholder reaches the server. No new sign-in or token-lifetime reports.
 
 ## Inferred
 
-MCP is used across several clients, and neither the auth layer nor the config layer travels between them. Users consolidate by hand or register servers by roundabout routes. Inferred; no vendor admission in these sources.
+The friction continues at a low rate; nothing new on authentication since 3 Dec. Inferred.
 
 ## Trend
 
-steady (the sign-in side was quiet on 2-3 Dec; the config-across-clients side grew).
+fading (1 new author on 4 Dec, none on 5-7 Dec).
 
 ## Confidence
 
-pattern (9 unrelated authors, 3 source types). If the next runs bring only config signals, consider splitting a config-across-clients note out under a new slug. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is not yet written into OFFICE.md.
+pattern (10 unrelated authors, 3 source types).
 
 ## Sources this rests on
 
-All nine signal links above, opened or re-opened on 3 Dec 2026 (six X posts re-read by status id, all returned; two GitHub issues and one forum topic opened). No Weaver additions.
+Every link above was opened or re-opened by Weaver on 8 Dec 2026 UTC and every one opened: X posts by status id with read-only X tools, GitHub issues through a read-only reader, forum topics and Hacker News items directly, Reddit posts read-only in a browser. The nine earlier sources were re-opened too and opened. No Weaver additions.
