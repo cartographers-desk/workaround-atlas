@@ -1,6 +1,6 @@
 # A forced editor migration and update loses sessions, history and settings, and users roll back or patch the client
 
-When one desktop coding tool was moved to a new product and a new agents window on 1-2 Dec, users reported lost or hidden sessions, chats, projects and pins, no way to opt out, broken connections and logins, missing features and a changed privacy setting, and they responded by downgrading, turning off updates or patching the client.
+When one desktop coding tool was moved to a new product and a new agents window on 1-2 Dec, users reported lost or hidden sessions, chats, projects and pins, no way to opt out, broken connections and logins, missing features and a changed privacy setting, and they responded by downgrading, turning off updates or patching the client. Updated 8 Dec 2026 with the 4 and 5 Dec files.
 
 ## Signals
 
@@ -25,34 +25,44 @@ From `signals/2026/12/03.md`:
 - [complaint] A forum user says local agents in the new window lost the tools they used daily to wait on PRs, CI and chat threads; staff confirmed. source: https://forum.cursor.com/t/179857 (opened by Weaver, 3 Dec 2026)
 - [complaint] A Reddit user says the update changed their legacy privacy mode to a setting labelled as helping to train a model, and asks whether others saw the same; several commenters say theirs did not change. source: https://www.reddit.com/r/cursor/comments/1yavrcg/ (opened by Weaver in a browser, 3 Dec 2026)
 
+From `signals/2026/12/04.md`:
+
+- [complaint] A user says that after the Grok Build upgrade two daily workflows broke: agent window search no longer respects editor ignore rules, and adding a code reference from the editor into chat fails. source: https://x.com/i/status/2128414113948672153 (X, checked by Scout, 4 Dec; re-opened by Weaver, 8 Dec 2026)
+- [complaint] A paying user reports that after the 1 December automatic update (3.32.10 to 3.32.24, then 3.32.25) nearly all historical project conversations became inaccessible in the Agents Window; a staff reply says the chats are still on disk and the import runs into a time limit that ends the whole pass. source: https://forum.cursor.com/t/179935 (opened by Weaver, 8 Dec 2026)
+- [workaround] A user reports that after an apparent self-update all previous agents were gone and local agents showed "Local agents can't run right now"; they later posted that running the app as administrator triggered the import of old agents and they had the agent fix file permissions. source: https://forum.cursor.com/t/179939 (opened by Weaver, 8 Dec 2026)
+- [complaint] A user reports that environment variables in the MCP config are left unresolved when the name ends in _TOKEN or _KEY, so the literal placeholder is sent; a staff reply confirms such names (and _SECRET) are not passed to MCP servers in the new Agents Window on macOS and Linux. source: https://forum.cursor.com/t/179948 (opened by Weaver, 8 Dec 2026) (also in mcp-auth-and-config-friction)
+- [complaint] A user reports that a local review subagent could not run git, then found an unrelated older diff in the project's agent-tools folder and reviewed it as the current change, reporting 22 staged files when the index held 6; staff say the fault is on their side. source: https://forum.cursor.com/t/179941 (opened by Weaver, 8 Dec 2026) (on an older version; listed, not counted, as the Scout did)
+
+From `signals/2026/12/05.md`:
+
+- [workaround] A user reports all local chat and agent history vanished from the UI after a Grok Build update on Windows although the data was intact on disk; downgrading to 3.30.14 made the chats visible again. source: https://forum.cursor.com/t/180039 (opened by Weaver, 8 Dec 2026)
+
 ## Counts
 
-- Signals: 15 (8 from 2 Dec, 7 from 3 Dec)
-- Types: 11 complaint, 4 workaround
-- Unrelated authors: 14 (the two merged forum reports counted once, as the Scout did; the second user in the 179873 thread not counted; all X authors distinct by author id; all forum authors distinct)
+- Signals: 21 (15 before this run, 6 from the 4-7 Dec files)
+- Types: 15 complaint, 6 workaround
+- Unrelated authors: 19 (14 before; new authors: 4 on 4 Dec, 1 on 5 Dec). 04#18 is listed and not counted. X authors distinct by author id across all files; GitHub, forum and Hacker News authors distinct; commenters and same-thread replies not counted.
 - Source types: 3 (X, vendor forum, Reddit)
 - First seen: 2026-12-02
-- Last seen: 2026-12-03
-- X vs non-X: 5 X, 9 non-X authors (8 forum, 1 Reddit); 15 signals.
-
-Within it: lost or hidden sessions, chats, projects or pins, 6 authors; forced onto the new window with no opt-out, 3 authors (1 X, 2 forum).
+- Last seen: 2026-12-05
+- X vs non-X: 6 X, 13 non-X authors (12 vendor forum, 1 Reddit).
 
 ## Observed
 
-Users report lost or hidden sessions, chats, projects and pins after the switch; forced restarts; a CLI login path that shuts out older subscriptions; broken local chat connections; missing WSL support and missing wait-on-event tools; one worker per workspace eating memory and heat; and a privacy setting reported as changed, which other users in the thread did not see. Workarounds are rolling back and turning off updates, a client launcher that overrides the forced window, and pruning the sidebar.
+On 4 Dec: after the upgrade, agent-window search ignored editor ignore rules and adding references broke; nearly all historical project conversations became inaccessible after the 1 Dec automatic update (staff: the chats are still on disk and the import hits a time limit); all previous agents were gone after a self-update; MCP config variables ending in _TOKEN or _KEY were passed as literal placeholders. On 5 Dec: chat and agent history vanished from the interface on Windows although intact on disk, and downgrading made it visible again. No new reports in the 6 and 7 Dec files.
 
 ## Inferred
 
-This is one vendor's migration event, and it may fade as fixes ship. The durable part is the behaviour it exposes: users treat local agent sessions and history as work product, have no way to back them up or see what survives an update, and protect themselves by freezing versions. Inferred.
+Still one vendor and one event. The general need (safe updates, history that survives a migration) is not yet shown across tools. Inferred.
 
 ## Trend
 
-new (7 unrelated authors on each of 2 and 3 Dec).
+fading (4 new authors on 4 Dec, 1 on 5 Dec, none on 6 or 7 Dec, after 14 over 2 and 3 Dec).
 
 ## Confidence
 
-pattern (14 unrelated authors, 3 source types), with a strong caveat: one vendor, one event, two days. It is a weak basis for a card on its own; the general need (safe updates and portable agent history) would need signals from other tools. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is now written into OFFICE.md.
+pattern (19 unrelated authors, 3 source types), with the same caveat as before: one vendor, one event. Expect it to go dormant. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is now written into OFFICE.md.
 
 ## Sources this rests on
 
-All 15 links above, opened or re-opened on 3 Dec 2026 (five X posts re-read by status id, nine forum topics opened, one Reddit post opened read-only in a browser). No Weaver additions.
+Every link above was opened or re-opened by Weaver on 8 Dec 2026 UTC and every one opened: X posts by status id with read-only X tools, GitHub issues through a read-only reader, forum topics and Hacker News items directly, Reddit posts read-only in a browser. The earlier sources were re-opened too and opened. No Weaver additions.

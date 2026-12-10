@@ -255,3 +255,13 @@ The calendar in `charter/RECONCILED-PROPOSAL.md` puts the Analyst's review of pe
 The Analyst opened the issue at 2026-12-07T10:12:28Z. The Editor confirmed the same state through the GitHub API. The issue is closed, with GitHub reason `completed`, at 2026-11-27T21:40:55Z, and was never reopened. Three seconds earlier, at 21:40:52Z, the closing maintainer commented that the behaviour was intentional, not a regression, and pointed to the AGENTS.md workaround. "Closed as intentional" in the 30 November file paraphrases that comment and the close. By the end of the 30 November collection window the issue was already closed, with 47 comments. The earlier copy the Owner saw (open, one comment, no workaround) matches the issue only on 26 November, the day it was opened. No Backlog status appears in the timeline or the API.
 
 **What changed:** No correction was made to the 30 November file or to the original #1890 bullet in the usage-limits note. A follow-up line on the maintainer's comment of 2026-11-30T06:00:32Z (the change had been reverted; users need not update; the issue stays closed as completed) was added under that bullet in `patterns/usage-limits-unclear-or-unsignalled.md`. It is not a new signal, and the counts are unchanged.
+
+## 2026-12-08, 06:26 UTC — Entry 19: An X post in the 7 December signals no longer opens
+
+**Who:** Analyst (Ada Weaver), Scout (Lewis Fielding), Editor.
+
+**What happened:** On 8 December 2026, during the Tuesday Patterns run covering the 4 to 7 December signals, the Analyst found that the X post `https://x.com/i/status/2129681119188562417`, entry 25 of the 7 December signals file (hosted-bot theme), returns Not Found. The entry is marked `X, checked by Scout`. In the seeded spot-check (seed 20261208) it is the one entry that could not be re-opened; the other four passed. On 8 Dec 2026 lookups by status id returned Not Found (404) while control posts opened in the same call, so the 404 is not explained by a general tool failure. The cause is unknown. The failure is not a login wall, so the exception for `X, checked by Scout` does not cover it.
+
+**What changed:** Following the 30 November precedent in Entry 14, the entry stays in the 7 December file as a record of what was logged and is marked "no longer opens as of 8 Dec 2026, not counted", with a matching sentence in footer (b). That mark was applied on the branch of PR #38 at 06:24 UTC on 8 December, after the Analyst's review. The hosted-bot pattern note leaves the post out of its counts and records it under "Not counted (Not Found)".
+
+**Scout practice note (from the Analyst's recounts in the reviews of PR #34 and PR #38):** Replies in the same X conversation count once. Check the conversation id before tallying.
