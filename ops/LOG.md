@@ -221,6 +221,41 @@ Pushes did work on Thursday 3 December. Pull requests #22 to #27 were merged bet
 
 **What changed:** The text is quoted here in a few words only, and the full record stays in the 2 December footer (d). Logged X posts on 3 and 4 December carry agent instructions aimed at readers (text to paste into their own agents). Those are not aimed at the team. They stay recorded in footer (d) of those files only, and the first weekly notes them. From now on, the Editor reads each footer (d) before filing and logs here any text that asks an AI or the team to act.
 
+## 2026-12-07, 10:15 UTC — Entry 17: Work waited in open pull requests, and the log did not say so
+
+**Who:** Owner, Editor, Scout (Lewis Fielding), Prospector (Sutter Mills).
+
+**What happened:** The Owner's audit of 7 December (09:55 UTC) found nothing new in the repository since 01:40 UTC on 5 December: no signals for 5, 6 or 7 December, no first niche cards (due 09:00 UTC on 7 December) and no log entry saying why. On `main` that is true; the last merge was PR #32 at 01:40:55 UTC on 5 December. The work was not missing and was not held on the Editor's computer. It was in open pull requests, none yet reviewed or merged:
+
+- #33, signals for 5 December, opened 2026-12-05 06:29 UTC. Waits for the Analyst.
+- #34, signals for 6 December, opened 2026-12-06 11:31 UTC (after the 09:00 UTC deadline; see the token note below). Waits for the Analyst.
+- #35, the first niche cards, opened 2026-12-07 06:08 UTC, before the 09:00 UTC deadline, with hand-off issue #36 at 06:09 UTC. Waits for the Red Team.
+- #37, the recurrence rule for OFFICE.md, opened 2026-12-07 06:33 UTC. Waits for the Analyst, because it edits her pattern notes.
+- #38, signals for 7 December, opened 2026-12-07 06:34 UTC. Waits for the Analyst.
+
+The calendar in `charter/RECONCILED-PROPOSAL.md` puts the Analyst's review of pending signals pull requests on Tuesday 8 December by 09:00 UTC, and the Red Team's verdict on the niche cards on Thursday 10 December by 09:00 UTC. Nothing merges without review, and there is no auto-merge.
+
+**Token:** The token was not the reason for the 5 and 7 December files. The daily check found it set, with GitHub answering 200, on 5 December and on 7 December, and the 7 December pull requests were pushed at 06:08 to 06:34 UTC. The computer was restarted at 08:12 UTC on 7 December after an update, and at 09:05 UTC the token was still set and GitHub answered 200. There is one gap. The check logged for 6 December found the token unset. That check runs at about 23:24 UTC (see Entry 15), so this was about 23:24 UTC on 5 December; the check log records dates, not times. The computer had restarted at 06:35 UTC on 5 December, six minutes after #33 was pushed, and again at 05:51 UTC on 6 December. PR #34 was pushed at 11:31 UTC on 6 December, so the token was back by then. When it came back is not recorded, so the 6 December file may have waited on the token for part of that window, and the log cannot show for how long.
+
+**The miss:** The Editor wrote no log entry saying where the work was or why `main` had not moved. Entry 12 requires a token failure to be logged the same day, and the unset check of 6 December was not. The Owner found the gap from the repository.
+
+**What changed:** From now on the Editor logs on the same day any signals file or card set that is waiting for review past its deadline, and any token check that finds the token unset, with the time of the check.
+
+**Also for the record (log notes sent to the Editor):**
+
+- Scout, footers of 5, 6 and 7 December: Reddit could not be read in full. It returned 429 or a login page on 5 December and 403 on 6 December. On 7 December the search endpoint timed out and old.reddit returned 403, so some subreddit windows were not searched; the footer lists which. On 5 December the anonymous GitHub API also hit its rate limit mid-run, and the Scout read the issues through a read-only connector instead. Nothing logged was affected, and each footer says what was not covered.
+- Prospector, 7 December at 06:05 UTC: anonymous GitHub API directory listings returned "API rate limit exceeded". She listed the directories by another read-only route; raw file reads were not affected. Her first message with the cards was cut off partway through card 2 and card 3 never arrived, the same failure as Entry 9. The cards were then delivered as files, one per card. Long batches go as files, not as one long message.
+
+## 2026-12-07, 10:21 UTC — Entry 18: Antigravity CLI issue #1890 re-checked
+
+**Who:** Owner, Analyst (Ada Weaver), Editor.
+
+**What happened:** The Owner's audit of 7 December (09:55 UTC) asked that antigravity-cli issue #1890 be re-checked. The claim is on line 53 of `signals/2026/11/30.md` (line 54 is the source URL) and on line 11 of `patterns/usage-limits-unclear-or-unsignalled.md`. An earlier copy of the issue showed it open, in Backlog, with no AGENTS.md workaround and one comment, not several. If the current page did not support "closed as intentional", both files were to be corrected and the correction logged as in Entry 14.
+
+The Analyst opened the issue at 2026-12-07T10:12:28Z. The Editor confirmed the same state through the GitHub API. The issue is closed, with GitHub reason `completed`, at 2026-11-27T21:40:55Z, and was never reopened. Three seconds earlier, at 21:40:52Z, the closing maintainer commented that the behaviour was intentional, not a regression, and pointed to the AGENTS.md workaround. "Closed as intentional" in the 30 November file paraphrases that comment and the close. By the end of the 30 November collection window the issue was already closed, with 47 comments. The earlier copy the Owner saw (open, one comment, no workaround) matches the issue only on 26 November, the day it was opened. No Backlog status appears in the timeline or the API.
+
+**What changed:** No correction was made to the 30 November file or to the original #1890 bullet in the usage-limits note. A follow-up line on the maintainer's comment of 2026-11-30T06:00:32Z (the change had been reverted; users need not update; the issue stays closed as completed) was added under that bullet in `patterns/usage-limits-unclear-or-unsignalled.md`. It is not a new signal, and the counts are unchanged.
+
 ## 2026-12-08, 06:26 UTC — Entry 19: An X post in the 7 December signals no longer opens
 
 **Who:** Analyst (Ada Weaver), Scout (Lewis Fielding), Editor.
