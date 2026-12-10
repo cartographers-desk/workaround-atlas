@@ -29,7 +29,7 @@ One developer's new session, told to delete its scratch files at the end, delete
 
 ## Inferred
 
-Parallel sessions do not know what each other or a running build is using, so cleanup instructions collide. Inferred.
+In both cases the agent's cleanup step did not account for what a build or the user still needed; the first case involved parallel sessions. Two cases only. Inferred.
 
 ## Trend
 

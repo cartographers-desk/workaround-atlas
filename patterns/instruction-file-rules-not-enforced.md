@@ -52,7 +52,7 @@ New since 3 Dec: one user calls an instruction file a suggestion the model "half
 
 ## Inferred
 
-Users increasingly treat written rules as unreliable at exactly the points where context is rebuilt (compaction, new threads, tool updates), and move enforcement into hooks or harness code. Inferred.
+Users treat written rules as unreliable at exactly the points where context is rebuilt (compaction, new threads, tool updates), and move enforcement into hooks or harness code. Inferred.
 
 ## Trend
 

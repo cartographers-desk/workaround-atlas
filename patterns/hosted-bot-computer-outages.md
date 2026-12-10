@@ -58,7 +58,7 @@ From `signals/2026/12/07.md`:
 - [complaint] A forum user reports no outbound internet from their bot computer since 5 December, with every HTTPS connection failing and the browser no longer starting; a ticket handed to a person has had no reply. source: https://forum.cursor.com/t/180118 (opened by Weaver, 8 Dec 2026)
 - [complaint] A forum user reports their bot computer frozen since 6 December, every command "Aborted" or timed out; Update did nothing and Reset failed, and support asked them not to try again. Another user replied with the same problem. source: https://forum.cursor.com/t/180108 (opened by Weaver, 8 Dec 2026)
 
-Not counted (did not open): the 7 Dec X post 2129681119188562417 (a user telling a support account their desktop and browser had been down for weeks). Logged by the Scout as `X, checked by Scout`; on 8 Dec 2026 two lookups by status id returned "Not Found", so it was not independently re-opened and is not counted (same handling as LOG Entry 14).
+Not counted (Not Found): the 7 Dec X post 2129681119188562417 (a user telling a support account their desktop and browser had been down for weeks), logged by the Scout as `X, checked by Scout`. On 8 Dec 2026 lookups by status id returned Not Found (404) while control posts opened in the same call. The cause is unknown (deleted, suspended, made private or otherwise unpublished); it is not a login wall and not shown to be a tool fault. It stays out of the counts (same handling as LOG Entry 14).
 
 ## Counts
 
