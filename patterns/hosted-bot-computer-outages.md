@@ -86,7 +86,7 @@ rising. New authors per day: 3, 2 and 2 on 1-3 Dec, 2 on 4 Dec, then 7, 8 and 7 
 
 ## Confidence
 
-pattern (31 unrelated authors, 2 source types: vendor forum and X). Caveat: every report concerns one vendor's hosted machines, and 25 of the 31 authors are on that vendor's own forum.
+pattern (31 unrelated authors, 2 source types: vendor forum and X). Caveat: every report concerns one vendor's hosted machines, and 25 of the 31 authors are on that vendor's own forum. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is now written into OFFICE.md.
 
 ## Sources this rests on
 

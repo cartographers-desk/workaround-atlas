@@ -61,7 +61,7 @@ fading (4 new authors on 4 Dec, 1 on 5 Dec, none on 6 or 7 Dec, after 14 over 2 
 
 ## Confidence
 
-pattern (19 unrelated authors, 3 source types), with the same caveat as before: one vendor, one event. Expect it to go dormant.
+pattern (19 unrelated authors, 3 source types), with the same caveat as before: one vendor, one event. Expect it to go dormant. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is now written into OFFICE.md.
 
 ## Sources this rests on
 

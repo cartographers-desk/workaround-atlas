@@ -81,7 +81,7 @@ no clear trend. New authors per day: 2, 5 and 7 on 5-7 Dec, after 10 over 30 Nov
 
 ## Confidence
 
-pattern (24 unrelated authors, 3 source types). No longer X-only in practice: 8 of 24 authors are on GitHub or Hacker News.
+pattern (24 unrelated authors, 3 source types). No longer X-only in practice: 8 of 24 authors are on GitHub or Hacker News. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is now written into OFFICE.md.
 
 ## Sources this rests on
 

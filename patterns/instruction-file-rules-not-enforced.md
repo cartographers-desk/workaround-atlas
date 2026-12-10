@@ -60,7 +60,7 @@ steady (2, 1, 0 and 2 new authors on 4-7 Dec, after 7 over 1-3 Dec).
 
 ## Confidence
 
-pattern (12 unrelated authors, 3 source types). Without the two cross-listed entries (GitHub 114672, Reddit 1yebk3a) it still holds at 10.
+pattern (12 unrelated authors, 3 source types). Without the two cross-listed entries (GitHub 114672, Reddit 1yebk3a) it still holds at 10. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is now written into OFFICE.md.
 
 ## Sources this rests on
 

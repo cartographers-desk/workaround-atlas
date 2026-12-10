@@ -54,7 +54,7 @@ fading (1 new author on 4 Dec, none on 5-7 Dec).
 
 ## Confidence
 
-pattern (10 unrelated authors, 3 source types).
+pattern (10 unrelated authors, 3 source types). The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is now written into OFFICE.md.
 
 ## Sources this rests on
 
