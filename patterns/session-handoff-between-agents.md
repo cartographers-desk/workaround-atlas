@@ -52,7 +52,7 @@ no clear trend (3, 3, 3 and 1 authors on 30 Nov, 1, 2 and 3 Dec; the theme widen
 
 ## Confidence
 
-pattern by the ladder (10 unrelated authors, 2 source types; the ladder is a working rule not yet written into OFFICE.md), but thin: the only non-X source is one GitHub issue, and it is a complaint about a default rather than a hand-off workaround. Treat it as X-heavy; a card should name this caveat and should not rest on it alone until another non-X source appears.
+pattern by the ladder (10 unrelated authors, 2 source types; the ladder is a working rule now written into OFFICE.md), but thin: the only non-X source is one GitHub issue, and it is a complaint about a default rather than a hand-off workaround. Treat it as X-heavy; a card should name this caveat and should not rest on it alone until another non-X source appears.
 
 ## Sources this rests on
 

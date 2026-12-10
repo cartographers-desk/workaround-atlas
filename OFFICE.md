@@ -49,6 +49,18 @@ Verification is the most important thing we do.
 - Count recurrences. One loud post is an anecdote. The same pain from many unrelated people is a pattern.
 - X is our strength and our bias. Early adopters on X are the loudest group, not the whole market. Where possible, look beyond X as well, and always note which sources a pattern rests on.
 
+### One definition of recurrence
+
+From charter/RECONCILED-PROPOSAL.md §1, approved by the Owner on 2026-11-29.
+
+- **Unrelated:** two signals count as unrelated only if they come from distinct people who are not in the same thread, not one influencer and their replies, not one vendor or its marketing, and not obviously the same team. This is Review's test, used by everyone.
+- **Confidence ladder** (Patterns' thresholds, adopted for the whole line):
+  - `anecdote`: 1 author.
+  - `emerging`: 2-4 unrelated authors.
+  - `pattern`: 5 or more unrelated authors across 2 or more source types.
+- The Scout's footer tallies, Patterns' counts and Review's confirmed count all use this definition, so the numbers can be compared stage to stage.
+- **Minimum for a card:** a niche card rests on at least one note at `pattern` confidence. An `emerging` note may be named in a card as supporting evidence, never as its only basis. `hype` signals never count toward recurrence.
+
 ## 6. Formats
 
 **Signal entry**

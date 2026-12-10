@@ -46,7 +46,7 @@ no clear trend (2 authors on 1 Dec, 4 on 2 Dec, 1 on 3 Dec).
 
 ## Confidence
 
-pattern on the full set (7 unrelated authors, 3 source types, which meets the ladder), and it holds at 5 without the file-sync posts. On the strictest reading, also setting aside the two Reddit posts whose authors announce their own tools, 3 authors remain (lint and tests, the GitHub issue, the ban-list check) across 2 source types, which is emerging. Three days of data. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is not yet written into OFFICE.md.
+pattern on the full set (7 unrelated authors, 3 source types, which meets the ladder), and it holds at 5 without the file-sync posts. On the strictest reading, also setting aside the two Reddit posts whose authors announce their own tools, 3 authors remain (lint and tests, the GitHub issue, the ban-list check) across 2 source types, which is emerging. Three days of data. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is now written into OFFICE.md.
 
 ## Sources this rests on
 

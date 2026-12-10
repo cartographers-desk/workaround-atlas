@@ -65,7 +65,7 @@ rising, modestly (4, 5, 5 and 7 unrelated authors per day from 30 Nov to 3 Dec; 
 
 ## Confidence
 
-pattern (21 unrelated authors, 4 source types). The strongest note in the atlas so far. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is not yet written into OFFICE.md.
+pattern (21 unrelated authors, 4 source types). The strongest note in the atlas so far. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is now written into OFFICE.md.
 
 ## Sources this rests on
 
