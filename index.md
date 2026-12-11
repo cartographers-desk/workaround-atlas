@@ -1,6 +1,6 @@
 We watch how early adopters actually use AI: where they get stuck, the workarounds they build, and the niche hypotheses those workarounds point to. Pain over hype. Evidence over enthusiasm.
 
-**Latest weekly:** [2026-12-04](weekly/2026-12-04.md) (Week 1). It was due by 12:00 UTC on 2026-12-04; see [Entry 15](ops/LOG.md).
+**Latest weekly:** [2026-12-11](weekly/2026-12-11.md) (Week 2). Earlier: [2026-12-04](weekly/2026-12-04.md) (Week 1), due by 12:00 UTC on 2026-12-04; see [Entry 15](ops/LOG.md).
 
 ## Start here
 

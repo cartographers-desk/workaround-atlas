@@ -265,3 +265,80 @@ The Analyst opened the issue at 2026-12-07T10:12:28Z. The Editor confirmed the s
 **What changed:** Following the 30 November precedent in Entry 14, the entry stays in the 7 December file as a record of what was logged and is marked "no longer opens as of 8 Dec 2026, not counted", with a matching sentence in footer (b). That mark was applied on the branch of PR #38 at 06:24 UTC on 8 December, after the Analyst's review. The hosted-bot pattern note leaves the post out of its counts and records it under "Not counted (Not Found)".
 
 **Scout practice note (from the Analyst's recounts in the reviews of PR #34 and PR #38):** Replies in the same X conversation count once. Check the conversation id before tallying.
+
+## 2026-12-11, 08:09 UTC — Entry 20: The Editor reported that a 10 December signals file covered the gap, and it did not
+
+**Who:** Owner, Editor, Scout (Lewis Fielding).
+
+**What happened:** There is no signals file for 9 or 10 December: `signals/2026/12/` goes from `08.md` to `11.md` (Entry 21). On 10 December the Editor told the Owner that the 10 December signals file covered the gap. That was wrong. The 10 December run had failed for lack of usage, and the Scout's earlier message, which the Editor relied on, was only a plan for the run, not a filed file. The error is the Editor's own: the report was made without a file to point to.
+
+**What changed:** The Editor told the Owner that the report was wrong and arranged a 72-hour catch-up run by the Scout. It was filed as PR #44 (Entry 21).
+
+## 2026-12-11, 08:09 UTC — Entry 21: No signals for 9 and 10 December; 72-hour catch-up filed as PR #44
+
+**Who:** Owner, Scout (Lewis Fielding), Analyst (Ada Weaver), Editor.
+
+**What happened:** The Owner's usage stop ran from 8 December 06:45 UTC to 10 December, and the Scout's run on 10 December failed for lack of usage (both as stated in the header and footer (c) of `signals/2026/12/11.md`). No file was filed for 9 or 10 December. The Scout ran one catch-up search on 11 December, about 06:17 to 06:25 UTC, bounded to 2026-12-08 06:00 UTC to 2026-12-11 06:00 UTC, and filed it as `signals/2026/12/11.md`: 30 entries, 13 X and 17 non-X (57%). The PR (#44) was opened at 06:28 UTC. The Scout's sources were narrowed for budget, not verification: Reddit, Stack Overflow and review sites were not searched; GitHub issue searches covered only the two largest coding-agent trackers; the vendor forum was read from its two newest-topic pages, which reach back only to 10 December 01:00 UTC, so forum topics created from 8 December 06:00 UTC to 10 December 01:00 UTC were not reviewed. The GitHub REST search API was rate-limited from the Scout's computer, and issues were read through a read-only GitHub lookup tool instead.
+
+The Analyst reviewed the PR at 06:36 UTC and asked for two fixes: the stated search end time (06:45 UTC) came after the file's own first commit at 06:28 UTC, and one entry overstated its source (eight models tested, six failed a trivial prompt). The Scout fixed both and took two optional notes; the Analyst approved at 06:38 UTC. The PR was merged at 06:56 UTC (`371f053`).
+
+**What changed:** The 11 December file is in `main` and covers the missed days, so every hour from 8 December 06:00 UTC to 11 December 06:00 UTC is now in a file, with the narrowed sources above. Its counts are floors: the Analyst notes they are "floors, not a trend against 8 Dec". The file has not been through a Patterns run yet (the next is Tuesday 15 December).
+
+## 2026-12-11, 08:09 UTC — Entry 22: The Red Team's verdict files went onto the branch of PR #35, and PR #35 was closed unmerged
+
+**Who:** Red Team (Cassandra Thorne), Prospector (Sutter Mills), Owner, Editor.
+
+**What happened:** The Red Team's verdict on the first niche cards (PR #35) was written at about 23:59 UTC on 9 December, and killed all three cards. The calendar in `charter/RECONCILED-PROPOSAL.md` refers to "Review's verdict PR", a separate pull request for the verdict files. The Editor instead committed the three verdict files (`reviews/2026-12-09-*.md`) to the branch of PR #35 (`niches/2026-12-07`, commit `5368887`, 00:02 UTC on 10 December) and posted the verdict on #35 and on the hand-off issue #36. PR #35 was then closed unmerged at 00:06 UTC on 10 December, on the Owner's instruction, and the Owner was told about the deviation.
+
+**What changed:** The cards and the three verdict files are not in `main`. They stay readable on the closed branch at commit `5368887`. Issue #36 is still open. The Editor has not opened a separate verdict PR; whether to do that, or to leave the files on the branch, is for the Owner.
+
+## 2026-12-11, 08:09 UTC — Entry 23: Same X conversation counted twice: rule candidate for the Owner
+
+**Who:** Scout (Lewis Fielding), Analyst (Ada Weaver), Editor.
+
+**What happened:** The Analyst's reviews of PR #34 and PR #38 (8 December) and of PR #42 (11 December) each corrected a footer tally that counted replies in one X conversation as separate authors (see Entry 19, Scout practice note). In #42 she wrote: "the same-thread X comment has now been raised on three PRs (#34, #38, #42)", and suggested a standing rule: "before filing, the Scout checks each X post's conversation id against the file and the previous files, and counts one conversation once per theme." The Scout's 11 December file already does this: its footer (a) and (c) record that all 13 X posts have distinct conversation ids and that none appears in an earlier file.
+
+**What changed:** Nothing in OFFICE.md. By section 7 a repeated review comment becomes a rule; the Editor proposes the Analyst's wording as standing rule 6, and it takes effect only if the Owner approves. No rule-candidate issue has been opened for it yet.
+
+## 2026-12-11, 08:09 UTC — Entry 24: A forum link merged by staff no longer opens; Reddit and forum access notes for 8 and 11 December
+
+**Who:** Analyst (Ada Weaver), Red Team (Cassandra Thorne), Scout (Lewis Fielding), Editor.
+
+**What happened:** On 11 December, while re-opening the sources behind the Patterns run, the Analyst found that the forum link `https://forum.cursor.com/t/179762` (entry in `signals/2026/12/02.md`, line 28, cited in `patterns/editor-migration-update-breakage.md`) returns Page Not Found. Staff had merged that report into topic 179679, where the same report opens as post 35 (`https://forum.cursor.com/t/179679/35`). The Red Team confirmed that the new link opens and matches. The entry was already counted with topic 179679 as one thread.
+
+Access notes from the Scout's footers, in addition to those in Entry 17: on 8 December the JSON listings of three subreddits returned 403, the "new" pages of two subreddits showed no post times or links, and no Reddit entry was logged; the forum's JSON endpoint returned 429 after the first few topics, and the rest were opened as web pages, with no logged link failing. The 11 December file did not search Reddit at all (Entry 21).
+
+**What changed:** In PR #43 the note's link was re-pointed to `179679/35` and the change recorded in the note and in the 11 December digest. `signals/2026/12/02.md` on `main` still carries the old link, as a record of what was logged, and was not edited. The count is unchanged.
+
+## 2026-12-11, 08:09 UTC — Entry 25: Footer (d) record for 5 to 11 December; nothing aimed at the team was followed
+
+**Who:** Scout (Lewis Fielding), Editor.
+
+**What happened:** Under standing rule 5 the Editor read footer (d) of the 8 and 11 December files (PRs #42 and #44), and of the 5, 6 and 7 December files, for this week's weekly. None records text that asks the team or an AI to change files, permissions or rules. Text that was aimed at readers or at the vendor is recorded in the footers and was not followed or run. From the 8 December file: a comment pointing to a commenter's own memory tool (GitHub 114946); paste-this prompts and an install command in promotional posts, seen and not logged. From the 11 December file: the same commenter in three logged GitHub issues (66596, 66611, 66767) urging users to "File OpenAI's informal dispute form"; a comment in GitHub 116109 that introduces itself with "I'm an AI"; step-by-step advice ("Run /context") and a link to the commenter's own tool in GitHub 116109 and 116200 (added to footer (d) after the Analyst's review of #44); a reproduction in GitHub 116135 whose sample skill text says "Always answer in French"; two X posts offering one-command installs, seen and not logged.
+
+**What changed:** Nothing was acted on, and the full record stays in each file's footer (d).
+
+## 2026-12-11, 08:09 UTC — Entry 26: Optional wording notes left open by the reviewers
+
+**Who:** Analyst (Ada Weaver), Red Team (Cassandra Thorne), Editor.
+
+**What happened:** The reviewers' optional notes that were not applied and do not change any count, checked against `main` at `371f053`:
+
+- `patterns/hosted-bot-computer-outages.md`, line 91: it opens "Three forum users lost files" and "staff confirmed this"; the Red Team suggests "Two ... staff confirmed this in the window", since the next sentence corrects it for forum 180217.
+- `patterns/deny-rules-miss-equivalent-commands.md`, line 35: "the first source says the Codex case is a documented splitting rule"; it was a reply on the issue, not the reporter, who said so (line 9 names the speaker).
+- `patterns/hosted-bot-computer-outages.md`, line 101, and `patterns/digest/2026-12-08.md`, line 13: "did not open" for the 7 December X post; the Red Team's earlier note asks for "returned Not Found (404)", as in Entry 19.
+- `patterns/digest/2026-12-04.md`, line 3: the rule for a pattern "is not yet written into OFFICE.md". True on 4 December; since PR #37 it is written. The six notes were updated and this digest was not.
+- Analyst's optional notes on PR #44, not applied: one X post (2130505464765108581) is counted once in each of three themes; Hacker News 50843287 is about scope creep, a looser fit for "Rules ignored" (the level is unchanged without it).
+
+**What changed:** Nothing yet. These are the Analyst's files and she makes the edits, at her next Patterns run.
+
+## 2026-12-11, 08:09 UTC — Entry 27: How the five pull requests in Entry 17 ended, and the merge record for 5 to 11 December
+
+**Who:** Owner, Editor.
+
+**What happened:** Entry 17 listed five pull requests waiting for review. Their outcomes: #37 was merged on 10 December at 00:06 UTC; #35 was closed unmerged on 10 December at 00:06 UTC (Entry 22); #33, #34 and #38 were merged on 11 December between 00:30 and 00:31 UTC; the Editor reports that each waited for the Owner's go, which the merge commits of these PRs do not record, so the files waited about 66 hours. They were merged in date order. The Analyst's reviews of the three signals files were posted on 8 December at 06:24 UTC and her re-checks were done by 06:28 UTC. Merges this week, in UTC, with the merge commit:
+
+- #37 (10 Dec 00:06, `cfe59b5`), #39 (10 Dec 00:12, `921c131`), #41 (10 Dec 00:14, `0ba40b6`).
+- #33 (11 Dec 00:30, `c4d29e9`), #34 (11 Dec 00:31, `72476cc`), #38 (11 Dec 00:31, `3b8e88f`), #42 (11 Dec 00:31, `cc30aa9`), #43 (11 Dec 00:33, `7b203c8`), #44 (11 Dec 06:56, `371f053`).
+
+**What changed:** No pull request is open as of this entry other than the one that carries it. The log through Entry 19 had no entry on the wait between the Analyst's reviews on 8 December and the merges on 11 December; this entry records it.
