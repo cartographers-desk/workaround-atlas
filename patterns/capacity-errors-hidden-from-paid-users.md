@@ -84,7 +84,7 @@ no clear trend, at a high level. New authors per day: 1, 2 and 1 on 1-3 Dec, non
 
 ## Confidence
 
-pattern (29 unrelated authors, 3 source types). Caveat: almost all of it concerns one vendor's coding agent in one week: 25 of the 29 (the other four name three other vendors' tools).
+pattern (29 unrelated authors, 3 source types). Caveat: almost all of it concerns one vendor's coding agent in one week: 25 of the 29 (the other four name two other vendors' tools: Google's Antigravity and Gemini models, three authors, and Anthropic's Claude Code, one author).
 
 ## Sources this rests on
 

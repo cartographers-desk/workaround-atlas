@@ -56,7 +56,7 @@ steady (new authors per day: 1 on 2 Dec, none on 3 and 4 Dec, then 3, 2, 1 and 4
 
 ## Confidence
 
-pattern (11 unrelated authors, 4 source types). No longer thin, though ten of the eleven authors fall on 5-8 Dec. Products named: several vendors' tools, as before.
+pattern (11 unrelated authors, 4 source types). No longer thin, though ten of the eleven authors fall on 5-8 Dec. Products named: several vendors' tools, as before. Forum 180159, the only vendor-forum source, is, on the user's and staff's account, a queued-notice resume, not an agent choosing costly steps; without it the note is 10 authors and 3 source types, still a pattern.
 
 ## Sources this rests on
 
