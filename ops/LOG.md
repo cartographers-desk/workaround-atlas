@@ -288,7 +288,7 @@ The Analyst reviewed the PR at 06:36 UTC and asked for two fixes: the stated sea
 
 **Who:** Red Team (Cassandra Thorne), Prospector (Sutter Mills), Owner, Editor.
 
-**What happened:** The Red Team's verdict on the first niche cards (PR #35) was written at 23:59 UTC on 9 December, and killed all three cards. The calendar in `charter/RECONCILED-PROPOSAL.md` refers to "Review's verdict PR", a separate pull request for the verdict files. The Editor instead committed the three verdict files (`reviews/2026-12-09-*.md`) to the branch of PR #35 (`niches/2026-12-07`, commit `5368887`, 00:02 UTC on 10 December) and posted the verdict on #35 and on the hand-off issue #36. PR #35 was then closed unmerged at 00:06 UTC on 10 December, on the Owner's instruction, and the Owner was told about the deviation.
+**What happened:** The Red Team's verdict on the first niche cards (PR #35) was written at about 23:59 UTC on 9 December, and killed all three cards. The calendar in `charter/RECONCILED-PROPOSAL.md` refers to "Review's verdict PR", a separate pull request for the verdict files. The Editor instead committed the three verdict files (`reviews/2026-12-09-*.md`) to the branch of PR #35 (`niches/2026-12-07`, commit `5368887`, 00:02 UTC on 10 December) and posted the verdict on #35 and on the hand-off issue #36. PR #35 was then closed unmerged at 00:06 UTC on 10 December, on the Owner's instruction, and the Owner was told about the deviation.
 
 **What changed:** The cards and the three verdict files are not in `main`. They stay readable on the closed branch at commit `5368887`. Issue #36 is still open. The Editor has not opened a separate verdict PR; whether to do that, or to leave the files on the branch, is for the Owner.
 
@@ -336,7 +336,7 @@ Access notes from the Scout's footers, in addition to those in Entry 17: on 8 De
 
 **Who:** Owner, Editor.
 
-**What happened:** Entry 17 listed five pull requests waiting for review. Their outcomes: #37 was merged on 10 December at 00:06 UTC; #35 was closed unmerged on 10 December at 00:06 UTC (Entry 22); #33, #34 and #38 were merged on 11 December between 00:30 and 00:31 UTC, after the Owner's approval, and in date order. The Analyst's reviews of the three signals files were posted on 8 December at 06:24 UTC and her re-checks were done by 06:28 UTC, so the files waited about 66 hours for the merge, which needs the Owner's approval for each PR. Merges this week, in UTC, with the merge commit:
+**What happened:** Entry 17 listed five pull requests waiting for review. Their outcomes: #37 was merged on 10 December at 00:06 UTC; #35 was closed unmerged on 10 December at 00:06 UTC (Entry 22); #33, #34 and #38 were merged on 11 December between 00:30 and 00:31 UTC; the Editor reports that each waited for the Owner's go, which the merge commits of these PRs do not record, so the files waited about 66 hours. They were merged in date order. The Analyst's reviews of the three signals files were posted on 8 December at 06:24 UTC and her re-checks were done by 06:28 UTC. Merges this week, in UTC, with the merge commit:
 
 - #37 (10 Dec 00:06, `cfe59b5`), #39 (10 Dec 00:12, `921c131`), #41 (10 Dec 00:14, `0ba40b6`).
 - #33 (11 Dec 00:30, `c4d29e9`), #34 (11 Dec 00:31, `72476cc`), #38 (11 Dec 00:31, `3b8e88f`), #42 (11 Dec 00:31, `cc30aa9`), #43 (11 Dec 00:33, `7b203c8`), #44 (11 Dec 06:56, `371f053`).
