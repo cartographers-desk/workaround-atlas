@@ -1,6 +1,6 @@
 # Capacity errors and silent waits stall agent runs, and the product does not say so
 
-Users get "at capacity" or high-traffic errors, long silent waits or stalled runs, and cannot tell an outage from an account problem. Updated 8 Dec 2026 with the 4-7 Dec files: most new reports say quota was left and the errors follow the account, as users report it.
+Users get "at capacity" or high-traffic errors, long silent waits or stalled runs, and cannot tell an outage from an account problem. Updated 8 Dec 2026 with the 4-7 Dec files: most new reports say quota was left and the errors follow the account, as users report it. Updated 11 Dec 2026 with the 8 Dec file.
 
 ## Signals
 
@@ -46,32 +46,46 @@ From `signals/2026/12/07.md`:
 - [complaint] A Plus user says the Codex desktop app has been virtually unusable since 5 December: every attempt returns the capacity error, switching models does not help, and work was cut off mid-change while regular ChatGPT works. Two other users in the thread, inside the window, report the same for 3 and for 5 to 6 days. source: https://github.com/openai/codex/issues/66017 (opened by Weaver, 8 Dec 2026)
 - [complaint] A user who pays $500 a month says that for five days most requests end in the capacity error, sometimes after a seven-minute wait, with 41 minutes for a simple answer; two Plus accounts on the same computer and network work fine, and support has not ruled out account-specific restrictions. source: https://www.reddit.com/r/codex/comments/1yetkpy/ (opened by Weaver in a browser, 8 Dec 2026)
 
+From `signals/2026/12/08.md` (open pull request #42, read from its branch):
+
+- [complaint] Replying to a Codex team member, a Pro user says Codex has been down on their account for 5 days with every model at capacity, while other accounts work on the same machine, and reads it as account-level. source: https://x.com/i/status/2130143426033422476 (X, checked by Scout, 8 Dec; re-opened by Weaver, 11 Dec 2026)
+- [complaint] A user says Codex now always reports that the servers are overloaded and asks what is happening. source: https://x.com/i/status/2130143007538327845 (X, checked by Scout, 8 Dec; re-opened by Weaver, 11 Dec 2026)
+- [complaint] A user says they woke up ready to work and Claude Code returned "529 Overloaded". source: https://x.com/i/status/2129853689443803322 (X, checked by Scout, 8 Dec; re-opened by Weaver, 11 Dec 2026) (another vendor's tool, during a short outage that many X posts mentioned on 7 Dec)
+- [complaint] A Pro user on Windows logs 129 capacity rejections from 5 to 8 Dec on every model, each followed by a server-directed wait of usually 300 to 373 seconds (median 339). source: https://github.com/openai/codex/issues/66322 (opened by Weaver, 11 Dec 2026)
+- [complaint] A Plus user says the Codex app sits on "Thinking" with no error for 25 to 30 minutes because the rejection arrives inside a normal response stream and is retried 5 times; their log shows 2 such errors on 2 Dec rising to 111 on 6 Dec. source: https://github.com/openai/codex/issues/66318 (opened by Weaver, 11 Dec 2026) (closed by its author inside the window)
+- [complaint] A Pro user reports that since 6 Dec the first request succeeds and later ones fail with the capacity error on two computers on different networks, while the web chat and the API work and another account on the same machine works. source: https://github.com/openai/codex/issues/66277 (opened by Weaver, 11 Dec 2026) ("same" commenters not counted)
+- [complaint] A team with 3 paid Business seats says Codex has been unusable on all three for about two months while personal accounts work on the same computers, and support has not replied since 30 Nov. source: https://github.com/openai/codex/issues/66149 (opened by Weaver, 11 Dec 2026)
+
 ## Counts
 
-- Signals: 24 (4 before this run, 20 from the 4-7 Dec files)
-- Types: 21 complaint, 1 workaround, 1 attempt, 1 wish
-- Unrelated authors: 22 (4 before; new authors: 8 on 5 Dec, 6 on 6 Dec, 4 on 7 Dec). Three 6 Dec X replies sit in one conversation under one post and count as one author; "same here" commenters on 65693, 65794, 66102 and 66017 are not counted. X authors distinct by author id across all files; GitHub, forum and Hacker News authors distinct; commenters and same-thread replies not counted.
+- Signals: 31 (24 before this run, 7 from the 8 Dec file)
+- Types: 28 complaint, 1 workaround, 1 attempt, 1 wish
+- Unrelated authors: 29 (22 before, being 4 earlier and new authors 8 on 5 Dec, 6 on 6 Dec, 4 on 7 Dec; 7 new on 8 Dec: 3 X, 4 GitHub). No 8 Dec X post shares an author or a conversation with any earlier cited X post. Three 6 Dec X replies sit in one conversation under one post and count as one author; "same here" commenters on 65693, 65794, 66102, 66017 and 66277 are not counted. X authors distinct by author id across all files; GitHub, forum and Hacker News authors distinct; commenters and same-thread replies not counted.
 - Source types: 3 (GitHub issue, Reddit, X)
 - First seen: 2026-12-01
-- Last seen: 2026-12-07
-- X vs non-X: 8 X, 14 non-X authors (12 GitHub, 2 Reddit).
+- Last seen: 2026-12-08
+- X vs non-X: 11 X, 18 non-X authors (16 GitHub, 2 Reddit).
 
 ## Observed
 
 From 5 Dec more reports appear. Most name Codex (desktop, CLI or cloud); two name Gemini models (one X post on Gemini 4 Neon, one on a Gemini API model returning 503 "overloaded" while free models answer). Users report "Selected model is at capacity" on every model, followed by server-directed waits of about 300 to 375 seconds, so that one or two steps get through every few minutes. Several say quota was largely unused (for example 94% unused, about 10% used and 0% used). Users ran their own tests: one account against another on the same machine and network (GitHub 65794, Reddit 1yetkpy), web chat against Codex with the same model (X and GitHub 65901), and multi-day log counts (163 errors over 52 threads; 44 rejections adding up to 251 minutes, all inside HTTP 200 responses). One user says support told them access was "temporarily limited"; one moved to a competitor on 4 Dec; one built proxy logic to rotate accounts; one asked a session viewer to read the stall reasons from a local log database. Users ask for errors that say which layer failed.
 
+8 Dec adds seven authors. Six name Codex and one names Claude Code ("529 Overloaded"). Two more users counted rejections from their own logs (129 over 5-8 Dec; a rise from 2 a day to 111 a day), one describes a silent stall of 25 to 30 minutes with no error shown, one ran the account-swap test on two networks, and a team of three paid seats says the problem has lasted about two months with no support reply since 30 Nov.
+
 ## Inferred
 
 As users report it, "at capacity" behaves like a per-account restriction or routing problem rather than global load; that is the users' reading and is not shown by the vendor. Either way, the product does not say which it is, so users spend effort building evidence and workarounds (side-by-side accounts, log mining, proxy rotation). The multi-minute retry wait, not the error itself, is what stops long agent runs. This sits next to the usage-limits note but is kept apart: these users mostly say quota was left. Inferred.
 
+The silent stall (a rejection retried inside a normal response, shown as "Thinking") is the clearest case yet of the product not saying which layer failed. Inferred.
+
 ## Trend
 
-no clear trend. New authors per day: 1, 2 and 1 on 1-3 Dec, none on 4 Dec, then 8, 6 and 4 on 5-7 Dec. The jump on 5 Dec is clear; the fall after it is not, because the 6 Dec file left out eight more reports seen in the window to keep the file to size, and several posts describe one continuing problem since about 3 Dec rather than new ones.
+no clear trend, at a high level. New authors per day: 1, 2 and 1 on 1-3 Dec, none on 4 Dec, then 8, 6, 4 and 7 on 5-8 Dec. The jump on 5 Dec is clear and holds; after it the counts neither rise nor fall clearly, because the 6 Dec file left out eight more reports seen in the window to keep the file to size, and several posts describe one continuing problem since about 3 Dec rather than new ones. No signals files for 9 and 10 Dec were available at this run.
 
 ## Confidence
 
-pattern (22 unrelated authors, 3 source types). Caveat: almost all of it concerns one vendor's coding agent in one week.
+pattern (29 unrelated authors, 3 source types). Caveat: almost all of it concerns one vendor's coding agent in one week: 25 of the 29 (the other four name two other vendors' tools: Google's Antigravity and Gemini models, three authors, and Anthropic's Claude Code, one author).
 
 ## Sources this rests on
 
-Every link above was opened or re-opened by Weaver on 8 Dec 2026 UTC and every one opened: X posts by status id with read-only X tools, GitHub issues through a read-only reader, forum topics and Hacker News items directly, Reddit posts read-only in a browser. No Weaver additions.
+Every link above from earlier files was opened or re-opened by Weaver on 8 Dec 2026 UTC and every one opened: X posts by status id with read-only X tools, GitHub issues through a read-only reader, forum topics and Hacker News items directly, Reddit posts read-only in a browser. The links from the 8 Dec file were opened or re-opened by Weaver on 11 Dec 2026 UTC and every one opened: X posts by status id with read-only X tools, GitHub issues through a read-only reader, forum topics through the forum's public JSON, Hacker News items through the public item API, Reddit posts read-only in a browser. Publication times of the 8 Dec sources fall inside the file's window. No Weaver additions.

@@ -1,6 +1,6 @@
 # Hosted bot computers go down or stop answering for days, and resets and updates often do not help
 
-On one vendor's hosted bot machines, users report multi-day outages, a machine that answers shell commands but not screen or browser actions, or a replacement machine that started blank; official updates and resets often did not help, and some users avoid the reset for fear of losing files. Staff restored the machine in all seven threads within about 12 hours of the post. (Statement updated on 3 Dec 2026.) Updated 8 Dec 2026: from 5 Dec reports multiply, now appear on X as well as the forum, and include machines replaced without any action by the user and coming back without their files; staff reply times were not re-measured for the new threads.
+On one vendor's hosted bot machines, users report multi-day outages, a machine that answers shell commands but not screen or browser actions, or a replacement machine that started blank; official updates and resets often did not help, and some users avoid the reset for fear of losing files. Staff restored the machine in all seven threads within about 12 hours of the post (this covers the first seven threads only). (Statement updated on 3 Dec 2026.) Updated 8 Dec 2026: from 5 Dec reports multiply, now appear on X as well as the forum, and include machines replaced without any action by the user and coming back without their files; staff reply times were not re-measured for the new threads. Updated 11 Dec 2026 with the 8 Dec file: staff now give two causes in their replies, memory exhaustion and saved copies too large for a new computer's disk.
 
 ## Signals
 
@@ -60,34 +60,50 @@ From `signals/2026/12/07.md`:
 
 Not counted (Not Found): the 7 Dec X post 2129681119188562417 (a user telling a support account their desktop and browser had been down for weeks), logged by the Scout as `X, checked by Scout`. On 8 Dec 2026 lookups by status id returned Not Found (404) while control posts opened in the same call. The cause is unknown (deleted, suspended, made private or otherwise unpublished); it is not a login wall and not shown to be a tool fault. It stays out of the counts (same handling as LOG Entry 14).
 
+From `signals/2026/12/08.md` (open pull request #42, read from its branch):
+
+- [complaint] A user who prepaid a year says their bot computer sat on "starting up" all day on 5 Dec, retries used their whole weekly limit, and they are locked out until 12 Dec; they ask for a reset or a prorated refund. source: https://x.com/i/status/2129833594931511774 (X, checked by Scout, 8 Dec; re-opened by Weaver, 11 Dec 2026) (also in usage-limits-unclear-or-unsignalled)
+- [complaint] A user says their bot computer was frozen about 30% of the night while nearly idle, with about 7 "virtual machine fork" events an hour in its log, and scheduled jobs ran late or were skipped. source: https://x.com/i/status/2129915544996298795 (X, checked by Scout, 8 Dec; re-opened by Weaver, 11 Dec 2026)
+- [complaint] A user says their bot computer has been down since 4 Dec, the only option shown is Reset, which would wipe their work files, and support has not replied. source: https://x.com/i/status/2129945096351084775 (X, checked by Scout, 8 Dec; re-opened by Weaver, 11 Dec 2026)
+- [workaround] A user traced repeated freezes to one connector and uninstalled it. source: https://x.com/i/status/2130153453901283420 (X, checked by Scout, 8 Dec; re-opened by Weaver, 11 Dec 2026)
+- [complaint] A forum user reports their bot computer unreachable from the afternoon of 7 Dec, with a load average of about 750, around 25 agent desktops and memory full; staff said a second Reset restored it from a morning save, that it ran out of memory, and that nothing currently limits how many bots work at once. source: https://forum.cursor.com/t/180197 (opened by Weaver, 11 Dec 2026)
+- [complaint] A paying Ultra customer reports a second outage in two days, every command failing or hanging, and Update backing out without an error; staff said the computer was rebuilt from the last save and each freeze followed running out of memory. source: https://forum.cursor.com/t/180173 (opened by Weaver, 11 Dec 2026)
+- [complaint] A forum user reports desktop and browser unresponsive from 7 Dec and most of their work folder gone, because the restore needed 122.2 GiB with 119.3 GiB free; staff said the files are saved and offered a rebuild on a larger disk. source: https://forum.cursor.com/t/180212 (opened by Weaver, 11 Dec 2026)
+- [complaint] A forum user reports that after a replacement on 5 Dec the restore failed with a "store larger than disk" error and most of about a month of files did not return; a second Reset on 7 Dec failed. source: https://forum.cursor.com/t/180217 (opened by Weaver, 11 Dec 2026)
+- [complaint] An Ultra subscriber says all project files disappeared on 29 Nov without a reset and the computer was unreachable for nine days; staff said it was replaced while asleep and the saved copy was larger than the new disk, so it started empty. source: https://forum.cursor.com/t/180211 (opened by Weaver, 11 Dec 2026)
+
 ## Counts
 
-- Signals: 31 (7 before this run, 24 from the 4-7 Dec files)
-- Types: 30 complaint, 1 workaround
-- Unrelated authors: 31 (7 before; new authors: 2 on 4 Dec, 7 on 5 Dec, 8 on 6 Dec, 7 on 7 Dec). X authors distinct by author id across all files; GitHub, forum and Hacker News authors distinct; commenters and same-thread replies not counted. Staff replies and "same problem" replies (180108) not counted.
+- Signals: 40 (31 before this run, 9 from the 8 Dec file)
+- Types: 38 complaint, 2 workaround
+- Unrelated authors: 40 (31 before: 7 earlier, then new authors 2 on 4 Dec, 7 on 5 Dec, 8 on 6 Dec, 7 on 7 Dec; 9 new on 8 Dec: 4 X, 5 vendor forum). X authors distinct by author id across all files; GitHub, forum and Hacker News authors distinct; commenters and same-thread replies not counted. Staff replies and "same problem" replies (180108) not counted.
 - Source types: 2 (vendor forum, X)
 - First seen: 2026-12-01
-- Last seen: 2026-12-07
-- X vs non-X: 6 X, 25 non-X authors (25 vendor forum).
+- Last seen: 2026-12-08
+- X vs non-X: 10 X, 30 non-X authors (30 vendor forum).
 
-Within it: a computer reset or replaced without the user's action, losing files, packages, logins or settings, 4 authors (forum 180084, 180120 and 180078; X 2129742129425522885); no outbound internet, 2 authors (forum 180088, 180118).
+Within it: a computer reset or replaced without the user's action, losing files, packages, logins or settings, 7 authors (4 before: forum 180084, 180120 and 180078, X 2129742129425522885; plus forum 180212, 180217 and 180211 on 8 Dec, all a saved copy too large to restore onto the new computer's disk); no outbound internet, 2 authors (forum 180088, 180118; unchanged); quota used up by retries during an outage, 1 author (8 Dec, X 2129833594931511774).
 
 ## Observed
 
 From 4 to 7 Dec users report machines stuck on "starting up" for one to four days, screen and browser dead while the shell still answers, every command timing out (after about 14 minutes, or 840 seconds), Update and Reset failing or reverting, and outbound internet failing while other checks pass. Four users report a machine swapped or reset on its own: work folders back empty, a browser profile and sign-ins lost, locked-down folder permissions undone, installed packages gone after each update (one user moved file sync off the machine after empty folders were deleted to the cloud bin). Several say support closed follow-ups as duplicates, asked them not to reset, or has not replied. Staff replies inside the windows: machines rebuilt from saved files, sometimes on a larger disk or a fresh empty disk; on 7 Dec staff called it a known issue since 5 Dec with machines short of memory; one rebuild needed apps and packages reinstalling. User diagnostics vary: one restore needed about 232 GiB against about 120 GiB free; another user states the disk is not full; another's disk was at 100% of 128 GB.
 
+8 Dec adds nine authors. Three forum users lost files because the saved copy was larger than the new computer's disk (122.2 GiB needed against 119.3 GiB free in one case); staff confirmed this and offered rebuilds on larger disks, in one thread for a replacement made on 29 Nov. For forum 180217, though, staff gave no cause inside the window: the user's own "store larger than disk" error is the in-window evidence, and staff's reply on 8 Dec 17:33 UTC, after the window, puts the size on a folder tree of about 470 GB that one of the user's bots wrote back, saying extra disk space would not change it. Two forum threads were answered with running out of memory, one with about 25 agent desktops on one computer, and staff said nothing currently limits how many bots work at once. On X, users report an idle computer frozen about 30% of the night, a weekly limit used up by start-up retries, Reset as the only option offered, and one user who removed a connector to stop freezes.
+
 ## Inferred
 
 The failure is not one cause (disk size, memory, network and automatic replacement all appear, as users and staff report it), and recovery still needs staff. Users who treat the machine as durable storage lose work when it is swapped, so some move anything stateful off it. One vendor's product only: this note shows a reliability gap in one service, not yet a market-wide need. Inferred.
 
+As staff describe it, two causes recur: memory exhaustion when many bots share one computer, and restores that fail when the saved copy is larger than the new disk. That is the vendor's account in replies, not something we have checked. Inferred.
+
 ## Trend
 
-rising. New authors per day: 3, 2 and 2 on 1-3 Dec, 2 on 4 Dec, then 7, 8 and 7 on 5-7 Dec (the 7 Dec count excludes the post that did not open). Staff named a known issue from 5 Dec, which fits the step up.
+steady, at a high level. New authors per day: 3, 2 and 2 on 1-3 Dec, 2 on 4 Dec, then 7, 8, 7 and 9 on 5-8 Dec (the 7 Dec count excludes the post that did not open). Staff named a known issue from 5 Dec; that it fits the step up is our inference. The step up came on 5 Dec; 9 on 8 Dec is not a clear further rise. Changed from rising. No signals files for 9 and 10 Dec were available at this run.
 
 ## Confidence
 
-pattern (31 unrelated authors, 2 source types: vendor forum and X). Caveat: every report concerns one vendor's hosted machines, and 25 of the 31 authors are on that vendor's own forum. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is now written into OFFICE.md.
+pattern (40 unrelated authors, 2 source types: vendor forum and X). Caveat: every report concerns one vendor's hosted machines, and 30 of the 40 authors are on that vendor's own forum. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is now written into OFFICE.md.
 
 ## Sources this rests on
 
-Every link above was opened or re-opened by Weaver on 8 Dec 2026 UTC and every one opened: X posts by status id with read-only X tools, GitHub issues through a read-only reader, forum topics and Hacker News items directly, Reddit posts read-only in a browser. The seven earlier forum topics were re-opened too and opened. No Weaver additions.
+Every link above from earlier files was opened or re-opened by Weaver on 8 Dec 2026 UTC and every one opened: X posts by status id with read-only X tools, GitHub issues through a read-only reader, forum topics and Hacker News items directly, Reddit posts read-only in a browser. The seven earlier forum topics were re-opened too and opened. The links from the 8 Dec file were opened or re-opened by Weaver on 11 Dec 2026 UTC and every one opened: X posts by status id with read-only X tools, GitHub issues through a read-only reader, forum topics through the forum's public JSON, Hacker News items through the public item API, Reddit posts read-only in a browser. Publication times of the 8 Dec sources fall inside the file's window. No Weaver additions.

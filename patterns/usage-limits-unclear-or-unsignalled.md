@@ -1,6 +1,6 @@
 # Usage limits are unclear, inconsistent, or poorly signalled, and some drain faster than users expect
 
-Paid users cannot reliably tell which limit applies, how much is left, or when it will trip, and some report allowance disappearing in a day or without a warning. Updated 3 Dec 2026 with the 2 and 3 Dec files. Per day: 4 unrelated authors on 30 Nov, 5 on 1 Dec, 5 on 2 Dec, 7 on 3 Dec. Updated 8 Dec 2026 with the 4-7 Dec files.
+Paid users cannot reliably tell which limit applies, how much is left, or when it will trip, and some report allowance disappearing in a day or without a warning. Updated 3 Dec 2026 with the 2 and 3 Dec files. Per day: 4 unrelated authors on 30 Nov, 5 on 1 Dec, 5 on 2 Dec, 7 on 3 Dec. Updated 8 Dec 2026 with the 4-7 Dec files. Updated 11 Dec 2026 with the 8 Dec file.
 
 ## Signals
 
@@ -89,21 +89,35 @@ From `signals/2026/12/07.md`:
 - [wish] A user hit Claude's limit halfway through a bug fix, switched to Codex, got the same fix they had just made, and wishes they could open the same conversation in Codex and carry on. source: https://x.com/i/status/2129731427130315194 (X, checked by Scout, 7 Dec; re-opened by Weaver, 8 Dec 2026) (also in session-handoff-between-agents)
 - [workaround] A user advises that near 95% of a usage limit you tell the model to stop and write a .md file with the session's work context for the next model to pick up. source: https://x.com/i/status/2129805677757665639 (X, checked by Scout, 7 Dec; re-opened by Weaver, 8 Dec 2026) (reply in the same X conversation as the entry two above; counted once with it; also in session-handoff-between-agents)
 
+From `signals/2026/12/08.md` (open pull request #42, read from its branch):
+
+- [complaint] An Ultra user says Claude Code burned about half their weekly limit overnight in a loop: 6 rebuilds in 8 hours against a written rule to build once when done. source: https://x.com/i/status/2129828851375087966 (X, checked by Scout, 8 Dec; re-opened by Weaver, 11 Dec 2026) (also in instruction-file-rules-not-enforced)
+- [complaint] A user who prepaid a year says a bot computer stuck on "starting up" all day on 5 Dec, and the retries used their whole weekly limit; they are locked out until 12 Dec. source: https://x.com/i/status/2129833594931511774 (X, checked by Scout, 8 Dec; re-opened by Weaver, 11 Dec 2026) (also in hosted-bot-computer-outages)
+- [complaint] Replying in the 7 Dec thread already listed here, a user says that after hitting the Claude limit mid-build the next tool had no idea what broke, and they built a small tool to see the limit coming. source: https://x.com/i/status/2129892710895247523 (X, checked by Scout, 8 Dec; re-opened by Weaver, 11 Dec 2026) (same X conversation as 2129679833244619011; counted once with it)
+- [complaint] A Plus user on the Codex CLI reports about 70% of the 5-hour allowance used within 10 minutes, and about 99% in 18 minutes on 7 Dec, with a cache hit rate of about 98.77%. source: https://github.com/openai/codex/issues/66165 (opened by Weaver, 11 Dec 2026)
+- [complaint] A user says Codex launched four high-effort subagents after they switched a conversation to high effort, and a resumed 20-minute turn ended at their usage limit. source: https://github.com/openai/codex/issues/66212 (opened by Weaver, 11 Dec 2026) (also in agents-spend-without-asking)
+- [complaint] A Max user says one prompt used their whole five-hour allowance in 17 minutes: two workflows with 11 subagents, all of which ended in errors, with no result. source: https://github.com/anthropics/claude-code/issues/114796 (opened by Weaver, 11 Dec 2026) (also in agents-spend-without-asking)
+- [complaint] A Pro user says one full 5-hour session now takes about 18% of their weekly limit, so a week holds 5 to 6 sessions, and says it used to be more than twice as much. source: https://github.com/anthropics/claude-code/issues/114871 (opened by Weaver, 11 Dec 2026)
+- [complaint] A user asked Claude to turn on remote control across existing desktop sessions; it messaged 14 other sessions and the five-hour allowance went from about 50% to 100% almost at once, with no warning. source: https://github.com/anthropics/claude-code/issues/114855 (opened by Weaver, 11 Dec 2026) (also in agents-spend-without-asking)
+- [complaint] A forum user reports that after a usage reset an agent chat stopped at its limit resumed by itself and kept calling the model on the new allowance until they pressed Stop; staff said queued notices can start a follow-up on their own, and the author says it used about 15% of the month's quota. source: https://forum.cursor.com/t/180159 (opened by Weaver, 11 Dec 2026) (also in agents-spend-without-asking)
+
 ## Counts
 
-- Signals: 56 (21 before this run, 35 from the 4-7 Dec files)
-- Types: 43 complaint, 8 workaround, 4 wish, 1 attempt
-- Unrelated authors: 55 (21 before; new authors: 10 on 4 Dec, 6 on 5 Dec, 8 on 6 Dec, 10 on 7 Dec). The two 7 Dec X posts in one conversation count as one author. X authors distinct by author id across all files; GitHub, forum and Hacker News authors distinct; commenters and same-thread replies not counted. The Reddit 40%-of-a-week post (1yen4d6), which the Scout counted here, is not counted: the post's complaint is erased files, not the limit (see agent-cleanup-deletes-needed-files).
+- Signals: 65 (56 before this run, 9 from the 8 Dec file)
+- Types: 52 complaint, 8 workaround, 4 wish, 1 attempt
+- Unrelated authors: 63 (55 before: 21 earlier, then new authors 10 on 4 Dec, 6 on 5 Dec, 8 on 6 Dec, 10 on 7 Dec; 8 new on 8 Dec: 2 X, 5 GitHub, 1 vendor forum). X 2129892710895247523 replies in the 7 Dec conversation already counted here and adds no author. The two 7 Dec X posts in one conversation count as one author. X authors distinct by author id across all files; GitHub, forum and Hacker News authors distinct; commenters and same-thread replies not counted. The Reddit 40%-of-a-week post (1yen4d6), which the Scout counted here, is still not counted: the post's complaint is erased files, not the limit (see agent-cleanup-deletes-needed-files).
 - Source types: 5 (X, GitHub issue, vendor forum, Reddit, Hacker News)
 - First seen: 2026-11-30
-- Last seen: 2026-12-07
-- X vs non-X: 31 X, 24 non-X authors (16 GitHub, 6 Reddit, 1 vendor forum, 1 Hacker News).
+- Last seen: 2026-12-08
+- X vs non-X: 33 X, 30 non-X authors (21 GitHub, 6 Reddit, 2 vendor forum, 1 Hacker News).
 
-Within it: quota pools merged (Chat with Codex, and a Codex quota merger), 3 authors (X 2129163030692802852 and 2129614713797632198, Reddit 1yedtyx), read by users as a cut; agents choosing costly work themselves, 4 authors here, tracked in [agents-spend-without-asking](agents-spend-without-asking.md).
+Within it: quota pools merged (Chat with Codex, and a Codex quota merger), 3 authors (X 2129163030692802852 and 2129614713797632198, Reddit 1yedtyx; unchanged), read by users as a cut; agents choosing costly work themselves, 8 authors here (4 new on 8 Dec), tracked in [agents-spend-without-asking](agents-spend-without-asking.md); quota lost to retries during an outage, 1 author (8 Dec, X), an anecdote.
 
 ## Observed
 
 Across 4-7 Dec users report: allowance gone in minutes (92% to 0% in about 10 minutes; 83% to 0% in under 5 minutes; 50% of a week on one prompt; a whole weekly quota in 6 minutes on a low tier); measured cuts in what a percentage buys (about $20 to about $12 of usage per 1% on one tool; an estimated 40% smaller weekly quota on another after the 1 Dec reset); one Max account burning about 3x faster than an identical second account; a plan recorded as the wrong tier until the user signed out and in; a usage-limit banner while 100% shows left; meters that look carried over after a reset; and quotas merged across chat and coding, read by users as a cut. New explanations users give, as users report it: subagent fan-out, resumed subagent sessions re-reading their history, compaction firing too late, a mid-thread model switch re-sending the thread, and the agent re-checking known state for 183 steps. Two users say a support bot refused to escalate or answered only with automated replies; one says their own assistant gave a wrong answer about overage pricing and $35.73 went in under 30 minutes. Workarounds: routine edits sent to a local model with a dollar-capped API key as fallback, a fixed routing table across model tiers, a script that lists limit-stopped sessions that would auto-resume at the reset (its author announces it as their own tool), and writing a hand-off file before the limit trips.
+
+8 Dec adds eight authors, five of them on GitHub. Users give numbers: about 70% of a 5-hour allowance in 10 minutes despite a cache hit rate of about 98.77%; a whole 5-hour allowance in 17 minutes on 11 failed subagents; one 5-hour session costing about 18% of a week. Three describe the agent's own choices spending the allowance (subagents launched on high effort, messages sent to 14 other sessions, a stopped chat that resumed itself after the reset), and one an unattended loop that ignored a written rule. One says outage retries used a weekly limit.
 
 ## Inferred
 
@@ -111,14 +125,14 @@ Users cannot predict what a unit of work costs, so they meter it themselves, spl
 
 ## Trend
 
-steady, at a high level. New authors per day: 4, 5, 5 and 7 on 30 Nov to 3 Dec; 10, 6, 8 and 10 on 4-7 Dec. The daily files also grew (24 to 35 entries), and as a share of entries the counts do not clearly rise after the 4 Dec high (about 42%, 22%, 25% and 29%). Not called rising.
+steady, at a high level. New authors per day: 4, 5, 5 and 7 on 30 Nov to 3 Dec; 10, 6, 8, 10 and 8 on 4-8 Dec. The daily files also grew (24 to 35 entries), and as a share of entries the counts do not clearly rise after the 4 Dec high (about 42%, 22%, 25% and 29%). The 8 Dec file has 34 entries, so 8 authors is about 24% of entries, inside the earlier range. No signals files for 9 and 10 Dec were available at this run. Not called rising.
 
 ## Confidence
 
-pattern (55 unrelated authors, 5 source types). The strongest note in the atlas. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is now written into OFFICE.md.
+pattern (63 unrelated authors, 5 source types). The strongest note in the atlas. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is now written into OFFICE.md.
 
 ## Sources this rests on
 
-Every link above was opened or re-opened by Weaver on 8 Dec 2026 UTC and every one opened: X posts by status id with read-only X tools, GitHub issues through a read-only reader, forum topics and Hacker News items directly, Reddit posts read-only in a browser. The earlier sources in this note were re-opened too, all opened, including the ten earlier Reddit posts. No Weaver additions.
+Every link above from earlier files was opened or re-opened by Weaver on 8 Dec 2026 UTC and every one opened: X posts by status id with read-only X tools, GitHub issues through a read-only reader, forum topics and Hacker News items directly, Reddit posts read-only in a browser. The earlier sources in this note were re-opened too, all opened, including the ten earlier Reddit posts. The links from the 8 Dec file were opened or re-opened by Weaver on 11 Dec 2026 UTC and every one opened: X posts by status id with read-only X tools, GitHub issues through a read-only reader, forum topics through the forum's public JSON, Hacker News items through the public item API, Reddit posts read-only in a browser. Publication times of the 8 Dec sources fall inside the file's window. No Weaver additions.
 
 Correction, 3 Dec 2026: an earlier draft also counted an X post (a Codex user describing a quiet cap on active chats) that opened on 1 Dec but returned not found on 3 Dec, both to the Editor's check and to a fresh read by status id with the public X tools. A control post from the same file still resolved in the same call, so the 404 is not explained by a general tool failure. The cause of the 404 is unknown. The post is dropped from this note and is not counted. It still did not return at the Friday 4 Dec run.
