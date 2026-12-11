@@ -1,6 +1,6 @@
 # A forced editor migration and update loses sessions, history and settings, and users roll back or patch the client
 
-When one desktop coding tool was moved to a new product and a new agents window on 1-2 Dec, users reported lost or hidden sessions, chats, projects and pins, no way to opt out, broken connections and logins, missing features and a changed privacy setting, and they responded by downgrading, turning off updates or patching the client. Updated 8 Dec 2026 with the 4 and 5 Dec files.
+When one desktop coding tool was moved to a new product and a new agents window on 1-2 Dec, users reported lost or hidden sessions, chats, projects and pins, no way to opt out, broken connections and logins, missing features and a changed privacy setting, and they responded by downgrading, turning off updates or patching the client. Updated 8 Dec 2026 with the 4 and 5 Dec files. Updated 11 Dec 2026: no new signals; one merged forum link re-pointed; trend now dormant.
 
 ## Signals
 
@@ -11,7 +11,7 @@ From `signals/2026/12/02.md`:
 - [complaint] An X user says the app kept restarting itself to update, and after one restart only about half their agents came back by sync, without the last hour of work. source: https://x.com/i/status/2127714196510974078 (X, checked by Scout, 2 Dec; re-opened by Weaver, 3 Dec 2026)
 - [complaint] An X user says the new CLI offers sign-in only through an X subscription, so older subscriptions cannot log in. source: https://x.com/i/status/2127724551660527625 (X, checked by Scout, 2 Dec; re-opened by Weaver, 3 Dec 2026)
 - [complaint] A forum user says after the upgrade no message in local chats goes through; each request fails four times. source: https://forum.cursor.com/t/179679 (opened by Weaver, 3 Dec 2026)
-- [workaround] A forum user says after updating, agent chats fail to connect and folders will not open, and reinstalling the previous version fixes both. Staff merged this into the topic above, so it is counted with it as one thread. source: https://forum.cursor.com/t/179762 (opened by Weaver, 3 Dec 2026)
+- [workaround] A forum user says after updating, agent chats fail to connect and folders will not open, and reinstalling the previous version fixes both. Staff merged this into the topic above, so it is counted with it as one thread. source: https://forum.cursor.com/t/179679/35 (the original topic link, forum 179762, returned Page Not Found on 11 Dec 2026 after the staff merge; the same report opens as post 35 of topic 179679, re-opened by Weaver, 11 Dec 2026)
 - [workaround] A forum user lost their WSL workspaces from the agents window after a "rather silent" update, then downgraded and turned updates off. source: https://forum.cursor.com/t/179739 (opened by Weaver, 3 Dec 2026)
 - [complaint] A forum user says six months of chats are missing after the switch; staff say they were imported but not listed. source: https://forum.cursor.com/t/179673 (opened by Weaver, 3 Dec 2026)
 
@@ -57,12 +57,12 @@ Still one vendor and one event. The general need (safe updates, history that sur
 
 ## Trend
 
-fading (4 new authors on 4 Dec, 1 on 5 Dec, none on 6 or 7 Dec, after 14 over 2 and 3 Dec).
+dormant (no new authors on 6, 7 or 8 Dec; 4 on 4 Dec and 1 on 5 Dec, after 14 over 2 and 3 Dec).
 
 ## Confidence
 
-pattern (19 unrelated authors, 3 source types), with the same caveat as before: one vendor, one event. Expect it to go dormant. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is now written into OFFICE.md.
+pattern (19 unrelated authors, 3 source types), with the same caveat as before: one vendor, one event. Now dormant. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is now written into OFFICE.md.
 
 ## Sources this rests on
 
-Every link above was opened or re-opened by Weaver on 8 Dec 2026 UTC and every one opened: X posts by status id with read-only X tools, GitHub issues through a read-only reader, forum topics and Hacker News items directly, Reddit posts read-only in a browser. The earlier sources were re-opened too and opened. No Weaver additions.
+Every link above was opened or re-opened by Weaver on 8 Dec 2026 UTC and every one opened: X posts by status id with read-only X tools, GitHub issues through a read-only reader, forum topics and Hacker News items directly, Reddit posts read-only in a browser. The earlier sources were re-opened too and opened. Every link was re-opened again on 11 Dec 2026 UTC. All opened except forum 179762, which now returns Page Not Found; staff had merged it into topic 179679, where the same report opens as post 35, so the link was re-pointed. That entry was already counted with topic 179679 as one thread, so no count changes. On 11 Dec, X posts were opened by status id with read-only X tools, GitHub issues through a read-only reader, forum topics through the forum's public JSON, and the Reddit post read-only in a browser. No Weaver additions.

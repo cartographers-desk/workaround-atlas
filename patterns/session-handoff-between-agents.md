@@ -1,6 +1,6 @@
 # Context does not survive compaction, session ends or tool switches, so users keep their own record outside the agent
 
-When compaction runs, a session dies, a limit trips or work moves to another agent, decisions and dead ends are lost, and users write hand-off notes, ledgers or shared documents themselves, or carry results between agents by hand. (Statement widened on 3 Dec 2026; the slug is unchanged.) Updated 8 Dec 2026 with the 5-7 Dec files: more non-X sources, built-in agent memory now named as part of the problem, and the first measurement of what compaction loses.
+When compaction runs, a session dies, a limit trips or work moves to another agent, decisions and dead ends are lost, and users write hand-off notes, ledgers or shared documents themselves, or carry results between agents by hand. (Statement widened on 3 Dec 2026; the slug is unchanged.) Updated 8 Dec 2026 with the 5-7 Dec files: more non-X sources, built-in agent memory now named as part of the problem, and the first measurement of what compaction loses. Updated 11 Dec 2026 with the 8 Dec file: compaction dropping state the user relied on, and memory scoped too narrowly or remembered too much.
 
 ## Signals
 
@@ -55,34 +55,49 @@ From `signals/2026/12/07.md`:
 - [complaint] In a Hacker News thread on agent memory, a user says Claude Code's memories get written as deep truths or decrees, new rules pile on old ones, and the memory fills with contradictory general rules until work degrades. source: https://news.ycombinator.com/item?id=50782175 (opened by Weaver, 8 Dec 2026) (same Hacker News thread as the two 6 Dec comments, story 50779419; counted once with them)
 - [workaround] In the same thread, another user says they disabled Claude Code's memory feature and gave agents a search over past session history instead, which "works alright". source: https://news.ycombinator.com/item?id=50784986 (opened by Weaver, 8 Dec 2026) (same thread; counted once)
 
+From `signals/2026/12/08.md` (open pull request #42, read from its branch):
+
+- [complaint] On Hacker News, a user asks how to give coding agents memory across sessions: they switch between Claude Code, Codex and Cursor, often with several agents on one repo, and each session starts knowing nothing of rules, past decisions or what another agent is changing. source: https://news.ycombinator.com/item?id=50798246 (opened by Weaver, 11 Dec 2026) (this link is the asker's own comment under their Ask HN story, item 50798228; same author)
+- [complaint] Replying in the 7 Dec conversation already listed here, a user says that after hitting a limit mid-build the next tool had no idea what broke. source: https://x.com/i/status/2129892710895247523 (X, checked by Scout, 8 Dec; re-opened by Weaver, 11 Dec 2026) (same X conversation as 2129679833244619011; counted once with it)
+- [workaround] In the same conversation, a user keeps an untracked NEXT.md per session (done, half-done, exact next step, commands to resume) so another agent can pick it up cold. source: https://x.com/i/status/2130146449279082846 (X, checked by Scout, 8 Dec; re-opened by Weaver, 11 Dec 2026) (same X conversation; counted once)
+- [workaround] A user says a model loses an orchestration skill after a few compactions; a reminder to re-read it failed, so they re-insert the active skill files after each compaction summary through a local proxy. source: https://x.com/i/status/2130077471932321908 (X, checked by Scout, 8 Dec; re-opened by Weaver, 11 Dec 2026) (same author as a 5 Dec post in instruction-file-rules-not-enforced; new author for this note)
+- [complaint] A user reports the desktop app auto-compacted an idle session at about half its context window, far below the configured threshold, so they re-checked its rules and task list by hand; another user confirmed it on Windows. source: https://github.com/anthropics/claude-code/issues/114985 (opened by Weaver, 11 Dec 2026)
+- [complaint] A user reports that memories are stored per project, so a correction taught in one repo is lost in every other; the report says the same correction was made about 20 times. source: https://github.com/anthropics/claude-code/issues/114946 (opened by Weaver, 11 Dec 2026)
+- [complaint] In the Hacker News agent-memory thread already listed here, a user says their agents do worse the more they remember, for example treating a passing idea as an agreed decision. source: https://news.ycombinator.com/item?id=50792161 (opened by Weaver, 11 Dec 2026) (story 50779419; counted once with the thread)
+- [workaround] In the same thread, a user says they turned memory off and instead turn the conventions they want into executable code the agent cannot get round. source: https://news.ycombinator.com/item?id=50803790 (opened by Weaver, 11 Dec 2026) (story 50779419; counted once with the thread; also in instruction-file-rules-not-enforced)
+
 ## Counts
 
-- Signals: 28 (10 before this run, 18 from the 4-7 Dec files)
-- Types: 12 workaround, 8 complaint, 7 wish, 1 attempt
-- Unrelated authors: 24 (10 before; new authors: 2 on 5 Dec, 5 on 6 Dec, 7 on 7 Dec). The four Hacker News comments on 6 and 7 Dec are all in one thread (story 50779419) and count as one author across both days; the two 7 Dec X posts in one conversation count as one. X authors distinct by author id across all files; GitHub, forum and Hacker News authors distinct; commenters and same-thread replies not counted.
+- Signals: 36 (28 before this run, 8 from the 8 Dec file)
+- Types: 15 workaround, 13 complaint, 7 wish, 1 attempt
+- Unrelated authors: 28 (24 before: 10 earlier, then new authors 2 on 5 Dec, 5 on 6 Dec, 7 on 7 Dec; 4 new on 8 Dec: 1 X, 2 GitHub, 1 Hacker News). The four Hacker News comments on 6 and 7 Dec are all in one thread (story 50779419) and count as one author across both days; the two 7 Dec X posts in one conversation count as one. Two 8 Dec X posts (2129892710895247523, 2130146449279082846) reply in the 7 Dec conversation 2129679833244619011 and add no author; two 8 Dec Hacker News comments are in story 50779419, already counted once. X authors distinct by author id across all files; GitHub, forum and Hacker News authors distinct; commenters and same-thread replies not counted.
 - Source types: 3 (X, GitHub issue, Hacker News)
 - First seen: 2026-11-30
-- Last seen: 2026-12-07
-- X vs non-X: 16 X, 8 non-X authors (7 GitHub, 1 Hacker News).
+- Last seen: 2026-12-08
+- X vs non-X: 17 X, 11 non-X authors (9 GitHub, 2 Hacker News).
 
-Within it: a hand-written hand-off or checkpoint file as the bridge between tools or sessions, 4 authors (X 2129805677757665639 is in the same conversation as 2129679833244619011 and is counted with it; X 2129771006952984967, 2129573458673897622; GitHub 114703 tested it); built-in agent memory distrusted or turned off, one Hacker News thread (four commenters, counted once), so an anecdote inside the note.
+Within it: a hand-written hand-off or checkpoint file as the bridge between tools or sessions, still 4 authors (X 2129805677757665639 is in the same conversation as 2129679833244619011 and is counted with it; X 2129771006952984967, 2129573458673897622; GitHub 114703 tested it; the 8 Dec NEXT.md post is in a conversation already counted); compaction dropping rules or state the user relied on, 2 authors new on 8 Dec (X 2130077471932321908, GitHub 114985), emerging inside the note; built-in agent memory distrusted or turned off, or too narrow or too sticky, 2 units (Hacker News story 50779419, one thread with four commenters before 8 Dec, counted once, and two more comments on 8 Dec counted with it; GitHub 114946).
 
 ## Observed
 
 Users report compaction dropping unfinished tasks, constraints and the instruction to reload memory files; an update switching auto-compact on against a disabled setting; a long single thread losing its goal and reopening settled decisions; and starting over each time a usage limit sends them to another tool. One user measured it: the tool's own compaction recalled 22% of early facts against 96% for a model-written hand-off. Workarounds: a shared git repository used as memory across two tools and six machines for seven months, a dated "lab notebook" repository, searching past session history instead of built-in memory, an append-only shared file and named locks for two peer sessions, and hand-off or checkpoint markdown files. Wishes: carry the reasons for rejected options between sessions, open the same conversation in another tool, and one project memory every tool can read and update. In one Hacker News thread, commenters say built-in memory injected large amounts of stored text into each session or filled up with contradictory rules.
 
+8 Dec adds four authors. A Hacker News user who switches between three agents asks how to give them shared memory. Compaction is named twice: an idle session compacted at about half its window, below the configured threshold, and an orchestration skill lost after a few compactions, which the user restores through a local proxy. Memory scope is named once: corrections kept per project, so the same correction was repeated about 20 times. In the agent-memory thread, one user says more memory made their agents worse and another turned memory off in favour of conventions enforced in code. A hand-off file (NEXT.md) appears again, in a thread already counted.
+
 ## Inferred
 
 Users trust plain files and version control more than the tools' own compaction or memory, and they now pay a maintenance cost to keep those files current. Usage limits feed this note: hitting a limit is a common reason for switching tools mid-task. Inferred.
 
+Missing memory and stale memory are now both reported: users want the agent to keep what was decided and to drop what was only discussed. That is our reading. Inferred.
+
 ## Trend
 
-no clear trend. New authors per day: 2, 5 and 7 on 5-7 Dec, after 10 over 30 Nov to 3 Dec. The rise coincides with the Scout's standing ask to look for non-X sources on memory loss between sessions, so search effort rose too; not called rising.
+no clear trend. New authors per day: 2, 5, 7 and 4 on 5-8 Dec, after 10 over 30 Nov to 3 Dec. The rise to 7 on 7 Dec coincides with the Scout's standing ask to look for non-X sources on memory loss between sessions, so search effort rose too, and it stays raised; not called rising. No signals files for 9 and 10 Dec were available at this run.
 
 ## Confidence
 
-pattern (24 unrelated authors, 3 source types). No longer X-only in practice: 8 of 24 authors are on GitHub or Hacker News. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is now written into OFFICE.md.
+pattern (28 unrelated authors, 3 source types). No longer X-only in practice: 11 of 28 authors are on GitHub or Hacker News. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is now written into OFFICE.md.
 
 ## Sources this rests on
 
-Every link above was opened or re-opened by Weaver on 8 Dec 2026 UTC and every one opened: X posts by status id with read-only X tools, GitHub issues through a read-only reader, forum topics and Hacker News items directly, Reddit posts read-only in a browser. The ten earlier sources were re-opened too and opened. No Weaver additions.
+Every link above from earlier files was opened or re-opened by Weaver on 8 Dec 2026 UTC and every one opened: X posts by status id with read-only X tools, GitHub issues through a read-only reader, forum topics and Hacker News items directly, Reddit posts read-only in a browser. The ten earlier sources were re-opened too and opened. The links from the 8 Dec file were opened or re-opened by Weaver on 11 Dec 2026 UTC and every one opened: X posts by status id with read-only X tools, GitHub issues through a read-only reader, forum topics through the forum's public JSON, Hacker News items through the public item API, Reddit posts read-only in a browser. Publication times of the 8 Dec sources fall inside the file's window. No Weaver additions.
