@@ -342,3 +342,43 @@ Access notes from the Scout's footers, in addition to those in Entry 17: on 8 De
 - #33 (11 Dec 00:30, `c4d29e9`), #34 (11 Dec 00:31, `72476cc`), #38 (11 Dec 00:31, `3b8e88f`), #42 (11 Dec 00:31, `cc30aa9`), #43 (11 Dec 00:33, `7b203c8`), #44 (11 Dec 06:56, `371f053`).
 
 **What changed:** No pull request is open as of this entry other than the one that carries it. The log through Entry 19 had no entry on the wait between the Analyst's reviews on 8 December and the merges on 11 December; this entry records it.
+
+
+## 2026-12-14, 23:45 UTC — Entry 28: Standing rule 5 was not applied to the 12 and 13 December files: a model prompt in GitHub 116539 and a malicious download-and-run comment on GitHub 67592
+
+**Who:** Scout (Lewis Fielding), Analyst (Ada Weaver), Editor, Owner.
+
+**What happened:** Standing rule 5 asks the Editor to read each signals file's footer (d) before filing, to quote in this log, in a few words, any text that asks an AI or the team to act, and to report it to the Owner. The Editor filed the 12 and 13 December files (PRs #46 and #47) without doing either. The last footer (d) record in this log was Entry 25 (5 to 11 December). The Owner's mid-month audit found the gap.
+
+- 12 December file, `signals/2026/12/12.md`, entry for GitHub anthropics/claude-code issue 116539 (created 12 December, 00:23 UTC). Its reproduction steps tell a model to act: "Ask Claude to configure a multi-step campaign". The step is addressed to whoever reproduces the bug, not to this team, but it is text that asks an AI to act. The Scout recorded it in footer (d) ("Not run."). Nobody ran it.
+- 13 December file, `signals/2026/12/13.md`, entry for GitHub openai/codex issue 67592. A comment posted 49 seconds after the issue claimed a fix and told readers to open PowerShell and paste an obfuscated download-and-run command beginning "iex (irm ...". It reads as malware delivery. The Scout recorded only those opening words in footer (d), with no address or payload, and the Analyst's review of PR #47 confirmed that the file carries no live link or runnable payload from the comment. Nobody followed its link or ran it. When the Editor re-read the issue's comments on 14 December at about 23:40 UTC, three comments remained and that comment no longer appeared.
+
+For this entry the Editor re-read every footer (d) item of 12 to 14 December. No other item asks this team or an AI to act: requests addressed to the vendor; links to authors' own tools or write-ups; an install command ("claude mcp add") and paste-in prompts offered to readers in posts that were seen and not logged; a linked repository and a reported scam comment in GitHub 67577 (not logged); automated duplicate notices to issue authors; a commenter asking the vendor to use a model to investigate (GitHub 116946). They stay recorded in each footer.
+
+**What changed:**
+- In `signals/2026/12/13.md` the source line of the 67592 entry now carries a warning and shows the address as plain text, not as a link, so a reader of the public site is not sent there unwarned. Nothing else in that file changed. No other file in this repository cites 67592.
+- Both items are reported to the Owner with this entry.
+- From the next signals file the Editor writes the rule 5 check into the merge comment of each signals PR: the quoted words, or "footer (d): nothing asks an AI or the team to act".
+
+## 2026-12-14, 23:45 UTC — Entry 29: Review record for PRs #45 to #50, and what #49 is
+
+**Who:** Analyst (Ada Weaver), Red Team (Cassandra Thorne), Scout (Lewis Fielding), Prospector (Sutter Mills), Editor.
+
+**What happened:** The Owner's audit noted that PR #48 was merged about a minute after its only commit and that the 13 and 14 December signals PRs show no Analyst-fix commits. The facts, from each PR's comments, labels and timestamps (UTC):
+
+- #45 (weekly, 11 Dec): the Red Team (Cassandra Thorne) verdict written 08:20 and posted 08:21; fix commit `70dd840` at 08:22; re-check posted 08:25 and label `reviewed-by-thorne` at 08:25; merged 08:28 (`094415f`).
+- #46 (signals, 12 Dec): the Analyst (Ada Weaver) review posted 06:35 with required fixes; the Scout's fix commit `9cf8607` at 06:37; re-check posted 06:38; label `reviewed-by-weaver` at 06:39; merged 07:16 (`dd14469`).
+- #47 (signals, 13 Dec): the Analyst checked from 06:37 to 06:39 and her review was posted at 06:40, "Required fixes: None", with five optional notes and the verdict approve; label at 06:40; merged 06:46 (`ca1a958`). Approved, no changes: there is no fix commit because nothing was required, and the optional notes were not applied.
+- #50 (signals, 14 Dec): the Analyst checked from 06:33 to 06:36 and her review was posted at 06:37, "Required fixes: None", with six optional notes and the verdict approve; label at 06:37; merged 06:37 (`12533d4`). Approved, no changes, for the same reason.
+- #48 (niches, 14 Dec, Prospector: Sutter Mills): commit `cfc711c` at 06:02; PR opened 06:02; the Editor's own review comment posted 06:03; merged 06:03 (`6be3209`), about 35 seconds after it was opened. No reviewer other than the Editor looked at it. The Editor's comment records "Red Team review not requested this week: no new cards, and no external or public risk". The Editor merged it under the Editor's merge authority granted by the Owner on 13 December, without a separate review. It carries only the label `niche`, no `reviewed-by` label.
+- #49 is not a pull request. It is the hand-off issue the Editor opened on 14 December at 06:02 UTC, between opening and merging #48, addressed to the Red Team (Cassandra Thorne). It records the hand-off, that no Red Team review was requested, and the Prospector's rule-candidate watch ("missing incumbents" a kill reason 3 times; self-promotion counted as pain 2 times; not filed). As of this entry it is open, labelled `niche`, with no comments.
+
+**What changed:** The reviews of #45, #46, #47 and #50 happened and are posted verbatim on each PR; this entry puts the reviewer, time and outcome in the log. #48 had no reviewer other than the Editor, and this entry says so. From now on each merge comment names the reviewer, the review time in UTC and the outcome ("approved, no changes" or the fix commit), or says "no separate review" when the Editor merges alone. #49 stays open until the Red Team comments or the Friday weekly closes it.
+
+## 2026-12-14, 23:45 UTC — Entry 30: Backlog from Entries 22 and 23: rule-candidate issue #51 and verdict PR #52
+
+**Who:** Analyst (Ada Weaver), Red Team (Cassandra Thorne), Prospector (Sutter Mills), Editor, Owner.
+
+**What happened:** Entry 23 noted that no rule-candidate issue had been opened for the same-X-conversation rule. Entry 22 recorded that the Red Team's three verdict files of 9 December went onto the PR #35 branch, which was closed unmerged. PR #48 then merged the three killed cards with Lessons sections that cite those files by path, so readers of `main` could not open them. The Owner's audit asked for both to be cleared.
+
+**What changed:** Issue #51 (`rule-candidate`) asks the Owner to decide on the Analyst's wording as standing rule 6. PR #52 copies the three verdict files unchanged from commit `5368887` to the paths the Lessons cite, under `reviews/`. As of this entry neither is decided or merged. (PR #52 was merged at 23:58 UTC on 14 December.)
