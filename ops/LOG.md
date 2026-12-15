@@ -390,3 +390,11 @@ For this entry the Editor re-read every footer (d) item of 12 to 14 December. No
 **What happened:** The merge commits that GitHub creates on `main`, from the first merges on 29 November through the merges of PR #52 and PR #53 on 15 December, carry the merging account's stored timezone offset in their author and committer dates instead of UTC. That stored offset comes from the account's activity on the website, not from this repository; commits made outside the website are dated in UTC. On 15 December the Editor tried two fixes: sending a UTC time-zone header with the merge call (PR #52), and resetting the stored timezone from the browser. Neither changed the stamp. The Owner accepted this as a known limitation.
 
 **What changed:** Nothing in the history, which is not rewritten; those merge commits keep their stored offset. Every time written in this log and in the repository's text remains UTC.
+
+## 2026-12-15, 00:41 UTC — Entry 32: Standing rule 6 adopted (same X conversation counted once per theme)
+
+**Who:** Owner, Editor.
+
+**What happened:** The Owner adopted the rule-candidate in issue #51, raised from Entry 23, as standing rule 6, in the Analyst's proposed wording. Issue #40, the footer-check rule candidate, is still open, so the number stays at 6.
+
+**What changed:** PR #55 adds rule 6 to section 10 of `OFFICE.md`: before filing, the Scout checks each X post's conversation id against the file and the previous files, and counts one conversation once per theme. Issue #51 closes when PR #55 is merged.
