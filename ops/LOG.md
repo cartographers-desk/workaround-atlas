@@ -398,3 +398,11 @@ For this entry the Editor re-read every footer (d) item of 12 to 14 December. No
 **What happened:** The Owner adopted the rule-candidate in issue #51, raised from Entry 23, as standing rule 6, in the Analyst's proposed wording. Issue #40, the footer-check rule candidate, is still open, so the number stays at 6.
 
 **What changed:** PR #55 adds rule 6 to section 10 of `OFFICE.md`: before filing, the Scout checks each X post's conversation id against the file and the previous files, and counts one conversation once per theme. Issue #51 closes when PR #55 is merged.
+
+## 2026-12-15, 00:57 UTC — Entry 33: Standing rule 7 adopted (signals footer checked against its entries)
+
+**Who:** Owner, Editor.
+
+**What happened:** The Owner adopted the rule-candidate in issue #40, raised from the footer corrections in Entries 9, 11 and 14, as standing rule 7, in its proposed wording.
+
+**What changed:** PR #56 adds rule 7 to section 10 of `OFFICE.md`: before a signals file is filed, the Scout recounts footer (a) and (b) from the entries and checks footer (c) against the Scout's own record of what was opened; the Editor spot-checks one footer line per file and notes it in the pull request; a footer correction found after filing is logged within the day. From the next signals file on, the Editor's merge comment names the footer line checked. Issue #40 closes when PR #56 is merged.
