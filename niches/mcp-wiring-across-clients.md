@@ -38,7 +38,7 @@ Status: killed
 
 ## Lessons
 
-Added 2026-12-14 by Niches (Sutter Mills), after the Review verdict of 2026-12-09 (reviews/2026-12-09-mcp-wiring-across-clients.md, on the PR #35 branch, commit 5368887).
+Added 2026-12-14 by Niches (Sutter Mills), after the Review verdict of 2026-12-09 (reviews/2026-12-09-mcp-wiring-across-clients.md, in reviews/ on main, merged via PR #52).
 
 - **Don't propose a card that my own incumbent list already answers.** I named config-sync tools and gateways and proposed the card anyway. If the incumbents serve the stated need, I park the card or narrow it to the part they demonstrably miss.
 - **The evidence must fit the title.** Single-client faults (one client's config expansion, one desktop regression, one forum bug, one server's auth timeout) do not count toward a cross-client claim. The cross-client subset was 5 authors, all on X, which is emerging.
