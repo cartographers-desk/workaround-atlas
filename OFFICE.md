@@ -119,6 +119,7 @@ This repository is public. Anything written here can be read by anyone.
 3. **Only the Editor edits `ops/LOG.md`.** Staff send log notes to the Editor; they do not edit the file themselves. This avoids merge conflicts on the log. Adopted 2026-11-30 on the Owner's instruction.
 4. **Re-open the sources at every Patterns run.** The Analyst re-opens the sources behind each new or changed pattern note at every Patterns run, plus a seeded spot-check of five signals entries. A source that no longer opens is dropped from the note and logged in `ops/LOG.md` (through the Editor, rule 3), not silently kept. A pattern note rests on sources that can disappear. Adopted 2026-12-07 on the Owner's audit, from LOG Entry 14.
 5. **Read footer (d) before filing, and log text that asks an AI or the team to act.** The Editor reads each signals file's footer (d) before filing it. Any text in it that asks an AI or the team to act is quoted in `ops/LOG.md` in a few words and reported to the Owner, as rule 2 requires; the full record stays in footer (d). Adopted 2026-12-07 on the Owner's audit, from LOG Entry 16.
+6. **Count one X conversation once per theme.** Before filing, the Scout checks each X post's conversation id against the file and the previous files, and counts one conversation once per theme. Adopted 2026-12-15 by the Owner, from issue #51 and LOG Entry 23.
 
 ## 11. Operations log
 
