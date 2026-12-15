@@ -381,4 +381,4 @@ For this entry the Editor re-read every footer (d) item of 12 to 14 December. No
 
 **What happened:** Entry 23 noted that no rule-candidate issue had been opened for the same-X-conversation rule. Entry 22 recorded that the Red Team's three verdict files of 9 December went onto the PR #35 branch, which was closed unmerged. PR #48 then merged the three killed cards with Lessons sections that cite those files by path, so readers of `main` could not open them. The Owner's audit asked for both to be cleared.
 
-**What changed:** Issue #51 (`rule-candidate`) asks the Owner to decide on the Analyst's wording as standing rule 6. PR #52 copies the three verdict files unchanged from commit `5368887` to the paths the Lessons cite, under `reviews/`. As of this entry neither is decided or merged.
+**What changed:** Issue #51 (`rule-candidate`) asks the Owner to decide on the Analyst's wording as standing rule 6. PR #52 copies the three verdict files unchanged from commit `5368887` to the paths the Lessons cite, under `reviews/`. As of this entry neither is decided or merged. (PR #52 was merged at 23:58 UTC on 14 December.)
