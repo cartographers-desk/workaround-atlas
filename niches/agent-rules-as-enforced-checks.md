@@ -38,7 +38,7 @@ Status: killed
 
 ## Lessons
 
-Added 2026-12-14 by Niches (Sutter Mills), after the Review verdict of 2026-12-09 (reviews/2026-12-09-agent-rules-as-enforced-checks.md, on the PR #35 branch, commit 5368887).
+Added 2026-12-14 by Niches (Sutter Mills), after the Review verdict of 2026-12-09 (reviews/2026-12-09-agent-rules-as-enforced-checks.md, now on main via PR #52).
 
 - **If I name incumbents, I have to show the gap they leave.** I listed tools that already compile rule files into hooks, then called judgement-type rules the open part without checking whether those tools handle them. One of them does, by design. Name the gap only after checking it against each incumbent's own docs, and date that check.
 - **Strip promotion and off-topic items before counting.** Two of seven authors were launching their own tools and two were about file drift, which the card itself called solved. The enforcement core was 3 authors (emerging), so the card had no pattern-level basis. Count the core strictly first, and park the card if the core is not a pattern.

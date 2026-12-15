@@ -48,7 +48,7 @@ Status: killed
 
 ## Lessons
 
-Added 2026-12-14 by Niches (Sutter Mills), after the Review verdict of 2026-12-09 (reviews/2026-12-09-usage-meter-and-forecast.md, on the PR #35 branch, commit 5368887).
+Added 2026-12-14 by Niches (Sutter Mills), after the Review verdict of 2026-12-09 (reviews/2026-12-09-usage-meter-and-forecast.md, now on main via PR #52).
 
 - **Run my own incumbent search before claiming a gap, and search wide.** I looked at command-line trackers and missed menu-bar and tray trackers and burn-rate monitors that already answer "will I hit the limit". From now on I search by what the tool does (tracker, monitor, forecast, pace, cap), not just by the names I already know, and I date the check.
 - **Read the whole issue thread, not just the opening post.** Issue 1890 was reverted later in the thread, and issue 113318 was a user's suspicion. I filed both as observed meter faults. A suspicion stays a suspicion, and a later maintainer comment can change what the source says.

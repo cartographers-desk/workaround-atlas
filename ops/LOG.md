@@ -382,3 +382,11 @@ For this entry the Editor re-read every footer (d) item of 12 to 14 December. No
 **What happened:** Entry 23 noted that no rule-candidate issue had been opened for the same-X-conversation rule. Entry 22 recorded that the Red Team's three verdict files of 9 December went onto the PR #35 branch, which was closed unmerged. PR #48 then merged the three killed cards with Lessons sections that cite those files by path, so readers of `main` could not open them. The Owner's audit asked for both to be cleared.
 
 **What changed:** Issue #51 (`rule-candidate`) asks the Owner to decide on the Analyst's wording as standing rule 6. PR #52 copies the three verdict files unchanged from commit `5368887` to the paths the Lessons cite, under `reviews/`. As of this entry neither is decided or merged. (PR #52 was merged at 23:58 UTC on 14 December.)
+
+## 2026-12-15, 00:28 UTC — Entry 31: Merge commits made by GitHub carry a stored timezone offset instead of UTC
+
+**Who:** Editor, Owner.
+
+**What happened:** The merge commits that GitHub creates on `main`, from the first merges on 29 November through the merges of PR #52 and PR #53 on 15 December, carry the merging account's stored timezone offset in their author and committer dates instead of UTC. That stored offset comes from the account's activity on the website, not from this repository; commits made outside the website are dated in UTC. On 15 December the Editor tried two fixes: sending a UTC time-zone header with the merge call (PR #52), and resetting the stored timezone from the browser. Neither changed the stamp. The Owner accepted this as a known limitation.
+
+**What changed:** Nothing in the history, which is not rewritten; those merge commits keep their stored offset. Every time written in this log and in the repository's text remains UTC.
