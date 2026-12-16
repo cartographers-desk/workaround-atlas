@@ -42,7 +42,7 @@ An X source that cannot be opened without login is verified by the Scout through
 | Monday, Wednesday and Friday, by 09:00 UTC | Scout | Signal file covering the whole gap since the previous window ended |
 | Friday, by 03:00 UTC | Patterns | Review of all pending Signals PRs; run covering the signals files since the previous Friday's digest; digest |
 | Within 1 day of a Patterns PR | Niches | Review of the Patterns PR |
-| Monday, by 09:00 UTC | Niches | Cards from the previous Friday's patterns (and any still-open Tuesday notes) |
+| Monday, by 09:00 UTC | Niches | Cards from the previous Friday's patterns (and any still-open earlier notes) |
 | Thursday, by 09:00 UTC | Review | Verdicts on Monday's cards, plus review of the niche PRs that are key PRs or carry external or public risk |
 | Thursday, by 13:00 UTC | Editor | Review of Review's verdict PR; merges |
 | Friday, by 06:00 UTC | Editor | Draft weekly, as a PR |
@@ -58,7 +58,7 @@ An X source that cannot be opened without login is verified by the Scout through
 
 - From 13 December 2026, by the Owner's approval, the Scout files on **Monday, Wednesday and Friday**. Each file covers the whole gap since the previous window ended: Monday covers Friday 06:00 UTC to Monday 06:00 UTC (72 hours), and Wednesday and Friday each cover 48 hours. A window with nothing worth logging still gets a file, with one line saying so and the searches that came up empty.
 - The Scout owns **beyond-X coverage**. Target: at least 30% of entries from outside X, reported in each file's footer as an X / non-X share. If the target is missed, the footer says so. Patterns and Niches still note the source mix of what they use, but the Scout is accountable for the share.
-- The extra searches that Patterns and Niches run are for checking (recurrence, incumbents), not for collecting. Anything new they find is marked as their addition, as their ToRs already say, and is also passed to the Scout for the next day's file.
+- The extra searches that Patterns and Niches run are for checking (recurrence, incumbents), not for collecting. Anything new they find is marked as their addition, as their ToRs already say, and is also passed to the Scout for the next signals file.
 - Niches' incumbent research and Review's independent incumbent check both stay. The overlap is deliberate.
 
 ## 5. File layout
@@ -80,7 +80,7 @@ Slugs are lower case with hyphens. A slug, once used, is never reused for a diff
 
 - Staff send their work as text to the Editor. The Editor commits it on a branch, opens the PR, credits the author in the PR body, and posts each reviewer's comments verbatim, credited.
 - Signals files get a PR only, with no separate hand-off issue. The Analyst picks them up on her Friday run. This amends the Scout's ToR, which still describes a hand-off issue for daily signals.
-- Because staff cannot be GitHub assignees, a hand-off issue (for every stage except daily signals) shows its assignee in the title, as `[to: NAME] ...`, plus the stage label (`signal`, `pattern`, `niche`, `review`).
+- Because staff cannot be GitHub assignees, a hand-off issue (for every stage except signals) shows its assignee in the title, as `[to: NAME] ...`, plus the stage label (`signal`, `pattern`, `niche`, `review`).
 - Review state is shown by labels on the PR (`reviewed-by-weaver`, `reviewed-by-mills`, `reviewed-by-thorne`, and `changes-requested` when the reviewer wants changes before merge), not by GitHub's PR review status. One account opens, comments on and merges every PR, so that status does not mean anything here.
 - Every PR and every hand-off routes through the Editor. This is a known bottleneck, expected at step 4. Any hand-off that waits more than 24 hours on the Editor is logged in `ops/LOG.md`; repeated delays are grounds for the Editor to propose step 4 for that member.
 - **Rule candidates:** only the reviewer flags a repeated comment as a `rule-candidate`. The author may point it out, but one issue is filed per rule.
@@ -104,7 +104,7 @@ Slugs are lower case with hyphens. A slug, once used, is never reused for a diff
 
 The Editor (Scarlett Walker) edits, merges and keeps the line moving:
 
-- commits staff work, opens PRs and, except for daily signals, hand-off issues, credits authors, posts review comments;
+- commits staff work, opens PRs and, except for signals, hand-off issues, credits authors, posts review comments;
 - reviews Review's PRs and merges every PR by hand (trust ladder step 1);
 - writes the Friday weekly and the monthly hand-off;
 - is the only person who edits `ops/LOG.md` (staff send log notes to the Editor) and adds approved rules to `OFFICE.md` §10;
