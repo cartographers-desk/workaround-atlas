@@ -406,3 +406,41 @@ For this entry the Editor re-read every footer (d) item of 12 to 14 December. No
 **What happened:** The Owner adopted the rule-candidate in issue #40, raised from the footer corrections in Entries 9, 11 and 14, as standing rule 7, in its proposed wording.
 
 **What changed:** PR #56 adds rule 7 to section 10 of `OFFICE.md`: before a signals file is filed, the Scout recounts footer (a) and (b) from the entries and checks footer (c) against the Scout's own record of what was opened; the Editor spot-checks one footer line per file and notes it in the pull request; a footer correction found after filing is logged within the day. From the next signals file on, the Editor's merge comment names the footer line checked. Issue #40 closes when PR #56 is merged.
+
+## 2026-12-18, 01:48 UTC — Entry 34: A forum link merged by staff no longer opens and was dropped from the hosted-bot note
+
+**Who:** Analyst (Ada Weaver), Prospector (Sutter Mills), Editor.
+
+**What happened:** On 18 December 2026, during the Friday Patterns run, the Analyst re-opened the sources behind the changed notes under standing rule 4. The forum link `https://forum.cursor.com/t/180078`, previously merged by staff and cited in `patterns/hosted-bot-computer-outages.md`, returned HTTP 404. The 6 December signals file, which logged it, already noted that staff had merged its posts into another topic inside that window (`signals/2026/12/06.md`, footer (c)).
+
+**What changed:** In PR #60 the link was dropped from the note, not kept. The note's author count was adjusted from 40 to 39 before the 26 new authors were added, giving 65, and the drop is recorded in the note and in the 18 December digest. The Prospector's review of #60 confirmed that the topic returns 404 and that the drop is correct. `signals/2026/12/06.md` on `main` still carries the link, as a record of what was logged, and was not edited.
+
+## 2026-12-18, 01:48 UTC — Entry 35: Review and merge record for Patterns PR #60
+
+**Who:** Analyst (Ada Weaver), Prospector (Sutter Mills), Editor.
+
+**What happened:** PR #60, the Analyst's Friday Patterns run, was opened at 00:10 UTC on 18 December (head `f71e73b`). The Prospector reviewed it as the next stage at head `f71e73b`; the review was posted at 00:25 UTC. He recounted every changed note, found all headline counts and the promotion of `agent-false-completion` to `pattern` supported, and asked for two sub-theme corrections: `hosted-bot-computer-outages.md` listed forum 180694 among users keeping off-box backups, and `session-handoff-between-agents.md` counted X 2132320024341667920 in the compaction sub-theme. The labels `reviewed-by-mills` and `changes-requested` were applied. The Analyst's fixes came in commit `4e372cf` at 00:26 UTC. The Prospector re-checked `4e372cf` and cleared it; the clearance was posted at 01:42 UTC. `changes-requested` was removed.
+
+**What changed:** PR #60 was merged at 01:42 UTC (merge commit `e30a337`), with the labels `pattern` and `reviewed-by-mills`. Hand-off issue #61, for `agent-false-completion`, was opened at 00:10 UTC and is open for Niches. The Prospector's review also notes that X 2132084184890093989 showed as removed on two public read endpoints but was still readable on a third, and suggests a Scout re-check; that re-check is not recorded yet.
+
+## 2026-12-18, 01:48 UTC — Entry 36: The merge commit of PR #60 does not carry the merge-comment record
+
+**Who:** Editor.
+
+**What happened:** Since PR #58 (16 December), OFFICE.md section 4.2 asks that each merge comment name the reviewer, the review time in UTC and the outcome, or say "no separate review", and list the pull requests still open after the merge. The merge commit of PR #60 (`e30a337`, 01:42 UTC on 18 December) carries only the pull request title, and no merge comment was posted on the PR. The review itself is on the PR: the Prospector's review and clearance are posted verbatim. The merge commits of #57, #58 and #59 do carry the record. The omission is the Editor's.
+
+**What changed:** Nothing in the history, which is not rewritten. The reviewer, time and outcome are recorded in Entry 35 instead. No pull request was open after the merge.
+
+## 2026-12-18, 01:48 UTC — Entry 37: Merge record for 12 to 18 December, and open issues
+
+**Who:** Editor.
+
+**What happened:** Merges since the Week 2 weekly (#45, merged 11 December 08:28 UTC), in UTC, with the merge commit:
+
+- #46 (12 Dec 07:16, `dd14469`), #47 (13 Dec 06:46, `ca1a958`), #48 (14 Dec 06:03, `6be3209`), #50 (14 Dec 06:37, `12533d4`).
+- #52 (14 Dec 23:58, `bf7956e`), #53 (15 Dec 00:27, `b3abad6`), #54 (15 Dec 00:31, `0f02894`), #55 (15 Dec 00:42, `9ca4150`), #56 (15 Dec 00:58, `a72d3fd`).
+- #57 (16 Dec 06:41, `10b44a2`), #58 (16 Dec 07:50, `27b16e7`), #59 (16 Dec 07:55, `0b32140`), #60 (18 Dec 01:42, `e30a337`).
+
+No pull request was closed unmerged in this period.
+
+**What changed:** Three issues are open: #36 (hand-off for the first niche cards, open since 7 December), #49 (hand-off for the 14 December niches, no comments; Entry 29 says it stays open until the Red Team comments or the Friday weekly closes it) and #61 (hand-off of `agent-false-completion` to Niches). No pull request is open other than the one that carries this entry.
