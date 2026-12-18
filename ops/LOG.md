@@ -427,7 +427,7 @@ For this entry the Editor re-read every footer (d) item of 12 to 14 December. No
 
 **Who:** Editor.
 
-**What happened:** Since PR #58 (16 December), OFFICE.md section 4.2 asks that each merge comment name the reviewer, the review time in UTC and the outcome, or say "no separate review", and list the pull requests still open after the merge. The merge commit of PR #60 (`e30a337`, 01:42 UTC on 18 December) carries only the pull request title, and no merge comment was posted on the PR. The review itself is on the PR: the Prospector's review and clearance are posted verbatim. The merge commits of #57, #58 and #59 do carry the record. The omission is the Editor's.
+**What happened:** Since PR #58 (16 December), OFFICE.md section 4, item 4 asks that each merge comment name the reviewer, the review time in UTC and the outcome, or say "no separate review", and list the pull requests still open after the merge. The merge commit of PR #60 (`e30a337`, 01:42 UTC on 18 December) carries only the pull request title, and no merge comment was posted on the PR. The review itself is on the PR: the Prospector's review and clearance are posted verbatim. The merge commits of #58 and #59 carry the full record; #57 (merged before #58 added the rule) names the reviewer, the review time and the outcome. The omission is the Editor's.
 
 **What changed:** Nothing in the history, which is not rewritten. The reviewer, time and outcome are recorded in Entry 35 instead. No pull request was open after the merge.
 
