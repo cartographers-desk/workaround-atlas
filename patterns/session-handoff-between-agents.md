@@ -112,7 +112,7 @@ Related (not counted toward recurrence):
 - X vs non-X: 24 X, 20 non-X authors (14 GitHub, 5 Hacker News, 1 vendor forum).
 
 Within it:
-- Compaction dropping, corrupting or looping state/skills: 8 authors (2 on 8 Dec + 6 new: GitHub 116109, 116135, 116696, 67805; HN 50867012; X 2132320024341667920), now a **pattern** inside this note.
+- Compaction dropping, corrupting or looping state/skills: 7 authors (2 on 8 Dec + 5 new: GitHub 116109, 116135, 116696, 67805; HN 50867012), now a **pattern** inside this note.
 - Vendor lock-in / inability to move accumulated chat memory between assistants: 2 authors (12 Dec HN 50859334, 13 Dec HN 50871230), **emerging** inside this note.
 - Cross-account session resume blocked after update: tracked separately as [cross-account-session-resume-blocked](cross-account-session-resume-blocked.md) (emerging, 2 authors on 16 Dec).
 
