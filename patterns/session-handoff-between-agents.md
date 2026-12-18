@@ -66,38 +66,78 @@ From `signals/2026/12/08.md` (open pull request #42, read from its branch):
 - [complaint] In the Hacker News agent-memory thread already listed here, a user says their agents do worse the more they remember, for example treating a passing idea as an agreed decision. source: https://news.ycombinator.com/item?id=50792161 (opened by Weaver, 11 Dec 2026) (story 50779419; counted once with the thread)
 - [workaround] In the same thread, a user says they turned memory off and instead turn the conventions they want into executable code the agent cannot get round. source: https://news.ycombinator.com/item?id=50803790 (opened by Weaver, 11 Dec 2026) (story 50779419; counted once with the thread; also in instruction-file-rules-not-enforced)
 
+From `signals/2026/12/11.md`:
+
+- [complaint] A user says that whenever they hit a usage limit they jump from Claude Code to another agent to Codex and it is like starting over, since none knows what the other just did; they ask how others pass context. source: https://x.com/i/status/2130433741881246007 (re-opened by Weaver with read-only X tools, 18 Dec 2026)
+- [complaint] A user says moving auto-compaction to about 400K on 1M-context models made multi-day sessions worse: their transcripts show 31 auto-compactions from 14 Nov to 2 Dec, many near 967K, against 126 from 3 to 10 Dec, every one near 367K; sessions start at about 94K, so working room fell from about 870K to about 270K, and after each compaction files are read again, decisions forgotten and work redone. Inside the window the author added, in an angry tone, that the agent was rebuilding what had already been built in the same chat. source: https://github.com/anthropics/claude-code/issues/116109 (opened by Weaver, 18 Dec 2026)
+- [complaint] A user reports that after compaction Claude Code re-injects every skill used earlier as its text from invocation time, not the current file, so edited skills come back stale with nothing marking them as old, and only a new session clears them; in one session with 13 skills, the first request after compaction read about 100,000 tokens. Another user confirmed it inside the window. source: https://github.com/anthropics/claude-code/issues/116135 (opened by Weaver, 18 Dec 2026)
+- [complaint] A user says Opus 5.5 keeps ignoring instructions, losing context, repeating mistakes they already corrected and declaring unfinished tasks complete, so they spend more time supervising Claude Code than shipping (angry in tone, a literal account). source: https://x.com/i/status/2130505464765108581 (re-opened by Weaver with read-only X tools, 18 Dec 2026) (cross-listed with instruction-file-rules-not-enforced)
+
+From `signals/2026/12/12.md`:
+
+- [workaround] A user says they stopped being the copy-paste middleman between two coding agents by giving them a shared folder with two message files that each agent watches; project rules and tasks live in the repository's rule files, and before a usage limit hits they have the agent write a handoff on where it stopped, what is next and which files to read. source: https://x.com/i/status/2131540369070571561 (re-opened by Weaver with read-only X tools, 18 Dec 2026)
+- [complaint] A commenter says information fed to a chat assistant over time cannot be reliably moved to another chat interface, and that context built up in memory creates lock-in. source: https://news.ycombinator.com/item?id=50859334 (opened by Weaver, 18 Dec 2026)
+- [workaround] A user says their coding agent seemed to get worse over months, but the cause was their own habit of adding a rule to the agent's instruction file after every mistake; the auto-loaded files had reached 258 KB in total, and cutting them to 39.7 KB (down 85%) was their fix. The post links the author's own write-up and checklist. source: https://x.com/i/status/2131376123615273300 (re-opened by Weaver with read-only X tools, 18 Dec 2026)
+
+From `signals/2026/12/13.md`:
+
+- [workaround] A user says starting a new coding-agent session loses so much of what was learned in earlier sessions that they would rather stay in one session and let it compact automatically. source: https://x.com/i/status/2131658438778450012 (re-opened by Weaver with read-only X tools, 18 Dec 2026)
+- [workaround] A commenter says they turned off automatic compaction and compact by hand, because automatic compaction can trigger at the worst moment; they time it for when they switch tasks and first warn the agent so it saves important context to memory. source: https://news.ycombinator.com/item?id=50867012 (opened by Weaver, 18 Dec 2026)
+- [complaint] A user reports that after automatic compaction the summary's "current work" and "next step" can describe an earlier state and tell the model to redo a step that the messages kept after the summary show as done; in their case it said to write a report that had already been written. source: https://github.com/anthropics/claude-code/issues/116696 (opened by Weaver, 18 Dec 2026)
+- [complaint] A commenter says the context and memory built up in their chat projects, plus scheduled tasks and other features, create lock-in: everything can be moved to another provider, but not as simply as switching models. source: https://news.ycombinator.com/item?id=50871230 (opened by Weaver, 18 Dec 2026)
+
+From `signals/2026/12/14.md`:
+
+- [workaround] A user replying in a thread says they made a hand-off skill that recaps everything as a text file and writes a prompt for the next session, and that it works well. source: https://x.com/i/status/2132242865401053641 (re-opened by Weaver with read-only X tools, 18 Dec 2026)
+- [complaint] A user says the newest model is ideal at the start of a new session but its whole personality changes halfway through a project, becoming careful and distant and killing momentum, and that this has happened in every session so far (heated tone, not satire). source: https://x.com/i/status/2132320024341667920 (re-opened by Weaver with read-only X tools, 18 Dec 2026)
+- [complaint] A Pro user reports the desktop app compacting context over and over with little work in between; their read-only check of the 2.7 GiB session file found 133 compaction markers and 3,324 embedded image copies, mostly repeated screenshots they had attached during website work. source: https://github.com/openai/codex/issues/67805 (opened by Weaver, 18 Dec 2026)
+
+From `signals/2026/12/16.md`:
+
+- [complaint] A user says that when a long task stops at the five-hour limit and they resume the same thread with "continue" after the reset, Codex spends part of the fresh allowance re-reading context and working out where it stopped; one task can need "continue" up to five times across windows. They say they have no token measurements, so they cannot tell the cause. source: https://github.com/openai/codex/issues/68441 (opened by Weaver, 18 Dec 2026)
+- [complaint] A user running about 58 bots and about 73 routines logged 40 failures over 8 to 15 Dec (many, they say, their own setup); among the rest, a rule saved in one bot's memory is not applied by another bot, and a routine kept using a connector after the bot was told not to. Staff replied inside the window that since a mid-November memory change no memory type is read by every bot, so a fleet-wide rule has to be given to each bot, and that scheduled runs follow the instruction saved with the routine. source: https://forum.cursor.com/t/180819 (opened by Weaver, 18 Dec 2026) (cross-listed with instruction-file-rules-not-enforced)
+
+Related (not counted toward recurrence):
+
+- [workaround] A user says it is painful that an AI agent forgets what was debugged and explained once a new session starts or when switching from Codex to Claude, so they built a local memory tool that carries fixes and decisions across sessions (a promotional launch post with a video). source: https://x.com/i/status/2132543908945240561 (re-opened by Weaver with read-only X tools, 18 Dec 2026) (builder's promotional launch post; listed as related and not counted toward recurrence)
+
 ## Counts
 
-- Signals: 36 (28 before this run, 8 from the 8 Dec file)
-- Types: 15 workaround, 13 complaint, 7 wish, 1 attempt
-- Unrelated authors: 28 (24 before: 10 earlier, then new authors 2 on 5 Dec, 5 on 6 Dec, 7 on 7 Dec; 4 new on 8 Dec: 1 X, 2 GitHub, 1 Hacker News). The four Hacker News comments on 6 and 7 Dec are all in one thread (story 50779419) and count as one author across both days; the two 7 Dec X posts in one conversation count as one. Two 8 Dec X posts (2129892710895247523, 2130146449279082846) reply in the 7 Dec conversation 2129679833244619011 and add no author; two 8 Dec Hacker News comments are in story 50779419, already counted once. X authors distinct by author id across all files; GitHub, forum and Hacker News authors distinct; commenters and same-thread replies not counted.
-- Source types: 3 (X, GitHub issue, Hacker News)
+- Signals: 52 counted (36 before this run, 16 counted from the 11-16 Dec files; plus 1 promotional launch post listed as related and not counted)
+- Types: 24 complaint, 20 workaround, 7 wish, 1 attempt
+- Unrelated authors: 44 (28 before; 16 new across 11-16 Dec: 4 on 11 Dec [72h window], 3 on 12 Dec, 4 on 13 Dec, 3 on 14 Dec, 2 on 16 Dec [48h window]; 7 X, 5 GitHub, 3 Hacker News, 1 vendor forum). No 11-16 Dec X post shares an author or conversation with any earlier cited X post. The three new Hacker News comments (50859334, 50867012, 50871230) sit in three distinct stories (50852005, 50857431, 50869544) by distinct authors and each counts once. X 2132543908945240561 (16 Dec) is a builder's promotional launch post and is excluded from the count.
+- Source types: 4 (X, GitHub issue, Hacker News, vendor forum)
 - First seen: 2026-11-30
-- Last seen: 2026-12-08
-- X vs non-X: 17 X, 11 non-X authors (9 GitHub, 2 Hacker News).
+- Last seen: 2026-12-16
+- X vs non-X: 24 X, 20 non-X authors (14 GitHub, 5 Hacker News, 1 vendor forum).
 
-Within it: a hand-written hand-off or checkpoint file as the bridge between tools or sessions, still 4 authors (X 2129805677757665639 is in the same conversation as 2129679833244619011 and is counted with it; X 2129771006952984967, 2129573458673897622; GitHub 114703 tested it; the 8 Dec NEXT.md post is in a conversation already counted); compaction dropping rules or state the user relied on, 2 authors new on 8 Dec (X 2130077471932321908, GitHub 114985), emerging inside the note; built-in agent memory distrusted or turned off, or too narrow or too sticky, 2 units (Hacker News story 50779419, one thread with four commenters before 8 Dec, counted once, and two more comments on 8 Dec counted with it; GitHub 114946).
+Within it:
+- Compaction dropping, corrupting or looping state/skills: 8 authors (2 on 8 Dec + 6 new: GitHub 116109, 116135, 116696, 67805; HN 50867012; X 2132320024341667920), now a **pattern** inside this note.
+- Vendor lock-in / inability to move accumulated chat memory between assistants: 2 authors (12 Dec HN 50859334, 13 Dec HN 50871230), **emerging** inside this note.
+- Cross-account session resume blocked after update: tracked separately as [cross-account-session-resume-blocked](cross-account-session-resume-blocked.md) (emerging, 2 authors on 16 Dec).
 
 ## Observed
 
-Users report compaction dropping unfinished tasks, constraints and the instruction to reload memory files; an update switching auto-compact on against a disabled setting; a long single thread losing its goal and reopening settled decisions; and starting over each time a usage limit sends them to another tool. One user measured it: the tool's own compaction recalled 22% of early facts against 96% for a model-written hand-off. Workarounds: a shared git repository used as memory across two tools and six machines for seven months, a dated "lab notebook" repository, searching past session history instead of built-in memory, an append-only shared file and named locks for two peer sessions, and hand-off or checkpoint markdown files. Wishes: carry the reasons for rejected options between sessions, open the same conversation in another tool, and one project memory every tool can read and update. In one Hacker News thread, commenters say built-in memory injected large amounts of stored text into each session or filled up with contradictory rules.
+Across 30 Nov to 8 Dec users reported losing decisions and dead ends when compaction ran, limits tripped, or work switched between agents, and built external hand-off files, markdown logs and databases to carry state across.
 
-8 Dec adds four authors. A Hacker News user who switches between three agents asks how to give them shared memory. Compaction is named twice: an idle session compacted at about half its window, below the configured threshold, and an orchestration skill lost after a few compactions, which the user restores through a local proxy. Memory scope is named once: corrections kept per project, so the same correction was repeated about 20 times. In the agent-memory thread, one user says more memory made their agents worse and another turned memory off in favour of conventions enforced in code. A hand-off file (NEXT.md) appears again, in a thread already counted.
+Across 11-16 Dec, sixteen more unrelated authors broaden the evidence across four source types:
+- Compaction defects: auto-compaction firing at ~400K on 1M-context models; compaction re-injecting stale invocation-time text of edited skills (100,000 tokens read on the first post-compaction request); compaction summaries corrupting "current work" and "next step"; desktop apps compacting repeatedly with little work in between; and a user turning off auto-compaction to compact by hand.
+- Cross-tool and limit-driven switches: users jumping between Claude Code and Codex when a limit trips and losing context; a resume after a 5-hour limit ("continue") losing thread state (GitHub 68441); and two HN commenters noting that accumulated chat project memory cannot be reliably migrated to a rival assistant.
+- Multi-bot / routine state drift: a user running ~58 bots and ~73 routines logged 40 failures over 8-15 Dec, citing rules not shared across bots and cached state drifting (forum 180819).
+- Workarounds: shared hand-off folders between two coding agents, dedicated hand-off recap skills that write markdown before a reset, and clearing long threads deliberately rather than letting them bloat.
 
 ## Inferred
 
-Users trust plain files and version control more than the tools' own compaction or memory, and they now pay a maintenance cost to keep those files current. Usage limits feed this note: hitting a limit is a common reason for switching tools mid-task. Inferred.
-
-Missing memory and stale memory are now both reported: users want the agent to keep what was decided and to drop what was only discussed. That is our reading. Inferred.
+Compaction has become a distinct failure point inside this pattern rather than a neutral housekeeping step: users report stale skill replay, corrupted next-step summaries and repeated compaction loops, prompting some to disable automatic compaction altogether. Meanwhile, non-X reports on GitHub, Hacker News and a vendor forum now account for nearly half the authors (20 of 44), confirming this is not an X-only complaint. Inferred.
 
 ## Trend
 
-no clear trend. New authors per day: 2, 5, 7 and 4 on 5-8 Dec, after 10 over 30 Nov to 3 Dec. The rise to 7 on 7 Dec coincides with the Scout's standing ask to look for non-X sources on memory loss between sessions, so search effort rose too, and it stays raised; not called rising. No signals files for 9 and 10 Dec were available at this run.
+steady (new authors: 2, 5, 7 and 4 on 5-8 Dec, then 4 over the 72-hour 11 Dec window, 3, 4 and 3 on 12-14 Dec, and 2 counted over the 48-hour 16 Dec window).
 
 ## Confidence
 
-pattern (28 unrelated authors, 3 source types). No longer X-only in practice: 11 of 28 authors are on GitHub or Hacker News. The 5+ unrelated authors across 2+ source types rule for a pattern is a working rule that is now written into OFFICE.md.
+pattern (44 unrelated authors, 4 source types). Non-X sources now represent 45% of authors (20 of 44).
 
 ## Sources this rests on
 
-Every link above from earlier files was opened or re-opened by Weaver on 8 Dec 2026 UTC and every one opened: X posts by status id with read-only X tools, GitHub issues through a read-only reader, forum topics and Hacker News items directly, Reddit posts read-only in a browser. The ten earlier sources were re-opened too and opened. The links from the 8 Dec file were opened or re-opened by Weaver on 11 Dec 2026 UTC and every one opened: X posts by status id with read-only X tools, GitHub issues through a read-only reader, forum topics through the forum's public JSON, Hacker News items through the public item API, Reddit posts read-only in a browser. Publication times of the 8 Dec sources fall inside the file's window. No Weaver additions.
+Every X post (24 counted posts plus 1 related promotional post), GitHub issue (14 issues), Hacker News item (5 items/threads) and vendor forum topic (1 topic) cited above was opened or re-opened by Weaver on 18 Dec 2026 UTC and opened cleanly. One earlier Reddit link (1ybd1nd, listed under related/earlier context) was not independently re-opened on 18 Dec because Reddit blocked automated fetches (re-opened in a browser on 11 Dec 2026). No Weaver additions.
