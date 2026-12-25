@@ -119,7 +119,7 @@ From `signals/2026/12/18.md`:
 
 From `signals/2026/12/21.md`:
 
-- [complaint] A Grok Bot user reports their cloud computer has been stuck "Unreachable" since the afternoon of Dec 18, with Update and Reset having no effect while chat, shell, and files remain dead. source: https://forum.cursor.com/t/181070 (opened by Weaver, 25 Dec 2026)
+- [complaint] A Grok Bot user reports their cloud computer has been stuck "Unreachable" since the afternoon of Dec 18, with Update and Reset having no effect, while chat with the Bot, shell commands and files still work. source: https://forum.cursor.com/t/181070 (opened by Weaver, 25 Dec 2026)
 - [complaint] A team reports their shared Grok Bot cloud computer has been operationally impaired for eight days since 12 Dec (06:55 UTC), with 840-second shell timeouts and aborted file reads. source: https://forum.cursor.com/t/181098 (opened by Weaver, 25 Dec 2026)
 
 From `signals/2026/12/23.md`:
@@ -142,6 +142,10 @@ Within it:
 - Workarounds pulling backups or listeners off the hosted box: 2 authors (11-16 Dec).
 
 ## Observed
+
+From 1 to 8 Dec, reports stepped up sharply from 5 Dec onward: frozen shells, dead desktop/browser sessions, multi-day waits on support, and staff naming two causes (memory exhaustion with many bots on one computer, and saved copies too large for a new computer's disk).
+
+Across 11-16 Dec, twenty-six more unrelated authors report multi-day freezes (48 to 85+ hours, commands timing out after 840 seconds), unannounced overnight replacements and rollbacks (one computer rolling back twice to the same 10 Dec snapshot), and repeated store-larger-than-disk restore failures (for example 146.3 GiB and 125.7 GiB against 119.2 GiB free). Several users say support advised them not to click Reset or Update so they do not lose work, leaving them blocked for days with no ETA. Three users report losing 6% to over half of their weekly usage while the computer was down or rolled back. Two users built off-box defences — moving critical chat listeners to a self-hosted server and running a daily backup to a private GitHub repository (restoring 394 files after a rollback) — and another rebuilt lost state from chat transcripts. Note: earlier forum topic 180078 (merged by staff earlier) returned HTTP 404 on 18 Dec 2026 and has been removed from this note per Standing Rule 4.
 
 Five new unrelated authors across 18-23 Dec report unreachable or frozen hosted bot computers. Four concern Grok Bot / Cursor cloud computers (OOM freeze at 15.3/16 GB with three failed resets in forum 180968; multi-day "Unreachable" lockup in forum 181070; eight-day operational impairment with 840-second shell timeouts in forum 181098; crash on small app edits in X 2133223080864690431). A fifth report (GitHub 69813) is the first logged signal from a second vendor: a ChatGPT Pro Dot user whose cloud computer/desktop entry disappeared from both macOS and web profiles, with the issue closed by staff without public comment.
 

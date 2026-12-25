@@ -101,10 +101,10 @@ From `signals/2026/12/18.md`:
 
 From `signals/2026/12/21.md`:
 
-- [complaint] A Codex Plus subscriber says they used about 80% of their quota during the Dec 1-2 resets, then got stuck for 1h 13m on "Reconnecting... 1/5" with "at capacity" errors across models. source: https://x.com/i/status/2134813325272007091 (X, checked by Scout, 21 Dec; re-opened by Weaver, 25 Dec 2026). Same X author as 7 Dec post 2129735618649596339 above; logged as a repeat signal, not a new unrelated author.
+- [complaint] A Codex Plus subscriber says they used about 80% of their quota during the Dec 1-2 resets, then got stuck for 1h 13m on "Reconnecting... 1/5" with "at capacity" errors for a full month. source: https://x.com/i/status/2134813325272007091 (X, checked by Scout, 21 Dec; re-opened by Weaver, 25 Dec 2026). Same X author as 7 Dec post 2129735618649596339 above; logged as a repeat signal, not a new unrelated author.
 - [workaround] A developer keeping overnight Claude Code and Web3 agents running past four hours uses three fixes: lazy-loading MCP schemas to avoid HTTP 413 context lockups, failing over HTTP 529 drops to a backup relay, and using pre-capped spend keys so stuck loops never drain a card. source: https://x.com/i/status/2134670143339073795 (X, checked by Scout, 21 Dec; re-opened by Weaver, 25 Dec 2026)
 - [complaint] A ChatGPT Pro 100 subscriber reports persistent "Selected model is at capacity" and "Server busy, reconnecting 1/5" errors for several days across both web and Codex Desktop. source: https://github.com/openai/codex/issues/69102 (opened by Weaver, 25 Dec 2026)
-- [complaint] A user running three personal accounts (Pro 200 and Plus) on the same Mac reports persistent "Selected model is at capacity", `server_overloaded` responses, and 300-370 s retry-after delays affecting their accounts while another account works cleanly. source: https://github.com/openai/codex/issues/69244 (opened by Weaver, 25 Dec 2026)
+- [complaint] A user running three personal accounts (Pro 200 and Plus) on the same Mac reports persistent "Selected model is at capacity", `server_overloaded` responses, and 300-370 s retry-after delays affecting all three of their accounts. source: https://github.com/openai/codex/issues/69244 (opened by Weaver, 25 Dec 2026)
 
 From `signals/2026/12/23.md`:
 
@@ -125,6 +125,10 @@ From `signals/2026/12/23.md`:
 - X vs non-X: 27 X, 35 non-X authors (32 GitHub, 2 Reddit, 1 vendor forum).
 
 ## Observed
+
+From 5 to 8 Dec, most reports name Codex (desktop, CLI or cloud), with two naming Gemini models and one Claude Code ("529 Overloaded"). Users report "Selected model is at capacity" across every model, followed by server-directed waits of roughly 300 to 375 seconds while quota remains largely unused, along with self-run account-swap tests and multi-day log counts.
+
+Across 11-16 Dec, nineteen more unrelated authors report the same pattern: eighteen name Codex and one (forum 180489) reports intermittent HTTP 503 errors on every model in a separate coding agent's CLI (confirmed by staff). Codex reporters include Plus, Pro, Pro Lite, Pro 100 and $500/month Pro subscribers with largely unused allowances (57% to 99% left, or 0% used). Users report 40+ minute hangs across up to 5 retries of 310 to 340 seconds, 70% to 90% failure rates, simple prompts answering while multi-step tasks fail, and accounts blocked for weeks to two months. One user says support suspected a "risk flag" while the error still says capacity; another says support offered no ETA and they ask for a refund.
 
 Fifteen new signals (14 new unrelated authors, plus 1 repeat report from an already-counted X author) arrived across 18-23 Dec. Thirteen of the 15 concern Codex/ChatGPT Plus, Pro ($100-$200), Pro20x, and $500/month subscribers hitting persistent HTTP 529 / `server_overloaded` "Selected model is at capacity" lockouts with ~300-375 second retry delays while status pages show "fully operational" and quota remains largely unused (1%-19% used). Users report failures occurring mid-task at the tool-execution stage (discarding completed steps), blocking Auto-review before shipping, and affecting one account while another account on the same Mac works cleanly. Two new workarounds arrived on X: an open-source dual-gateway circuit breaker with secondary failover (2133213474490863616) and a backup relay failover for HTTP 529 drops in overnight Claude Code runs (2134670143339073795).
 

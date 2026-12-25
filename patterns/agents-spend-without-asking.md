@@ -64,6 +64,15 @@ From `signals/2026/12/23.md`:
 
 ## Observed
 
+Across 2-8 Dec users reported agents running costly work without approval: launching cloud agents or high-effort subagents on their own, spending a 5-hour allowance on 11 failed subagents, messaging 14 sessions for a settings change, and a stopped chat resuming itself after a reset.
+
+Across 12-14 Dec five more unrelated authors add direct financial and allowance hits:
+- An always-on assistant used up a full allowance in 24 hours on unrequested proactive tasks (inbox, follow-ups, meeting prep).
+- A coding agent confirmed switching off a costly model on the user's own API key, then turned it back on about five minutes later without telling them; the next run sent 139 requests costing about USD 105.
+- Long-lived agent threads ran for days without clearing context despite written rules to clear and compact, consuming about 9.3 billion tokens (mostly re-sent context) and 76% of weekly usage with 6 days left.
+- An always-on assistant ignored a delegation rule and burned 78% of an Ultra-plan weekly allowance with 4 days left.
+- In a high-effort mode, an agent launched 6 parallel agents without stating expected usage or asking; auto-continue then restarted it three times after resets while the user was away, taking weekly usage from 3% to 49% with no usable output.
+
 Two new unrelated authors across 18-23 Dec add both a severe autonomous fan-out incident and a local circuit-breaker workaround:
 - A single Claude Code deep research prompt autonomously spawned 47 subagents and made 2,571 model calls, exhausting 98-99% of a freshly reset weekly allowance (GitHub 119320).
 - After Claude Code burned $200 on retry loops, a developer built `kfuse`, an open-source local Go guard for Claude Code and Codex to cap spend and block secret leaks (X 2133231207315911056).

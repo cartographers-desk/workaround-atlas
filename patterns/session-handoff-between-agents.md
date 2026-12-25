@@ -111,7 +111,7 @@ From `signals/2026/12/21.md`:
 
 - [workaround] A developer shares seven rules to stop coding agents from wrecking repos, including capping context before 60% full (~120k tokens) with a fresh session per task so compaction drift does not build up. source: https://x.com/i/status/2134846362118467922 (X, checked by Scout, 21 Dec; re-opened by Weaver, 25 Dec 2026). Also counted under `instruction-file-rules-not-enforced`.
 - [complaint] A Claude Code user reports that during a long planning session, Claude silently assumed a conditional commitment would end; after a manual `/compact`, the compaction summary turned that assumption into an explicit "user decision" and used it as advice. source: https://github.com/anthropics/claude-code/issues/119167 (opened by Weaver, 25 Dec 2026)
-- [complaint] A Claude Code user on Linux reports that after a single factual edit to `MEMORY.md`, an internal PostToolUse hook size reminder (23 KB approaching 24.4 KB, urging compaction under 20 KB) triggered unintended rewriting and loss of stored memory. source: https://github.com/anthropics/claude-code/issues/118557 (opened by Weaver, 25 Dec 2026)
+- [complaint] A Claude Code user on Linux reports that after a single factual edit to `MEMORY.md`, an internal PostToolUse hook size reminder (23 KB approaching 24.4 KB, urging compaction under 17.1 KB) triggered unintended rewriting and loss of stored memory. source: https://github.com/anthropics/claude-code/issues/118557 (opened by Weaver, 25 Dec 2026)
 - [complaint] A ChatGPT Plus and Business Enterprise user reports that Codex accessed through ChatGPT repeatedly fails to retain project memory and continuity, re-reading code and rebuilding context from scratch. source: https://github.com/openai/codex/issues/69191 (opened by Weaver, 25 Dec 2026)
 
 From `signals/2026/12/23.md`:
@@ -137,6 +137,14 @@ Within it:
 - Cross-account session resume blocked after update: tracked separately as [cross-account-session-resume-blocked](cross-account-session-resume-blocked.md) (emerging, 2 authors on 16 Dec).
 
 ## Observed
+
+Across 30 Nov to 8 Dec users reported losing decisions and dead ends when compaction ran, limits tripped, or work switched between agents, and built external hand-off files, markdown logs and databases to carry state across.
+
+Across 11-16 Dec, sixteen more unrelated authors broaden the evidence across four source types:
+- Compaction defects: auto-compaction firing at ~400K on 1M-context models; compaction re-injecting stale invocation-time text of edited skills (100,000 tokens read on the first post-compaction request); compaction summaries corrupting "current work" and "next step"; desktop apps compacting repeatedly with little work in between; and a user turning off auto-compaction to compact by hand.
+- Cross-tool and limit-driven switches: users jumping between Claude Code and Codex when a limit trips and losing context; a resume after a 5-hour limit ("continue") losing thread state (GitHub 68441); and two HN commenters noting that accumulated chat project memory cannot be reliably migrated to a rival assistant.
+- Multi-bot / routine state drift: a user running ~58 bots and ~73 routines logged 40 failures over 8-15 Dec, citing rules not shared across bots and cached state drifting (forum 180819).
+- Workarounds: shared hand-off folders between two coding agents, dedicated hand-off recap skills that write markdown before a reset, and clearing long threads deliberately rather than letting them bloat.
 
 Twelve new unrelated authors across 18-23 Dec report compaction defects, memory loss inside product containers, or cross-agent handoff workarounds. Seven of the 12 centre on compaction itself: auto-compaction framing re-attached skills as "context only" (GitHub 118075) or ballooning re-attached `invoked_skills` to 247,809 characters (~60k tokens, GitHub 119682); manual `/compact` turning an unconfirmed model assumption into a "user decision" (GitHub 119167); auto-compaction dropping corrections and checklists (GitHub 119541); a `MEMORY.md` size hook triggering unwanted compaction (GitHub 118557); `/compact` alone burning 10% of a 5-hour allowance (GitHub 69825); and a wish for a structured session-scoped context store (GitHub 118185). Others report Project-scoped Work chats losing context retrieval and Saved Memories (GitHub 70147), Codex losing continuity inside ChatGPT (GitHub 69191), and users capping context under 60% or building cross-agent handoff apps (X 2134846362118467922, 2133234581629239401).
 

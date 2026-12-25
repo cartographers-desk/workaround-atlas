@@ -6,9 +6,9 @@ Paid coding-agent subscribers report receiving visibly degraded output, lower re
 
 From `signals/2026/12/21.md`:
 
-- [complaint] A Codex user asks OpenAI for transparency on model routing, saying paying for GPT-6.3 Astra High while being silently routed to 5.6 Luna or minimal reasoning with no UI warning is unacceptable, and asking for either a clear notice or a reduced price. source: https://x.com/i/status/2134875591375810616 (X, checked by Scout, 21 Dec; re-opened by Weaver, 25 Dec 2026)
-- [complaint] A paid 5x Codex user on Windows reports that when requests get past "at capacity" errors on GPT-6.3 Astra and GPT-6.2 Astra, two independent fingerprinting tools (Dubias and Model Fingerprinting) indicate silent routing to a downgraded model rather than the selected flagship. source: https://github.com/openai/codex/issues/69123 (opened by Weaver, 25 Dec 2026)
-- [complaint] A ChatGPT Team user on Windows logged local Codex rollout JSONL telemetry on identical prompts and found GPT-6.3 Astra High silently dropped to 2.9%-6.4% `reasoning_output_tokens` (versus 44%-51% on normal runs) alongside degraded reasoning, with no UI notice. source: https://github.com/openai/codex/issues/69605 (opened by Weaver, 25 Dec 2026)
+- [complaint] A Codex user asks OpenAI for transparency on model routing, saying paying for GPT-6.3 Astra High while being silently routed to 5.6 Luna or minimal reasoning with no UI warning is unacceptable. source: https://x.com/i/status/2134875591375810616 (X, checked by Scout, 21 Dec; re-opened by Weaver, 25 Dec 2026)
+- [complaint] A paid 5x Codex user on Windows reports that when requests get past "at capacity" errors on GPT-6.3 Astra and GPT-6.2 Astra, two independent fingerprinting tools (Dubias and ModelTrace) indicate silent routing to a downgraded model rather than the selected flagship. source: https://github.com/openai/codex/issues/69123 (opened by Weaver, 25 Dec 2026)
+- [complaint] A ChatGPT Team user on Windows logged local Codex rollout JSONL telemetry on identical prompts and found GPT-6.3 Astra High silently dropped to 2.9%-6.4% `reasoning_output_tokens` (versus 33.93%, 26.72% and 28.71% on normal runs) alongside degraded reasoning, with no UI notice. source: https://github.com/openai/codex/issues/69605 (opened by Weaver, 25 Dec 2026)
 
 From `signals/2026/12/23.md`:
 
@@ -28,7 +28,7 @@ From `signals/2026/12/23.md`:
 
 ## Observed
 
-Six unrelated authors across three source types report or ask about silent model routing or reasoning-level degradation in Codex and ChatGPT while the interface continues to show the user's selected flagship model. Three non-X reports supply concrete local or diagnostic observations: local `rollout-*.jsonl` telemetry showing `reasoning_output_tokens` falling from 44%-51% to 2.9%-6.4% on identical prompts (GitHub 69605), a mismatch between local rollout logs selecting `gpt-6.3-astra` exclusively and Usage Analytics recording another model (GitHub 69815), and third-party fingerprinting or audio-input capability probes (GitHub 69123, Hacker News 51016225). Two X subscribers ask for routing transparency, a clear UI notice, or an official downgrade-check and appeal path.
+Six unrelated authors across three source types report or ask about silent model routing or reasoning-level degradation in Codex and ChatGPT while the interface continues to show the user's selected flagship model. Three non-X reports supply concrete local or diagnostic observations: local `rollout-*.jsonl` telemetry showing `reasoning_output_tokens` falling to 2.9%-6.4% on identical prompts, against 33.93%, 26.72% and 28.71% on normal runs (GitHub 69605), a mismatch between local rollout logs selecting `gpt-6.3-astra` exclusively and Usage Analytics recording another model (GitHub 69815), and third-party fingerprinting or audio-input capability probes (GitHub 69123, Hacker News 51016225). Two X subscribers ask for routing transparency or an official downgrade-check and appeal path.
 
 ## Inferred
 
