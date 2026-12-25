@@ -145,23 +145,47 @@ From `signals/2026/12/16.md`:
 - [complaint] A user says that since upgrading Claude Code to 2.1.346 on 13 Dec their allowance goes about three times as fast (their own estimate): in 21 hours they hit the 5-hour limit three times and then the model's weekly limit, which stopped seven running subagents, and they bought extra usage credits three times. One commenter says two of the three findings are documented behaviour with settings; another says their usage sped up around 12 Dec, when their client updated. source: https://github.com/anthropics/claude-code/issues/117010 (opened by Weaver, 18 Dec 2026)
 - [complaint] A Plus user asks why a 5-hour limit is suddenly being imposed on Plus users who have used Work and Codex with only a weekly limit for months, and asks for it to be removed (the post's text is partly garbled). source: https://x.com/i/status/2132396477226135734 (re-opened by Weaver with read-only X tools, 18 Dec 2026)
 - [complaint] A story author says the largely unannounced rollout of one usage allowance across chat, Codex and Work appears to have broken Projects that use project-only memory: those projects are limited to the "Instant" reasoning level with an inconsistent model picker, the behaviour changed several times over a day, and the vendor's FAQ seems to acknowledge the limit with no fix or workaround; they ask whether others see it. source: https://news.ycombinator.com/item?id=50906688 (opened by Weaver, 18 Dec 2026)
-- [wish] A user wishes they could keep sending messages to their bots when out of usage, to be read after the reset, which they say a competing product allows; for now they write in a Google doc and email it to their agent, which they call cumbersome. Staff merged the post into an existing topic asking for a chat queue before a usage reset. source: https://forum.cursor.com/t/180772 (opened by Weaver, 18 Dec 2026)
+
+From `signals/2026/12/18.md`:
+
+- [complaint] A ChatGPT Plus user reports losing 40% of their 5-hour allowance (from 100% to 60% remaining) in about four minutes across roughly two GPT-6 High requests after the shared ChatGPT/Codex quota rollout, with missing current-day usage attribution; four other commenters report similar rapid drain or quota disruption. source: https://github.com/openai/codex/issues/68537 (opened by Weaver, 25 Dec 2026)
+- [complaint] After upgrading from Claude Max 5x ($100/month) to Ultra ($200/month), a user reports consuming 9% of their weekly allowance in about three hours and 32% in under 24 hours versus previously using only around 30% of their weekly allowance. source: https://github.com/anthropics/claude-code/issues/118329 (opened by Weaver, 25 Dec 2026)
+- [workaround] After tiring of passing markdown files by hand when Claude Code hits its usage limit mid-task, a developer built a free desktop app that hands the active task off to Codex or another agent automatically. source: https://x.com/i/status/2133234581629239401 (X, checked by Scout, 18 Dec; re-opened by Weaver, 25 Dec 2026). Also counted under `session-handoff-between-agents`.
+- [workaround] Tired of Claude Code burning $200 on retry loops or leaking `.env` keys, a developer built `kfuse`, an open-source local Go guard for Claude Code and Codex that caps spend and blocks secret leaks. source: https://x.com/i/status/2133231207315911056 (X, checked by Scout, 18 Dec; re-opened by Weaver, 25 Dec 2026). Also counted under `agents-spend-without-asking`.
+
+From `signals/2026/12/21.md`:
+
+- [wish] A Claude and Claude Code user asks Anthropic for live per-session usage breakdowns showing what ate the quota (such as a big file read or runaway subagent), rollover or burst allowance, and clearer limits. source: https://x.com/i/status/2134874769157767479 (X, checked by Scout, 21 Dec; re-opened by Weaver, 25 Dec 2026)
+- [complaint] A $20 subscriber complains that OpenAI's update merging Codex and ChatGPT quotas benefits $100 subscribers while leaving $20 users with a quota that runs out quickly. source: https://x.com/i/status/2134858051052241259 (X, checked by Scout, 21 Dec; re-opened by Weaver, 25 Dec 2026)
+- [complaint] A ChatGPT Plus user on Windows reports recurring idle Codex quota drain since November: on Dec 18 their 5-hour allowance fell from 53% to 0% and weekly from 39% to 30% with no active session running. source: https://github.com/openai/codex/issues/69281 (opened by Weaver, 25 Dec 2026)
+- [complaint] A ChatGPT Plus user on Windows inspected local Codex JSONL logs and observed an over-10x jump in cold-start 5-hour quota drain between Dec 13 and Dec 15 on GPT-6.3 Astra medium. source: https://github.com/openai/codex/issues/69340 (opened by Weaver, 25 Dec 2026)
+- [complaint] A Claude Code user on macOS reports their weekly all-models limit stayed at 96% after the Thursday 17 Dec 16:00 UTC reset (while Fable showed 4%), and automated support chat did not resolve it. source: https://github.com/anthropics/claude-code/issues/118503 (opened by Weaver, 25 Dec 2026)
+- [workaround] A developer built and released Allowance, a lightweight (~20 MB RAM) macOS menu bar widget that displays Claude Code and Codex usage limits by running `claude -p /usage` and Codex CLI checks locally. source: https://news.ycombinator.com/item?id=50982926 (opened by Weaver, 25 Dec 2026)
+
+From `signals/2026/12/23.md`:
+
+- [complaint] A Claude Code user reports that a single deep research prompt autonomously spawned 47 Fable 5.2 subagents and made 2,571 model calls, exhausting roughly 98-99% of a freshly reset weekly allowance. source: https://github.com/anthropics/claude-code/issues/119320 (opened by Weaver, 25 Dec 2026). Also counted under `agents-spend-without-asking`.
+- [complaint] A Windows ChatGPT Plus subscriber on Codex Desktop 26.1215.2850.0 logged remaining usage dropping from 100% to 0% in 34 minutes while continuing long conversations. source: https://github.com/openai/codex/issues/69808 (opened by Weaver, 25 Dec 2026)
+- [complaint] A ChatGPT Plus subscriber reports that after transitioning to the unified Chat and Work experience on Dec 18, about three tasks exhaust a weekly allowance that previously lasted the week. source: https://github.com/openai/codex/issues/70128 (opened by Weaver, 25 Dec 2026)
+- [complaint] A $200-plan subscriber, replying to a post about having 8% of the weekly allowance left with four days to go, says they would be fine with that if the separate usage limits for ChatGPT and Codex had not been merged. source: https://x.com/i/status/2135614371137220906 (X, checked by Scout, 23 Dec; re-opened by Weaver, 25 Dec 2026)
+- [complaint] A $200/month subscriber says they were cut off at 0% with four days left doing research alone without coding agents or repositories, calling the combined quota a major downgrade. source: https://x.com/i/status/2135578221181874204 (X, checked by Scout, 23 Dec; re-opened by Weaver, 25 Dec 2026)
+- [complaint] A Windows ChatGPT Plus user reports that running `/compact` alone in Codex Desktop 26.1215.41732 took 44 seconds and consumed 10% of their 5-hour usage allowance with no coding work done. source: https://github.com/openai/codex/issues/69825 (opened by Weaver, 25 Dec 2026). Also counted under `session-handoff-between-agents`.
 
 ## Counts
 
-- Signals: 96 (65 before this run, 31 from the 11-16 Dec files)
-- Types: 77 complaint, 9 workaround, 9 wish, 1 attempt
-- Unrelated authors: 94 (63 before; 31 new across 11-16 Dec: 8 on 11 Dec [72h window], 5 on 12 Dec, 5 on 13 Dec, 6 on 14 Dec, 7 on 16 Dec [48h window]; 15 X, 14 GitHub, 1 Hacker News, 1 vendor forum). No 11-16 Dec X post shares an author or conversation with any earlier cited X post. Confirming commenters in GitHub 66454, 116200, 116946 and 68056 are in the same threads and not counted. The Reddit 40%-of-a-week post (1yen4d6) remains excluded (see agent-cleanup-deletes-needed-files).
+- Signals: 111 (95 retained from earlier runs after dropping 1 dead link, plus 16 from the 18-23 Dec files)
+- Types: 89 complaint, 12 workaround, 9 wish, 1 attempt
+- Unrelated authors: 109 (93 retained after dropping forum topic 180772 from 16 Dec, which returned HTTP 404 on 25 Dec 2026 after staff merge and was dropped per Standing Rule 4; 16 new across 18-23 Dec: 4 on 18 Dec, 6 on 21 Dec, 6 on 23 Dec; 6 X, 9 GitHub, 1 Hacker News). No 18-23 Dec X post shares an author or conversation with any earlier cited X post. Confirming commenters in GitHub 68537 sit in the same thread and are not counted. The Reddit 40%-of-a-week post (1yen4d6) remains excluded (see `agent-cleanup-deletes-needed-files`).
 - Source types: 5 (X, GitHub issue, vendor forum, Reddit, Hacker News)
 - First seen: 2026-11-30
-- Last seen: 2026-12-16
-- X vs non-X: 48 X, 46 non-X authors (35 GitHub, 6 Reddit, 3 vendor forum, 2 Hacker News).
+- Last seen: 2026-12-23
+- X vs non-X: 54 X, 55 non-X authors (44 GitHub, 6 Reddit, 2 vendor forum, 3 Hacker News).
 
 Within it:
-- Shared or merged allowance pools (chat, Work and Codex on one limit): 7 authors (3 before: X 2129163030692802852 and 2129614713797632198, Reddit 1yedtyx; plus 4 on 16 Dec: X 2132396477226135734, HN 50906688, GitHub 68056 and 68418), 4 source types — now a **pattern** inside this note.
-- Agents choosing costly work themselves: 13 authors here (8 before + 5 new across 12-14 Dec), tracked in [agents-spend-without-asking](agents-spend-without-asking.md).
-- Quota burned during hosted bot computer outages or rollbacks: 4 authors (1 before on 8 Dec, X 2129833594931511774; plus 3 new on 11-13 Dec: X 2130732666500915270, 2131483399256952843, 2131896602222579914), **emerging** inside this note.
-- Prompt queueing or opt-in auto-resume while rate-limited: 3 authors (11 Dec X 2131010690269732950 and GitHub 66525; 16 Dec forum 180772), **emerging** inside this note.
+- Shared or merged allowance pools (chat, Work and Codex on one limit): 12 authors (7 before + 5 new across 18-23 Dec: GitHub 68537, X 2134858051052241259, GitHub 70128, X 2135614371137220906, X 2135578221181874204), 4 source types — a strong **pattern** inside this note.
+- Agents choosing costly work themselves: 15 authors here (13 before + 2 new: X 2133231207315911056, GitHub 119320), tracked in [agents-spend-without-asking](agents-spend-without-asking.md).
+- Quota burned during hosted bot computer outages or rollbacks: 4 authors (8-13 Dec), **emerging** inside this note.
+- Prompt queueing or opt-in auto-resume while rate-limited: 2 authors (11 Dec X 2131010690269732950 and GitHub 66525; 16 Dec forum 180772 dropped on 25 Dec due to HTTP 404), **emerging** inside this note.
 
 ## Observed
 
@@ -173,20 +197,22 @@ Across 11-16 Dec, thirty-one more unrelated authors extend the pattern along fou
 - Outage and agent-driven spend: three users report losing 6% to over half of their weekly allowance while their hosted bot computer was down or rolled back; four report proactive or long-lived agents burning 49% to 100% of an allowance through unrequested work, uncompacted threads (~9.3B tokens), ignored delegation rules, or 6 parallel subagents plus auto-continue.
 - Wishes for control: users ask for per-task usage breakdowns, a configurable weekly reset day, and prompt queueing or opt-in auto-resume after a rate-limit reset.
 
+Sixteen new unrelated authors across 18-23 Dec report sudden quota drain, merged-pool shocks, idle drain, stuck resets, or workarounds for metering opacity. Five new authors point directly to the unified ChatGPT/Work/Codex allowance rollout exhausting 5-hour or weekly limits in minutes or a handful of tasks (including $20 Plus and $200 Pro users). Other reports document an over-10x jump in cold-start 5-hour drain in local JSONL logs (GitHub 69340), idle drain from 53% to 0% with no active session (GitHub 69281), a weekly limit stuck at 96% after the Thursday reset (GitHub 118503), `/compact` alone burning 10% of a 5-hour window (GitHub 69825), and 47 autonomous subagents exhausting 98-99% of a freshly reset weekly allowance (GitHub 119320). Three new workarounds arrived: a local macOS menu bar limit widget (Allowance, Hacker News 50982926), a desktop app handing off tasks when Claude Code hits its limit (X 2133234581629239401), and `kfuse` to cap runaway retry spend (X 2133231207315911056).
+
 ## Inferred
 
-Usage limits have moved from a minor billing annoyance to a primary operational constraint. Users now face three compounding uncertainties: silent changes to quota pooling and burn rates (as users report it, unannounced rollouts and post-upgrade jumps), spend driven by autonomous agent behaviour rather than user prompts, and quota consumed during vendor outages with no automatic restoration. The cluster of wishes around queueing, auto-resume and reset-day control shows users trying to design workflows around limits they no longer expect to stay predictable. Inferred.
+Merging separate product allowances into one shared pool has become the sharpest driver of limit shock across both $20 and $200 tiers, because users cannot tell which surface or hidden operation (compaction, subagent fan-out, cold starts, idle background activity) consumed the quota. Users are responding with local menu-bar meters, spend guards, and cross-agent handoff tools rather than waiting for vendor dashboards. Inferred.
 
 ## Trend
 
-steady, at a high level. New authors: 10, 6, 8, 10 and 8 on 4-8 Dec, then 8 over the 72-hour 11 Dec window, 5, 5 and 6 on 12-14 Dec, and 7 over the 48-hour 16 Dec window.
+steady, at a high level. New authors: 10, 6, 8, 10 and 8 on 4-8 Dec, then 8, 5, 5, 6 and 7 across 11-16 Dec, and 4, 6 and 6 across 18, 21 and 23 Dec.
 
 ## Confidence
 
-pattern (94 unrelated authors, 5 source types). The 5+ unrelated authors across 2+ source types rule for a pattern is written into OFFICE.md.
+pattern (109 unrelated authors, 5 source types; 50% non-X). The 5+ unrelated authors across 2+ source types rule for a pattern is written into OFFICE.md.
 
 ## Sources this rests on
 
-Every X post (48 posts), GitHub issue (35 issues), vendor forum topic (3 topics) and Hacker News item (2 items) cited above was opened or re-opened by Weaver on 18 Dec 2026 UTC and opened cleanly. Of the six earlier Reddit links, two (1y968nx, 1y92met) re-opened cleanly on 18 Dec and four (1yalcqm, 1yazv7z, 1yedtyx, 1yebk3a) were not independently re-opened on 18 Dec because Reddit blocked automated fetches (all six were re-opened in a browser on 11 Dec 2026). No Weaver additions.
+Every X post (54 posts), GitHub issue (44 issues), vendor forum topic (2 topics; forum 180772 returned HTTP 404 on 25 Dec 2026 and was dropped per Standing Rule 4) and Hacker News item (3 items) cited above was opened or re-opened by Weaver on 25 Dec 2026 UTC and opened cleanly. The six earlier Reddit links (1y968nx, 1y92met, 1yalcqm, 1yazv7z, 1yedtyx, 1yebk3a) were not independently re-opened on 25 Dec because Reddit blocked automated fetches (re-opened in a browser on 11 Dec 2026). No Weaver additions.
 
 Correction, 3 Dec 2026: an earlier draft also counted an X post (a Codex user describing a quiet cap on active chats) that opened on 1 Dec but returned not found on 3 Dec, both to the Editor's check and to a fresh read by status id with the public X tools. A control post from the same file still resolved in the same call, so the 404 is not explained by a general tool failure. The cause of the 404 is unknown. The post is dropped from this note and is not counted. It still did not return at the Friday 4 Dec run.

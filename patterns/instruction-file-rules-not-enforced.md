@@ -70,15 +70,29 @@ From `signals/2026/12/16.md`:
 
 - [complaint] A user running about 58 bots and about 73 routines logged 40 failures over 8 to 15 Dec (many, they say, their own setup); among the rest, a rule saved in one bot's memory is not applied by another bot, and a routine kept using a connector after the bot was told not to. Staff replied inside the window that since a mid-November memory change no memory type is read by every bot, so a fleet-wide rule has to be given to each bot, and that scheduled runs follow the instruction saved with the routine. source: https://forum.cursor.com/t/180819 (opened by Weaver, 18 Dec 2026) (cross-listed with session-handoff-between-agents)
 
+From `signals/2026/12/18.md`:
+
+- [workaround] A user notes that while Codex, Cursor, and newer Claude Code (v2.1.277+) all read `AGENTS.md`, Claude Code skips `AGENTS.md` whenever a `CLAUDE.md` file exists, causing instruction drift across tools unless teams keep one canonical file. source: https://x.com/i/status/2133245413150843326 (X, checked by Scout, 18 Dec; re-opened by Weaver, 25 Dec 2026)
+- [attempt] A team reports testing 6 popular coding-agent skills on real PRs across Claude Code, Codex, and Antigravity and finding that in 18 of 24 combinations the agent performed worse with the skill loaded. source: https://x.com/i/status/2133616458168987656 (X, checked by Scout, 18 Dec; re-opened by Weaver, 25 Dec 2026)
+
+From `signals/2026/12/21.md`:
+
+- [workaround] A developer shares seven rules to stop coding agents from wrecking repos: capping context before 60% full, locking a failing test before edits, and relying on deterministic checks rather than prose reminders alone. source: https://x.com/i/status/2134846362118467922 (X, checked by Scout, 21 Dec; re-opened by Weaver, 25 Dec 2026). Also counted under `session-handoff-between-agents`.
+- [complaint] A Claude Code user on Windows reports that Opus 5.5 in an auto-mode session with subagents and multiple compactions repeatedly ignored explicit standing instructions even after repeated corrections. source: https://github.com/anthropics/claude-code/issues/118895 (opened by Weaver, 25 Dec 2026)
+
+From `signals/2026/12/23.md`:
+
+- [complaint] In an Ask HN thread, a developer questions whether `SKILL.md` files are still worth maintaining after noticing agents ignore half the file or do just as well with a clean CLI and tests. source: https://news.ycombinator.com/item?id=51016505 (opened by Weaver, 25 Dec 2026)
+
 ## Counts
 
-- Signals: 28 (15 before this run, 13 from the 11-16 Dec files)
-- Types: 15 complaint, 13 workaround
-- Unrelated authors: 26 (14 before; 12 new across 11-16 Dec: 4 on 11 Dec [72h window], 2 on 12 Dec, 3 on 13 Dec, 2 on 14 Dec, 1 on 16 Dec [48h window]; 3 X, 6 GitHub, 2 Hacker News units, 1 vendor forum). No 11-16 Dec X post shares an author or conversation with any earlier cited X post. On 14 Dec, Hacker News comments 50884659 and 50879662 sit in the same story (50872677) and count as one unrelated author unit.
+- Signals: 33 (28 before this run, 5 from the 18-23 Dec files)
+- Types: 17 complaint, 15 workaround, 1 attempt
+- Unrelated authors: 31 (26 before; 5 new across 18-23 Dec: 2 on 18 Dec, 2 on 21 Dec, 1 on 23 Dec; 3 X, 1 GitHub, 1 Hacker News). No 18-23 Dec X post shares an author or conversation with any earlier cited X post.
 - Source types: 5 (Reddit, X, GitHub issue, Hacker News, vendor forum)
 - First seen: 2026-12-01
-- Last seen: 2026-12-16
-- X vs non-X: 10 X, 16 non-X authors (9 GitHub, 3 Reddit, 3 Hacker News, 1 vendor forum).
+- Last seen: 2026-12-23
+- X vs non-X: 13 X, 18 non-X authors (10 GitHub, 3 Reddit, 4 Hacker News, 1 vendor forum).
 
 ## Observed
 
@@ -89,18 +103,20 @@ Across 11-16 Dec, twelve more unrelated authors add higher-stakes consequences a
 - Host and multi-bot rule gaps: Claude Desktop using an MCP server's tools while ignoring the server's instructions (forcing duplication into Project Instructions); and routines ignoring updated rules across a multi-bot setup (forum 180819).
 - Workarounds: moving important rules out of prose into deterministic hooks that rewrite commands before execution, and restricting models from sensitive edits.
 
+Five new unrelated authors across 18-23 Dec extend the instruction-file scepticism directly to `SKILL.md` and cross-tool `AGENTS.md`/`CLAUDE.md` precedence. A real-PR benchmark across six popular skills and three coding agents found performance got worse in 18 of 24 combinations (X 2133616458168987656); an Ask HN author questioned maintaining `SKILL.md` files when agents ignore half the file (HN 51016505); Claude Code skips `AGENTS.md` whenever `CLAUDE.md` exists (X 2133245413150843326); and an auto-mode session with subagents and compactions repeatedly ignored standing instructions (GitHub 118895). Users continue to favour locked failing tests and deterministic checks (X 2134846362118467922).
+
 ## Inferred
 
-Ignored instruction files have shifted from stylistic drift to direct billing, security and cancellation triggers. Users are increasingly converging on the same architectural workaround: keeping critical constraints out of natural-language rule files and enforcing them in deterministic hooks or host-level checks. Inferred.
+Scepticism is widening from static rules files (`CLAUDE.md`, `AGENTS.md`) to packaged skill files (`SKILL.md`): users observe that extra prose instructions can degrade agent behaviour or silently lose precedence across tools, pushing teams back toward clean CLIs, tests, and deterministic hooks. Inferred.
 
 ## Trend
 
-steady (new authors: 2, 1, 0, 2 and 2 on 4-8 Dec, then 4 over the 72-hour 11 Dec window, 2, 3 and 2 on 12-14 Dec, and 1 over the 48-hour 16 Dec window).
+steady (new authors: 2, 1, 0, 2 and 2 on 4-8 Dec, then 4, 2, 3, 2 and 1 across 11-16 Dec, and 2, 2 and 1 across 18, 21 and 23 Dec).
 
 ## Confidence
 
-pattern (26 unrelated authors, 5 source types). Non-X sources now make up 62% of authors (16 of 26).
+pattern (31 unrelated authors, 5 source types). Non-X sources make up 58% of authors (18 of 31).
 
 ## Sources this rests on
 
-Every X post (10 posts), GitHub issue (9 issues), Hacker News item (4 comments across 3 stories) and vendor forum topic (1 topic) cited above was opened or re-opened by Weaver on 18 Dec 2026 UTC and opened cleanly. Of the three earlier Reddit links, two (1y9bbdu, 1y93ae7) re-opened cleanly on 18 Dec and one (1yebk3a) was not independently re-opened on 18 Dec because Reddit blocked automated fetches (all three were re-opened in a browser on 11 Dec 2026). No Weaver additions.
+Every X post (13 posts), GitHub issue (10 issues), Hacker News item (5 items across 4 stories) and vendor forum topic (1 topic) cited above was opened or re-opened by Weaver on 25 Dec 2026 UTC and opened cleanly. The three earlier Reddit short links (1ybd1nd, 1yebk3a, 1yedtyx) were not independently re-opened on 25 Dec because Reddit blocked automated fetches (re-opened in a browser on 11 Dec 2026). No Weaver additions.

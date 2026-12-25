@@ -112,20 +112,34 @@ From `signals/2026/12/16.md`:
 - [complaint] A user reports their bot computer was replaced on 14 Dec and came back empty: the restore failed because the saved copy needs 125.7 GiB with 119.2 GiB free, so 0 of 336,278 files came back, while chats, memory, routines and bot profiles survived; their bots' rules, code and data built since September were gone. Update inside the window: on 16 Dec (UTC) the author reported the computer came back on a larger disk with every file restored. source: https://forum.cursor.com/t/180808 (opened by Weaver, 18 Dec 2026)
 - [workaround] Following up on a rollback of their shared bot computer, a user says a once-a-day backup to a private GitHub repo let them restore 394 files from 10 to 11 Dec on 15 Dec, though records written after the last backup are lost; they ask the vendor for hourly snapshots and advise anyone running a bot team to keep a backup off the machine. source: https://x.com/i/status/2132970834826301636 (re-opened by Weaver with read-only X tools, 18 Dec 2026)
 
+From `signals/2026/12/18.md`:
+
+- [complaint] A Grok Bot user reports their shared cloud computer froze around 18:50 UTC on 17 Dec after memory reached 15,318/16,002 MB (load average 56.99), timing out every command while Update would not load and Reset failed three times. source: https://forum.cursor.com/t/grok-bot-computer-frozen-since-dec-17-out-of-memory-update-wont-load-reset-fails-3-times/180968 (opened by Weaver, 25 Dec 2026)
+- [complaint] Writing in a lighthearted, exasperated tone, a user says asking Grok Bot for three updates to a small fidget-spinner app crashed the Cursor cloud computer and burned quota. source: https://x.com/i/status/2133223080864690431 (X, checked by Scout, 18 Dec; re-opened by Weaver, 25 Dec 2026)
+
+From `signals/2026/12/21.md`:
+
+- [complaint] A Grok Bot user reports their cloud computer has been stuck "Unreachable" since the afternoon of Dec 18, with Update and Reset having no effect, while chat with the Bot, shell commands and files still work. source: https://forum.cursor.com/t/181070 (opened by Weaver, 25 Dec 2026)
+- [complaint] A team reports their shared Grok Bot cloud computer has been operationally impaired for eight days since 12 Dec (06:55 UTC), with 840-second shell timeouts and aborted file reads. source: https://forum.cursor.com/t/181098 (opened by Weaver, 25 Dec 2026)
+
+From `signals/2026/12/23.md`:
+
+- [complaint] A ChatGPT Pro ($100) user reports that their Dot's cloud computer/desktop entry disappeared from the Dot profile on both macOS and web, leaving only the cloud browser and personal Macs visible with no way to open or verify the underlying desktop session; staff closed the issue about an hour later without public comment. source: https://github.com/openai/codex/issues/69813 (opened by Weaver, 25 Dec 2026)
+
 ## Counts
 
-- Signals: 65 (39 retained from earlier runs after dropping 1 dead link, plus 26 from the 11-16 Dec files)
-- Types: 61 complaint, 4 workaround
-- Unrelated authors: 65 (39 retained after dropping forum topic 180078, which returned HTTP 404 on 18 Dec 2026 and was dropped per Standing Rule 4; 26 new across 11-16 Dec: 9 on 11 Dec [72h window], 5 on 12 Dec, 5 on 13 Dec, 4 on 14 Dec, 3 on 16 Dec [48h window]; 11 X, 15 vendor forum). No 11-16 Dec X post shares an author or conversation with any earlier cited X post. The confirming reply inside forum topic 180630 is not counted (same thread).
-- Source types: 2 (vendor forum, X)
+- Signals: 70 (65 before this run, 5 from the 18-23 Dec files)
+- Types: 66 complaint, 4 workaround
+- Unrelated authors: 70 (65 before; 5 new across 18-23 Dec: 2 on 18 Dec, 2 on 21 Dec, 1 on 23 Dec; 1 X, 3 vendor forum, 1 GitHub). No 18-23 Dec X post shares an author or conversation with any earlier cited X post.
+- Source types: 3 (vendor forum, X, GitHub issue)
 - First seen: 2026-12-01
-- Last seen: 2026-12-16
-- X vs non-X: 21 X, 44 non-X authors (44 vendor forum).
+- Last seen: 2026-12-23
+- X vs non-X: 22 X, 48 non-X authors (47 vendor forum, 1 GitHub).
 
 Within it:
-- Computer reset, rolled back or replaced without user action, losing files, packages, logins or settings: 15 authors (6 retained after dropping 180078; plus 9 new across 11-16 Dec: forum 180418, 180368, 180516, 180633, 180630, 180694, 180808; X 2131896602222579914, 2132970834826301636). Inside that, saved copy too large to restore onto the new computer's disk: 7 authors (3 on 8 Dec + 4 new: forum 180536, 180630, 180633, 180808).
-- Quota burned by failing tasks or retries during an outage or rollback: 4 authors (1 on 8 Dec + 3 new: X 2130732666500915270, 2131483399256952843, 2131896602222579914).
-- Workarounds pulling backups or listeners off the hosted box: 2 new authors (11 Dec X 2130773275072405587 moving chat listeners to self-owned hardware; 16 Dec X 2132970834826301636 keeping daily off-box backups to a private GitHub repo). Separately, 16 Dec forum 180694 rebuilt lost state from chat transcripts (staff advised keeping off-box copies).
+- Computer reset, rolled back or replaced without user action, losing files, packages, logins or settings: 15 authors (retained from earlier runs). Inside that, saved copy too large to restore onto the new computer's disk: 7 authors.
+- Quota burned by failing tasks or retries during an outage or rollback: 5 authors (4 before + 1 new on 18 Dec: X 2133223080864690431).
+- Workarounds pulling backups or listeners off the hosted box: 2 authors (11-16 Dec).
 
 ## Observed
 
@@ -133,18 +147,20 @@ From 1 to 8 Dec, reports stepped up sharply from 5 Dec onward: frozen shells, de
 
 Across 11-16 Dec, twenty-six more unrelated authors report multi-day freezes (48 to 85+ hours, commands timing out after 840 seconds), unannounced overnight replacements and rollbacks (one computer rolling back twice to the same 10 Dec snapshot), and repeated store-larger-than-disk restore failures (for example 146.3 GiB and 125.7 GiB against 119.2 GiB free). Several users say support advised them not to click Reset or Update so they do not lose work, leaving them blocked for days with no ETA. Three users report losing 6% to over half of their weekly usage while the computer was down or rolled back. Two users built off-box defences — moving critical chat listeners to a self-hosted server and running a daily backup to a private GitHub repository (restoring 394 files after a rollback) — and another rebuilt lost state from chat transcripts. Note: earlier forum topic 180078 (merged by staff earlier) returned HTTP 404 on 18 Dec 2026 and has been removed from this note per Standing Rule 4.
 
+Five new unrelated authors across 18-23 Dec report unreachable or frozen hosted bot computers. Four concern Grok Bot / Cursor cloud computers (OOM freeze at 15.3/16 GB with three failed resets in forum 180968; multi-day "Unreachable" lockup in forum 181070; eight-day operational impairment with 840-second shell timeouts in forum 181098; crash on small app edits in X 2133223080864690431). A fifth report (GitHub 69813) is the first logged signal from a second vendor: a ChatGPT Pro Dot user whose cloud computer/desktop entry disappeared from both macOS and web profiles, with the issue closed by staff without public comment.
+
 ## Inferred
 
-The operational pattern has hardened into two recurring failure modes on this vendor's hosted machines: memory-exhaustion lockups (confirmed by staff in replies such as 180572) and disk-size mismatches that break snapshot restores on replacement. Because resets risk wiping state and support guidance tells users to wait, paying users running business workflows are starting to treat the hosted computer as ephemeral and move listeners and backups off-box. As users report it, outages also consume usage allowance without automatic credit. Inferred.
+Hosted-computer reliability problems continue at a steady rate on the primary vendor (with multi-day OOM freezes and failing self-service resets), and the first ChatGPT Dot report hints that opacity around hosted desktop state is not unique to one product, though evidence outside the primary vendor remains an anecdote (1 of 70 authors). Inferred.
 
 ## Trend
 
-steady, at a high level. New logged authors: 7, 8, 7 and 9 on 5-8 Dec, then 9 over the 72-hour 11 Dec window, 5, 5 and 4 on 12-14 Dec, and 3 over the 48-hour 16 Dec window. The Scout notes that the vendor forum carried many more unlogged bot-computer topics in each window (for example 12 more on 14 Dec), so the smaller logged counts reflect volume capping rather than a fall in incidents.
+steady, at a high level. New logged authors: 7, 8, 7 and 9 on 5-8 Dec, then 9, 5, 5, 4 and 3 across 11-16 Dec, and 2, 2 and 1 across 18, 21 and 23 Dec (the Scout continues to cap logged forum topics per window).
 
 ## Confidence
 
-pattern (65 unrelated authors, 2 source types: vendor forum and X). Caveat unchanged: every report concerns one vendor's hosted machines, and 44 of the 65 authors are on that vendor's own forum.
+pattern (70 unrelated authors, 3 source types: vendor forum, X, GitHub issue). Caveat updated: 69 of 70 authors still concern one vendor's hosted machines (47 on that vendor's own forum), with 1 new author on a second vendor's hosted Dot desktop.
 
 ## Sources this rests on
 
-Every X post (21 posts) and vendor forum topic (44 topics) cited above was opened or re-opened by Weaver on 18 Dec 2026 UTC and opened cleanly. Forum topic 180078 returned HTTP 404 on 18 Dec 2026, was dropped from this note per Standing Rule 4, and is reported for ops/LOG.md. No Weaver additions.
+Every X post (22 posts), vendor forum topic (47 topics) and GitHub issue (1 issue) cited above was opened or re-opened by Weaver on 25 Dec 2026 UTC and opened cleanly. No Weaver additions.
