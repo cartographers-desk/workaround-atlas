@@ -90,34 +90,56 @@ From `signals/2026/12/16.md`:
 - [complaint] A Plus user reports that Codex desktop and CLI fail with the capacity / server_overloaded error on every model they tried, with retry delays of 300 to 370 seconds, and that this continued after the vendor marked an error-rate incident resolved on 14 Dec; ChatGPT web and the API work on the same account, machine and network, and usage shows 1% of the 5-hour window and 51% of the weekly one. Within the window eight other commenters report the same symptom, and a few commenters writing in Chinese suspect it mostly hits accounts that paid for a plan right after registering. source: https://github.com/openai/codex/issues/68096 (opened by Weaver, 18 Dec 2026)
 - [complaint] A $200-a-month Pro subscriber says that a day after reaching their usage limit, with allowance available again, Codex still returns the capacity error, while another account on the same device, client and network works; they ask for an engineering investigation and, failing a fix, a refund or compensation. source: https://github.com/openai/codex/issues/68428 (opened by Weaver, 18 Dec 2026)
 
+From `signals/2026/12/18.md`:
+
+- [complaint] A ChatGPT Pro user who paid $200 says Codex broke three hours later with HTTP 529 "Selected model is at capacity" across all models for over 36 hours while 19% of their quota was used, and AI support automatically denied their refund request. source: https://x.com/i/status/2133767824141353186 (X, checked by Scout, 18 Dec; re-opened by Weaver, 25 Dec 2026)
+- [workaround] A team running coding agents all day reports silent agent crashes on HTTP 429, 529, or "Selected model is at capacity" alongside direct list-rate token costs, and open-sourced a zero-dependency dual-gateway circuit breaker with exponential backoff and secondary failover to keep sessions alive. source: https://x.com/i/status/2133213474490863616 (X, checked by Scout, 18 Dec; re-opened by Weaver, 25 Dec 2026)
+- [complaint] A ChatGPT Pro user on Windows reports being persistently locked out of Codex Desktop with "Selected model is at capacity" (`server_overloaded`, 303 to 367 second retry delays) across every model family and reasoning level, even on new threads, after full restarts, and after switching network regions; six other commenters report the same lockout within the window. source: https://github.com/openai/codex/issues/68463 (opened by Weaver, 25 Dec 2026)
+- [complaint] A Pro20x user on Windows 11 says nearly every Codex Desktop task since 17 Dec fails at the tool-execution stage with "Selected model is at capacity", sometimes after tens of seconds of work, discarding completed steps and killing the task; switching models does not help, and seven other commenters report the same issue. source: https://github.com/openai/codex/issues/68870 (opened by Weaver, 25 Dec 2026)
+- [complaint] A ChatGPT Pro user on macOS reports every Codex CLI turn failing with `server_overloaded` and ~359 second retries since 15 Dec with 1% of their weekly limit used while status.openai.com showed "fully operational"; three other commenters report matching Pro or Pro Lite lockouts, one noting their Plus account still works on the same setup. source: https://github.com/openai/codex/issues/68536 (opened by Weaver, 25 Dec 2026)
+- [complaint] A ChatGPT Plus user on Windows reports persistent `server_overloaded` errors across GPT-6.3 Astra, GPT-6.2 Astra, and GPT-6 Astra with 302 to 374 second automatic retry delays (10 retry events in local SQLite logs over 34 minutes), even though manual resubmission sometimes succeeds immediately. source: https://github.com/openai/codex/issues/68792 (opened by Weaver, 25 Dec 2026)
+
+From `signals/2026/12/21.md`:
+
+- [complaint] A Codex Plus subscriber says they used about 80% of their quota during the Dec 1-2 resets, then got stuck for 1h 13m on "Reconnecting... 1/5" with "at capacity" errors across models. source: https://x.com/i/status/2134813325272007091 (X, checked by Scout, 21 Dec; re-opened by Weaver, 25 Dec 2026). Same X author as 7 Dec post 2129735618649596339 above; logged as a repeat signal, not a new unrelated author.
+- [workaround] A developer keeping overnight Claude Code and Web3 agents running past four hours uses three fixes: lazy-loading MCP schemas to avoid HTTP 413 context lockups, failing over HTTP 529 drops to a backup relay, and using pre-capped spend keys so stuck loops never drain a card. source: https://x.com/i/status/2134670143339073795 (X, checked by Scout, 21 Dec; re-opened by Weaver, 25 Dec 2026)
+- [complaint] A ChatGPT Pro 100 subscriber reports persistent "Selected model is at capacity" and "Server busy, reconnecting 1/5" errors for several days across both web and Codex Desktop. source: https://github.com/openai/codex/issues/69102 (opened by Weaver, 25 Dec 2026)
+- [complaint] A user running three personal accounts (Pro 200 and Plus) on the same Mac reports persistent "Selected model is at capacity", `server_overloaded` responses, and 300-370 s retry-after delays affecting their accounts while another account works cleanly. source: https://github.com/openai/codex/issues/69244 (opened by Weaver, 25 Dec 2026)
+
+From `signals/2026/12/23.md`:
+
+- [complaint] A developer says all tests passed on their app, yet they still cannot ship because Codex Auto-review failed eight times with `server_overloaded`, hitting 315-366 second retry delays. source: https://x.com/i/status/2135367284747379011 (X, checked by Scout, 23 Dec; re-opened by Weaver, 25 Dec 2026)
+- [complaint] A $200-plan subscriber using GPT-6.3 Astra reports hitting "Selected model is at Capacity" even after using credits and resetting multiple times, asking whether there is a service outage. source: https://x.com/i/status/2135547990425436385 (X, checked by Scout, 23 Dec; re-opened by Weaver, 25 Dec 2026)
+- [complaint] A Codex user reports that GPT-6.3 Astra has been at capacity for two hours, leaving them unable to work. source: https://x.com/i/status/2135257796447015292 (X, checked by Scout, 23 Dec; re-opened by Weaver, 25 Dec 2026)
+- [complaint] A $500/month ChatGPT Pro (promax) subscriber reports account-specific "Selected model is at capacity" (`server_overloaded`) errors with 307-375 second forced retry backoffs across models. source: https://github.com/openai/codex/issues/69778 (opened by Weaver, 25 Dec 2026)
+- [complaint] A macOS ChatGPT Pro 20x user on ChatGPT Desktop 26.1215.61830 reports "Selected model is at capacity. Please try a different model" affecting all available models. source: https://github.com/openai/codex/issues/69983 (opened by Weaver, 25 Dec 2026)
+
 ## Counts
 
-- Signals: 50 (31 before this run, 19 from the 11-16 Dec files)
-- Types: 47 complaint, 1 workaround, 1 attempt, 1 wish
-- Unrelated authors: 48 (29 before; 19 new across 11-16 Dec: 5 on 11 Dec [72h window], 4 on 12 Dec, 3 on 13 Dec, 3 on 14 Dec, 4 on 16 Dec [48h window]; 10 X, 8 GitHub, 1 vendor forum). No 11-16 Dec X post shares an author or conversation with any earlier cited X post. Confirming commenters on GitHub issues (66767, 66596, 68096) and other reporters inside forum topic 180489 are not counted (same thread).
+- Signals: 65 (50 before this run, 15 from the 18-23 Dec files)
+- Types: 60 complaint, 3 workaround, 1 attempt, 1 wish
+- Unrelated authors: 62 (48 before; 14 new across 18-23 Dec: 6 on 18 Dec, 3 on 21 Dec, 5 on 23 Dec; 6 X, 8 GitHub). X post 2134813325272007091 (21 Dec) shares its X author with earlier post 2129735618649596339 (7 Dec) and is counted as a repeat signal, not a new unrelated author. No other 18-23 Dec X post shares an author or conversation with any earlier cited X post. Confirming commenters on GitHub issues (including 68463, 68870, 68536) sit in the same threads and are not counted.
 - Source types: 4 (GitHub issue, Reddit, X, vendor forum)
 - First seen: 2026-12-01
-- Last seen: 2026-12-16
-- X vs non-X: 21 X, 27 non-X authors (24 GitHub, 2 Reddit, 1 vendor forum).
+- Last seen: 2026-12-23
+- X vs non-X: 27 X, 35 non-X authors (32 GitHub, 2 Reddit, 1 vendor forum).
 
 ## Observed
 
-From 5 to 8 Dec, most reports name Codex (desktop, CLI or cloud), with two naming Gemini models and one Claude Code ("529 Overloaded"). Users report "Selected model is at capacity" across every model, followed by server-directed waits of roughly 300 to 375 seconds while quota remains largely unused, along with self-run account-swap tests and multi-day log counts.
-
-Across 11-16 Dec, nineteen more unrelated authors report the same pattern: eighteen name Codex and one (forum 180489) reports intermittent HTTP 503 errors on every model in a separate coding agent's CLI (confirmed by staff). Codex reporters include Plus, Pro, Pro Lite, Pro 100 and $500/month Pro subscribers with largely unused allowances (57% to 99% left, or 0% used). Users report 40+ minute hangs across up to 5 retries of 310 to 340 seconds, 70% to 90% failure rates, simple prompts answering while multi-step tasks fail, and accounts blocked for weeks to two months. One user says support suspected a "risk flag" while the error still says capacity; another says support offered no ETA and they ask for a refund.
+Fifteen new signals (14 new unrelated authors, plus 1 repeat report from an already-counted X author) arrived across 18-23 Dec. Thirteen of the 15 concern Codex/ChatGPT Plus, Pro ($100-$200), Pro20x, and $500/month subscribers hitting persistent HTTP 529 / `server_overloaded` "Selected model is at capacity" lockouts with ~300-375 second retry delays while status pages show "fully operational" and quota remains largely unused (1%-19% used). Users report failures occurring mid-task at the tool-execution stage (discarding completed steps), blocking Auto-review before shipping, and affecting one account while another account on the same Mac works cleanly. Two new workarounds arrived on X: an open-source dual-gateway circuit breaker with secondary failover (2133213474490863616) and a backup relay failover for HTTP 529 drops in overnight Claude Code runs (2134670143339073795).
 
 ## Inferred
 
-Paying users still cannot distinguish a genuine service-wide capacity shortage from an account-level throttle, silent risk flag or routing fault, because every case surfaces the same generic capacity message and multi-minute retry loop. The addition of a staff-confirmed 503 overload report on a separate vendor's CLI shows the opacity extends beyond one product, though Codex still dominates the stream. As users report it, some persistent Codex rejections are account-specific blocks rather than global capacity; that is not independently proven. Inferred.
+Account-scoped capacity lockouts with 5-to-6-minute forced retry delays have persisted for three weeks without matching status-page incidents, pushing heavy users toward their own failover gateways and backup relays. As users report it, automated support denies refunds while local tests show another account on the same machine working normally, reinforcing suspicion of account-level throttling or routing blocks. Inferred.
 
 ## Trend
 
-steady, at a high level. New authors: 8, 6, 4 and 7 on 5-8 Dec, then 5 over the 72-hour 11 Dec window, 4, 3 and 3 on 12-14 Dec, and 4 over the 48-hour 16 Dec window. Lower daily peaks than 5-8 Dec, but sustained across every file.
+steady, at a high level. New authors: 8, 6, 4 and 7 on 5-8 Dec, then 5, 4, 3, 3 and 4 across 11-16 Dec, and 6, 3 and 5 across 18, 21 and 23 Dec (Mon/Wed/Fri cadence).
 
 ## Confidence
 
-pattern (48 unrelated authors, 4 source types). The 5+ unrelated authors across 2+ source types rule for a pattern is written into OFFICE.md.
+pattern (62 unrelated authors, 4 source types; 56% non-X). The 5+ unrelated authors across 2+ source types rule for a pattern is written into OFFICE.md.
 
 ## Sources this rests on
 
-Every X post (21 posts), GitHub issue (24 issues) and vendor forum topic (1 topic) cited above was opened or re-opened by Weaver on 18 Dec 2026 UTC and opened cleanly. The two earlier Reddit links (1yahik3, 1yetkpy) were not independently re-opened on 18 Dec because Reddit blocked automated fetches; both were re-opened in a browser on 11 Dec 2026. No Weaver additions.
+Every X post (28 posts), GitHub issue (32 issues) and vendor forum topic (1 topic) cited above was opened or re-opened by Weaver on 25 Dec 2026 UTC and opened cleanly. The two earlier Reddit short links (1yahik3, 1yetkpy) were not independently re-opened on 25 Dec because Reddit blocked automated fetches (both were re-opened in a browser on 11 Dec 2026). No Weaver additions.
