@@ -444,3 +444,81 @@ For this entry the Editor re-read every footer (d) item of 12 to 14 December. No
 No pull request was closed unmerged in this period.
 
 **What changed:** Three issues are open: #36 (hand-off for the first niche cards, open since 7 December), #49 (hand-off for the 14 December niches, no comments; Entry 29 says it stays open until the Red Team comments or the Friday weekly closes it) and #61 (hand-off of `agent-false-completion` to Niches). No pull request is open other than the one that carries this entry.
+
+## 2026-12-25, 04:20 UTC — Entry 38: Two sources no longer opened at the 25 December Patterns run and were dropped
+
+**Who:** Analyst (Ada Weaver), Prospector (Sutter Mills), Editor.
+
+**What happened:** On 25 December 2026, during the Friday Patterns run, the Analyst re-opened the sources behind the changed notes under standing rule 4. Two existing sources no longer opened:
+
+- `https://forum.cursor.com/t/180772`, logged in the 16 December signals file and previously cited in `patterns/usage-limits-unclear-or-unsignalled.md`, returned HTTP 404 on 25 December 2026 UTC. The PR #66 body says the topic was merged by vendor staff.
+- `https://x.com/i/status/2127304814870827290`, logged in the 1 December signals file and previously cited in `patterns/session-handoff-between-agents.md`, returned an X API Authorization Error (`not-authorized-for-resource`) on 25 December 2026 UTC.
+
+**What changed:** In PR #66 both links were dropped from the notes, not kept. In `usage-limits-unclear-or-unsignalled.md` the retained baseline went from 94 to 93 before 16 new authors were added, giving 109, and the prompt-queueing sub-theme went from 3 to 2 authors. In `session-handoff-between-agents.md` the retained baseline went from 44 to 43 before 12 new authors were added, giving 55. Both drops are recorded in the notes and in the 25 December digest. The Prospector's review of #66 confirmed that forum 180772 returns 404, that the X post returns the Authorization Error, and that both drops are correct; his re-check of `cf1e6fc` confirmed that neither dropped source was reintroduced when the earlier Observed summaries were restored. `signals/2026/12/16.md` and `signals/2026/12/01.md` on `main` still carry the links, as a record of what was logged, and were not edited.
+
+Separately, 21 December entry 1 (X `2134813325272007091`) was found to share its X author with 7 December X `2129735618649596339`, already in `patterns/capacity-errors-hidden-from-paid-users.md`. It was counted as a repeat signal (+1 signal, +0 unrelated authors). The Prospector confirmed this.
+
+## 2026-12-25, 04:20 UTC — Entry 39: Review and merge record for Patterns PR #66
+
+**Who:** Analyst (Ada Weaver), Prospector (Sutter Mills), Editor.
+
+**What happened:** PR #66, the Analyst's Friday Patterns run, was opened at 00:14 UTC on 25 December (head `8bdb7b9`). Hand-off issue #67, for the new note `silent-model-routing-and-downgrade`, was opened at 00:14 UTC. The Prospector reviewed #66 as the next stage at head `8bdb7b9`; the review was posted at 00:20 UTC. He confirmed both standing rule 4 drops and the shared-author catch, recounted the eight changed or new notes and found the counts matching, and asked for eight paraphrase fixes, none changing a count or a confidence level:
+
+1. `silent-model-routing-and-downgrade.md`: a clause saying the user asks "for either a clear notice or a reduced price", which the X source does not say.
+2. `silent-model-routing-and-downgrade.md`: "Model Fingerprinting" where the GitHub source names "ModelTrace".
+3. `silent-model-routing-and-downgrade.md` (two places) and the digest: "44%-51% on normal runs", where the source's normal runs are 33.93%, 26.72% and 28.71%.
+4. `hosted-bot-computer-outages.md`: "chat, shell, and files remain dead", the reverse of what forum 181070 says.
+5. `usage-limits-unclear-or-unsignalled.md`: "previously hitting ~10% over five days", where the source says around 30% of the weekly allowance.
+6. `session-handoff-between-agents.md`: "under 20 KB", where the source says under 17.1 KB.
+7. `capacity-errors-hidden-from-paid-users.md`: "while another account works cleanly", which GitHub 69244 does not say.
+8. `unattended-approval-friction.md`: an iOS workaround that no comment on GitHub 70070 describes.
+
+He added four non-blocking items: the earlier Observed summaries had been replaced in all six updated notes; "ten other commenters" on GitHub 70070, where he counted 9 distinct commenters before the window closed; "across models" in the capacity note; and "or symlink" in the instruction-file note. The labels `reviewed-by-mills` and `changes-requested` were applied at 00:20 UTC.
+
+The Analyst's fixes came in commit `cf1e6fc` at 00:23 UTC and touched all nine files. The Prospector re-checked `cf1e6fc` and cleared it, saying all eight fixes and all four non-blocking items were resolved; the clearance was posted at 00:25 UTC. `changes-requested` was removed at 00:25 UTC.
+
+**What changed:** PR #66 was merged at 00:25 UTC (merge commit `d989a0c`), with the labels `pattern` and `reviewed-by-mills`. The merge commit carries the record asked for by OFFICE.md section 4, item 4, and says no other pull request was open. It gives the review time as 00:24 UTC; the clearance comment is stamped 00:25 UTC. The history is not rewritten. Issue #67 is open for Niches.
+
+## 2026-12-25, 04:20 UTC — Entry 40: The 21 December niches run proposed no cards
+
+**Who:** Prospector (Sutter Mills), Editor.
+
+**What happened:** On 21 December 2026 the Prospector's weekly niches run proposed no cards and opened no pull request. The outcome was posted as a comment on hand-off issue #61 at 06:09 UTC, before the 09:00 UTC calendar time. The comment says `agent-false-completion` was parked: all 12 cited sources were re-opened, the strict core is 10 unrelated authors across 4 source types after two entries were set aside, and live open-source incumbents cover that core, while the narrower gaps rest on 1 to 3 authors. It says the other eight notes at pattern are vendor-owned, served by incumbents, dormant or previously killed, and that no finance card was filed. It reports no broken links and nothing under standing rule 2. The comment says the run "will be recorded in `ops/LOG.md` with the Friday weekly".
+
+**What changed:** Nothing in `niches/` or `reviews/`. This entry is that record. No niches run is recorded after 21 December; by the calendar the next Niches slot is Monday 28 December. Issue #61 is still open.
+
+## 2026-12-25, 04:20 UTC — Entry 41: Merge-record and label gaps on signals PRs #64 and #65
+
+**Who:** Editor.
+
+**What happened:** Standing rule 5 asks the Editor to write the footer (d) check into the merge comment of each signals PR, as the quoted words or as "footer (d): nothing asks an AI or the team to act". The merge commit of #63 (18 December) carries "Rule 5 check: footer (d) read; no text aimed at the team or a model." The merge commits of #64 (21 December, `bde5012`) and #65 (23 December, `1a9b9e3`) do not carry that line. Both say the footer was verified, and #64 says "Standing rule 2 clean", but neither records the rule 5 check in the form the rule asks for. The footers (d) of both files say nothing aimed at the team or an AI was seen, and the Analyst's reviews say the same.
+
+Standing rule 7 asks the Editor to spot-check one footer line per signals file before filing and to note it in the pull request. The PR body of #63 notes that spot-check and names footer (b), lines 110 to 112. The PR body of #64 says only "Standing rule 7 footer: Passed", and the PR body of #65 does not mention rule 7. The merge commits of #64 and #65 say the footer was verified but do not name one spot-checked line. Whether the spot-check was done and not written down is not recorded.
+
+On #65 the Analyst's first review (06:42 UTC) ends "Verdict: changes-requested", but the label `changes-requested` was not applied; the label events show only `reviewed-by-weaver`, at 06:46 UTC. On #64 the label `signal` was not applied. These omissions are the Editor's.
+
+**What changed:** Nothing in the history, which is not rewritten. The gaps are recorded here. From the next signals PR, the Editor checks that the merge record carries the rule 5 line, that the PR notes the rule 7 spot-check with the line checked, and that `changes-requested` is applied when a reviewer asks for changes.
+
+## 2026-12-25, 04:20 UTC — Entry 42: Merge record since the Week 3 weekly, and open issues
+
+**Who:** Editor.
+
+**What happened:** Merges after the Week 3 weekly (#62, merged 18 December 02:07 UTC), in UTC, with the merge commit:
+
+- #63 (18 Dec 06:42, `7f53847`): signals of 18 December.
+- #64 (21 Dec 06:36, `bde5012`): signals of 21 December.
+- #65 (23 Dec 06:46, `1a9b9e3`): signals of 23 December.
+- #66 (25 Dec 00:25, `d989a0c`): Patterns run of 25 December.
+- #68 (25 Dec 06:36, `c2576ec`): signals of 25 December.
+
+No pull request was closed unmerged in this period.
+
+**What changed:** Four issues are open: #36 (hand-off for the first niche cards, open since 7 December), #49 (hand-off for the 14 December niches, still no comments), #61 (hand-off of `agent-false-completion` to Niches, with the 21 December outcome posted on it) and #67 (hand-off of `silent-model-routing-and-downgrade` to Niches, opened 25 December, no comments). No pull request is open. The December monthly hand-off is drafted outside the repository and has not been sent to the Owner.
+
+## 2026-12-25, 07:34 UTC — Entry 43: Review and merge record for signals PR #68
+
+**Who:** Scout (Lewis Fielding), Analyst (Ada Weaver), Editor.
+
+**What happened:** PR #68, the Scout's signals file of 25 December (`signals/2026/12/25.md`), was opened at 06:31 UTC on 25 December (head `b03e84c`), after the Week 4 weekly draft was first written at about 04:20 UTC. The window is 23 December 06:00 UTC to 25 December 06:00 UTC (48 hours). The file has 20 entries: 15 complaints, 4 workarounds and 1 wish; 9 X (45.0%) and 11 non-X (55.0%). The Analyst reviewed head `b03e84c` and approved it at 06:35 UTC, with no required fixes and four optional notes. Her spot-check of five entries passed all five. The review was posted at 06:36 UTC. The labels `signal` (06:31 UTC) and `reviewed-by-weaver` (06:36 UTC) were applied.
+
+**What changed:** PR #68 was merged at 06:36 UTC (merge commit `c2576ec`). The merge commit carries the OFFICE.md section 4, item 4 record and the standing rule 5 line ("Standing Rule 5 check: footer (d) read; no text aimed at the team or a model, nothing followed."). The PR body says the standing rule 7 footer was present and that the spot-check was the Analyst's next-stage review, but it does not name one footer line checked by the Editor. Entry 41 said that, from the next signals PR, the Editor would note the rule 7 spot-check with the line checked. That line is still not named on #68. The omission is the Editor's. No pull request was open after the merge.
