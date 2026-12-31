@@ -527,10 +527,10 @@ No pull request was closed unmerged in this period.
 
 **Who:** Editor, Owner (audit of 1 January).
 
-**What happened:** The Owner's audit of 1 January found three commits, made by the Editor, whose author is not the standard `cartographers-desk <362679379+cartographers-desk@users.noreply.github.com>` set in Entry 10:
+**What happened:** The Owner's audit of 1 January found three commits, made by the Editor, whose author is not the standard `cartographers-desk (362679379+cartographers-desk@users.noreply.github.com)` set in Entry 10:
 
 - `18028a5`, 21 December 2026 06:28 UTC, the only commit of PR #64 (signals of 21 December, branch `signals/2026-12-21`). Author and committer are a personal display name with the email `cartographers-desk@users.noreply.github.com`, without the `362679379+` prefix. The author and committer dates are stored with the machine's local offset, not UTC.
-- `fb13c46`, 23 December 2026 06:38 UTC, the first commit of PR #65 (signals of 23 December, branch `signals/2026-12-23`). Author and committer are `cartographers-desk <cartographers-desk@users.noreply.github.com>`, without the `362679379+` prefix. The dates are in UTC.
+- `fb13c46`, 23 December 2026 06:38 UTC, the first commit of PR #65 (signals of 23 December, branch `signals/2026-12-23`). Author and committer are `cartographers-desk (cartographers-desk@users.noreply.github.com)`, without the `362679379+` prefix. The dates are in UTC.
 - `1ceacdd`, 23 December 2026 06:44 UTC, the fix commit of PR #65 after the Analyst's review. Author and committer are the same as `fb13c46`. The dates are in UTC.
 
 Where they came from: all three were made on the Editor's machine. The 28 local clones of this repository on that machine were checked on 31 December 2026 UTC. None of them records any of the three commits as made there: in every clone that holds them, they arrived by fetch, and no clone's configuration holds either non-standard identity. The global configuration sets no name or email, and a commit with no identity set fails on that machine, so each of the three identities was supplied when the commit was made, in a clone or with a setting that is no longer on the machine. Which clone, and whether the identity came from that clone's configuration, a command-line setting or an environment variable, cannot be determined from what remains. The Editor's later commits, from `b03e84c` (25 December) on, use the standard author.
