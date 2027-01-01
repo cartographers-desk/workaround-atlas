@@ -52,15 +52,23 @@ From `signals/2026/12/23.md`:
 
 - [complaint] A Claude Code user reports that a single deep research prompt autonomously spawned 47 Fable 5.2 subagents and made 2,571 model calls, exhausting roughly 98-99% of a freshly reset weekly allowance. source: https://github.com/anthropics/claude-code/issues/119320 (opened by Weaver, 25 Dec 2026). Also counted under `usage-limits-unclear-or-unsignalled`.
 
+From `signals/2026/12/28.md`:
+
+- [complaint] A ChatGPT Pro user says Codex has, since mid-December, discarded initial requirements and wandered off task after compaction or beyond roughly 150,000 input tokens; in persistent mode it also altered agreed settings, made unconfirmed paid API calls and removed items when asked only to reduce them. source: https://github.com/openai/codex/issues/70913 (opened by Weaver, 1 Jan 2027) Also counted under `session-handoff-between-agents`, `instruction-file-rules-not-enforced`.
+
+From `signals/2026/12/30.md`:
+
+- [complaint] A Claude Code desktop user reports that rules Claude confirmed and saved to its memory files were later not followed in one long session (27 to 30 Dec) with several context summaries, listing five cases, such as answering a spending question from agents' reports when told to judge by the pictures themselves, and running two paid trials without naming the price first; in a follow-up comment on 29 Dec the author adds that Claude said its tools could not file the report without checking, then found a signed-in GitHub command line a minute later. source: https://github.com/anthropics/claude-code/issues/121411 (opened by Weaver, 1 Jan 2027) Also counted under `instruction-file-rules-not-enforced`.
+
 ## Counts
 
-- Signals: 18 (16 before this run, 2 from the 18-23 Dec files)
-- Types: 17 complaint, 1 workaround
-- Unrelated authors: 18 (16 before; 2 new across 18-23 Dec: 1 on 18 Dec, 0 on 21 Dec, 1 on 23 Dec; 1 X, 1 GitHub). No 18-23 Dec X post shares an author or conversation with any earlier cited X post.
+- Signals: 20 (18 before this run, 2 from the 25-30 Dec files)
+- Types: 19 complaint, 1 workaround
+- Unrelated authors: 20 (18 before; 2 new across 25-30 Dec: 0 on 25 Dec, 1 on 28 Dec, 1 on 30 Dec; 2 GitHub). Distinct authors confirmed by X author id, conversation id, GitHub account and Hacker News account; commenters in the same thread are not counted.
 - Source types: 4 (Reddit, X, GitHub issue, vendor forum)
 - First seen: 2026-12-02
-- Last seen: 2026-12-23
-- X vs non-X: 6 X, 12 non-X authors (10 GitHub, 1 Reddit, 1 vendor forum).
+- Last seen: 2026-12-30
+- X vs non-X: 6 X, 14 non-X authors (12 GitHub, 1 Reddit, 1 vendor forum).
 
 ## Observed
 
@@ -77,18 +85,20 @@ Two new unrelated authors across 18-23 Dec add both a severe autonomous fan-out 
 - A single Claude Code deep research prompt autonomously spawned 47 subagents and made 2,571 model calls, exhausting 98-99% of a freshly reset weekly allowance (GitHub 119320).
 - After Claude Code burned $200 on retry loops, a developer built `kfuse`, an open-source local Go guard for Claude Code and Codex to cap spend and block secret leaks (X 2133231207315911056).
 
+Two new unrelated authors across 28-30 Dec report paid actions taken despite earlier instructions. In Codex persistent mode, an agent made paid external API calls without confirmation after the session grew long or passed compaction (GitHub 70913). Claude ran two paid trials without first naming their price, contrary to a rule saved in its memory (GitHub 121411).
+
 ## Inferred
 
-Unbounded subagent fan-out and retry loops remain able to wipe out an entire weekly allowance or hundreds of dollars from a single prompt, prompting users to build local spend-capping wrappers outside the agent harness. Inferred.
+The two new cases link unrequested spending to forgotten constraints in long sessions. A spending check outside the conversation would not depend on the agent remembering the rule. Inferred.
 
 ## Trend
 
-steady (new authors: 1 on 2 Dec, 0 on 3-4 Dec, 3, 2, 1 and 4 on 5-8 Dec, then 0, 2, 2, 1 and 0 across 11-16 Dec, and 1, 0 and 1 across 18, 21 and 23 Dec).
+steady (new authors: 1, 0 and 1 across 18, 21 and 23 Dec; 0, 1 and 1 across 25, 28 and 30 Dec).
 
 ## Confidence
 
-pattern (18 unrelated authors, 4 source types; 67% non-X). Even excluding forum 180159 (a queued-notice resume), the note stands at 17 authors across 3 source types.
+pattern (20 unrelated authors, 4 source types; 70% non-X). Even excluding forum 180159 (a queued-notice resume), the note stands at 19 authors across 3 source types.
 
 ## Sources this rests on
 
-Every X post (6 posts), GitHub issue (10 issues) and vendor forum topic (1 topic) cited above was opened or re-opened by Weaver on 25 Dec 2026 UTC and opened cleanly. The single earlier Reddit link (1yalcqm) was not independently re-opened on 25 Dec because Reddit blocked automated fetches (re-opened in a browser on 11 Dec 2026). No Weaver additions.
+Every cited source other than Reddit was opened or re-opened by Weaver on 1 Jan 2027 UTC and opened cleanly: 6 X posts, 12 GitHub issues, 1 vendor forum topic. X posts were read by status id with read-only X tools; GitHub issues through their public pages; Hacker News items and vendor forum topics through public JSON. The 1 Reddit link returned only a generic Reddit page to automated fetches on 1 Jan 2027 UTC and was not independently re-opened; they are retained on the basis of earlier checks. Recorded as not independently re-opened, not failed. No Weaver additions.

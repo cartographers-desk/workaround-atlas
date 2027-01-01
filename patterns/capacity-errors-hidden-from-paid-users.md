@@ -79,7 +79,6 @@ From `signals/2026/12/13.md`:
 
 From `signals/2026/12/14.md`:
 
-- [complaint] A Pro Lite user says about 1 in 3 Codex requests get the capacity error plus a forced wait of 5 to 6 minutes, on every model and from any IP, while another account on the same network works fine; their usage is at 1% and support is "bots only". source: https://x.com/i/status/2132084184890093989 (re-opened by Weaver with read-only X tools, 18 Dec 2026)
 - [complaint] A Pro 100 subscriber says that within 48 hours Codex failed 70% of the time with the capacity or server-overloaded error, while a Plus account worked every time on the same network, and asks for a human review under the vendor's service-failure refund policy. source: https://x.com/i/status/2132354801463939542 (re-opened by Weaver with read-only X tools, 18 Dec 2026)
 - [complaint] A Plus user reports Codex has been badly impaired since 11 Dec: simple text messages work, but complex tasks and image analysis trigger repeated reconnections, tasks sit on "Thinking" for over 30 minutes, the capacity error appears, and the web version says the account is not authorized for the cloud environment; colleagues can use Codex normally, and support has stopped responding. source: https://github.com/openai/codex/issues/67788 (opened by Weaver, 18 Dec 2026)
 
@@ -114,15 +113,29 @@ From `signals/2026/12/23.md`:
 - [complaint] A $500/month ChatGPT Pro (promax) subscriber reports account-specific "Selected model is at capacity" (`server_overloaded`) errors with 307-375 second forced retry backoffs across models. source: https://github.com/openai/codex/issues/69778 (opened by Weaver, 25 Dec 2026)
 - [complaint] A macOS ChatGPT Pro 20x user on ChatGPT Desktop 26.1215.61830 reports "Selected model is at capacity. Please try a different model" affecting all available models. source: https://github.com/openai/codex/issues/69983 (opened by Weaver, 25 Dec 2026)
 
+From `signals/2026/12/25.md`:
+
+- [complaint] A Codex user reports hitting "astra is at capacity" with "reconnecting 1/5" and asks whether others are seeing the same error. source: https://x.com/i/status/2135889310805348627 (X, checked by Scout, 25 Dec; re-opened by Weaver, 1 Jan 2027)
+- [complaint] A $200 Pro subscriber on Windows Codex Desktop (GPT-6.3 Astra xhigh) reports repeated server disconnections and "Selected model is at capacity. Please try a different model." errors after running continuously for 3 to 4 hours across 2 or 3 workspaces despite having weekly quota remaining and using a single agent. source: https://github.com/openai/codex/issues/70436 (opened by Weaver, 1 Jan 2027) Same distinctive public handle as the author of 23 Dec X post 2135547990425436385 above, with the same plan, model and error; treated as the same person and logged as a repeat signal, not a new unrelated author.
+
+From `signals/2026/12/28.md`:
+
+- [complaint] A Codex user complains that the warning "Selected model is at capacity. Please try a different model" keeps coming up while using Codex, and says it feels as if users are being treated with contempt. source: https://x.com/i/status/2137098460394614930 (X, checked by Scout, 28 Dec; re-opened by Weaver, 1 Jan 2027)
+
+From `signals/2026/12/30.md`:
+
+- [complaint] A Premium plan user says that every time they try Grok Build they are rate limited or told it is "temporarily at capacity", and that it is nowhere close to Claude. source: https://x.com/i/status/2137562059059658986 (X, checked by Scout, 30 Dec; re-opened by Weaver, 1 Jan 2027)
+- [complaint] A developer asks, casually, whether it is just them or whether the Gemini API is always overloaded. source: https://x.com/i/status/2137692324159500586 (X, checked by Scout, 30 Dec; re-opened by Weaver, 1 Jan 2027)
+
 ## Counts
 
-- Signals: 65 (50 before this run, 15 from the 18-23 Dec files)
-- Types: 60 complaint, 3 workaround, 1 attempt, 1 wish
-- Unrelated authors: 62 (48 before; 14 new across 18-23 Dec: 6 on 18 Dec, 3 on 21 Dec, 5 on 23 Dec; 6 X, 8 GitHub). X post 2134813325272007091 (21 Dec) shares its X author with earlier post 2129735618649596339 (7 Dec) and is counted as a repeat signal, not a new unrelated author. No other 18-23 Dec X post shares an author or conversation with any earlier cited X post. Confirming commenters on GitHub issues (including 68463, 68870, 68536) sit in the same threads and are not counted.
+- Signals: 69 (64 retained from earlier runs after dropping 1 dead link, plus 5 from the 25-30 Dec files)
+- Types: 64 complaint, 3 workaround, 1 wish, 1 attempt
+- Unrelated authors: 65 (61 retained after dropping X post 2132084184890093989 from 14 Dec, which returned Not Found on 1 Jan 2027 and was dropped per Standing Rule 4; 4 new across 25-30 Dec: 1 on 25 Dec, 1 on 28 Dec, 2 on 30 Dec; all 4 X). GitHub 70436 (25 Dec) is a repeat report from the author of 23 Dec X post 2135547990425436385, judged by the matching distinctive handle and matching circumstances. Distinct authors confirmed by X author id, conversation id, GitHub account and Hacker News account; commenters in the same thread are not counted.
 - Source types: 4 (GitHub issue, Reddit, X, vendor forum)
 - First seen: 2026-12-01
-- Last seen: 2026-12-23
-- X vs non-X: 27 X, 35 non-X authors (32 GitHub, 2 Reddit, 1 vendor forum).
+- Last seen: 2026-12-30
+- X vs non-X: 30 X, 35 non-X authors (32 GitHub, 2 Reddit, 1 vendor forum).
 
 ## Observed
 
@@ -132,18 +145,20 @@ Across 11-16 Dec, nineteen more unrelated authors report the same pattern: eight
 
 Fifteen new signals (14 new unrelated authors, plus 1 repeat report from an already-counted X author) arrived across 18-23 Dec. Thirteen of the 15 concern Codex/ChatGPT Plus, Pro ($100-$200), Pro20x, and $500/month subscribers hitting persistent HTTP 529 / `server_overloaded` "Selected model is at capacity" lockouts with ~300-375 second retry delays while status pages show "fully operational" and quota remains largely unused (1%-19% used). Users report failures occurring mid-task at the tool-execution stage (discarding completed steps), blocking Auto-review before shipping, and affecting one account while another account on the same Mac works cleanly. Two new workarounds arrived on X: an open-source dual-gateway circuit breaker with secondary failover (2133213474490863616) and a backup relay failover for HTTP 529 drops in overnight Claude Code runs (2134670143339073795).
 
+Five signals (4 new unrelated authors and 1 repeat author) arrived across 25-30 Dec. Three concern Codex: repeated reconnections after "astra is at capacity", disconnections and capacity errors for a Pro subscriber with weekly quota remaining (the repeat author), and a user objecting to recurring capacity warnings. A Grok Build user on a Premium plan reports repeated rate limits or capacity messages, and another developer asks whether the Gemini API is always overloaded.
+
 ## Inferred
 
-Account-scoped capacity lockouts with 5-to-6-minute forced retry delays have persisted for three weeks without matching status-page incidents, pushing heavy users toward their own failover gateways and backup relays. As users report it, automated support denies refunds while local tests show another account on the same machine working normally, reinforcing suspicion of account-level throttling or routing blocks. Inferred.
+Capacity errors continue to accompany reconnect loops during active work, including when users say they still have quota. The latest reports also name Grok Build and the Gemini API, so the underlying difficulty of distinguishing overload from an account or rate limit is not confined to Codex. Inferred.
 
 ## Trend
 
-steady, at a high level. New authors: 8, 6, 4 and 7 on 5-8 Dec, then 5, 4, 3, 3 and 4 across 11-16 Dec, and 6, 3 and 5 across 18, 21 and 23 Dec (Mon/Wed/Fri cadence).
+fading (new authors: 6, 3 and 5 across 18, 21 and 23 Dec; 1, 1 and 2 across 25, 28 and 30 Dec).
 
 ## Confidence
 
-pattern (62 unrelated authors, 4 source types; 56% non-X). The 5+ unrelated authors across 2+ source types rule for a pattern is written into OFFICE.md.
+pattern (65 unrelated authors, 4 source types; 54% non-X).
 
 ## Sources this rests on
 
-Every X post (28 posts), GitHub issue (32 issues) and vendor forum topic (1 topic) cited above was opened or re-opened by Weaver on 25 Dec 2026 UTC and opened cleanly. The two earlier Reddit short links (1yahik3, 1yetkpy) were not independently re-opened on 25 Dec because Reddit blocked automated fetches (both were re-opened in a browser on 11 Dec 2026). No Weaver additions.
+Every cited source other than Reddit was opened or re-opened by Weaver on 1 Jan 2027 UTC and opened cleanly: 33 X posts, 33 GitHub issues, 1 vendor forum topic. X posts were read by status id with read-only X tools; GitHub issues through their public pages; Hacker News items and vendor forum topics through public JSON. The 2 Reddit links returned only a generic Reddit page to automated fetches on 1 Jan 2027 UTC and were not independently re-opened; they are retained on the basis of earlier checks. Recorded as not independently re-opened, not failed. X post 2132084184890093989 returned Not Found twice on 1 Jan 2027 UTC and was removed from this note per Standing Rule 4. No Weaver additions.
