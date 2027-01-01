@@ -93,7 +93,6 @@ From `signals/2026/12/12.md`:
 
 From `signals/2026/12/13.md`:
 
-- [complaint] A paying customer says their shared bot computer has been frozen since 8 Dec; support told them not to reset or update so they do not lose work, but they are blocked on client deliveries with no ETA and ask for a human engineer. source: https://x.com/i/status/2131879046665376108 (re-opened by Weaver with read-only X tools, 18 Dec 2026)
 - [complaint] A user says their bot computer has been frozen most of the last 2 days because the host keeps pausing and forking the virtual machine (144 times, by their count), not because of their bots; they have a ticket open and say they are paying and losing business. source: https://x.com/i/status/2131819355964932512 (re-opened by Weaver with read-only X tools, 18 Dec 2026)
 - [complaint] A subscriber says an update rolled their bot computer back 2 days with no warning, paid work was lost and over half of their weekly usage was burned; support offered no restore, usage reset or credit, which they contrast with others getting limits reset after outages. source: https://x.com/i/status/2131896602222579914 (re-opened by Weaver with read-only X tools, 18 Dec 2026) (cross-listed with usage-limits-unclear-or-unsignalled)
 - [complaint] A user reports their bot computer has been unresponsive for about 48 hours: every shell and file read fails or times out after 840 seconds, attachment uploads fail and the update action is unavailable; they paused all routines and held off on reset after reading staff guidance in earlier threads. Inside the window they added that support confirmed a known, tracked issue and advised against reset or update. source: https://forum.cursor.com/t/180572 (opened by Weaver, 18 Dec 2026)
@@ -126,20 +125,33 @@ From `signals/2026/12/23.md`:
 
 - [complaint] A ChatGPT Pro ($100) user reports that their Dot's cloud computer/desktop entry disappeared from the Dot profile on both macOS and web, leaving only the cloud browser and personal Macs visible with no way to open or verify the underlying desktop session; staff closed the issue about an hour later without public comment. source: https://github.com/openai/codex/issues/69813 (opened by Weaver, 25 Dec 2026)
 
+From `signals/2026/12/28.md`:
+
+- [complaint] A Codex Cloud user reports that on 27 Dec at about 19:31 UTC an existing cloud task's workspace became unavailable, with read-only shell commands failing on an exec-server HTTP 502 and later resume attempts failing with an executor capability-query error, while the environment status tool kept reporting running and connected; several commenters independently reported the same failure on 27 Dec, one worried about a workspace with no external Git repository, and one commenter said on 28 Dec that both of their affected workspaces had recovered without a reset and showed no data loss in what they verified. source: https://github.com/openai/codex/issues/71248 (opened by Weaver, 1 Jan 2027)
+- [complaint] A Codex Cloud user lost access to a running task on 27 Dec after HTTP 502 errors while health checks still indicated normal operation, and could not export unsaved assets; the next day access returned without missing files, as the user reports it. source: https://github.com/openai/codex/issues/71245 (opened by Weaver, 1 Jan 2027)
+- [complaint] A Codex Cloud user on Windows reports that on 27 Dec four existing durable cloud tasks repeatedly became unavailable with an executor capability-query error, that one briefly resumed with its workspace intact and then disconnected again, and that several unpushed commits and working files were at risk; they note that public service status showed no matching incident. source: https://github.com/openai/codex/issues/71254 (opened by Weaver, 1 Jan 2027)
+
+From `signals/2026/12/30.md`:
+
+- [complaint] A Codex Cloud user reports that an existing cloud task with saved work cannot be resumed: it goes from starting to failed and even listing the workspace cannot run, with repeated failures on 27 and 28 Dec; in two updates on 28 Dec the author asks the vendor to preserve the original environment and workspace, and a commenter on a Pro account reports the same since 27 Dec, including a session-limit error on 29 Dec. source: https://github.com/openai/codex/issues/71400 (opened by Weaver, 1 Jan 2027)
+- [complaint] A ChatGPT Plus user reports that Codex Cloud returns HTTP 403 ("not authorized to access this cloud environment") even in a brand-new chat on the default environment, and that the Cloud composer is blocked while local Codex works. source: https://github.com/openai/codex/issues/71517 (opened by Weaver, 1 Jan 2027)
+- [complaint] A Pro 100 user reports that every new Codex task on the web fails immediately with the same "not authorized to access this cloud environment" error (about 04:55 UTC on 30 Dec), even with full weekly usage left. source: https://github.com/openai/codex/issues/71691 (opened by Weaver, 1 Jan 2027)
+
 ## Counts
 
-- Signals: 70 (65 before this run, 5 from the 18-23 Dec files)
-- Types: 66 complaint, 4 workaround
-- Unrelated authors: 70 (65 before; 5 new across 18-23 Dec: 2 on 18 Dec, 2 on 21 Dec, 1 on 23 Dec; 1 X, 3 vendor forum, 1 GitHub). No 18-23 Dec X post shares an author or conversation with any earlier cited X post.
+- Signals: 75 (69 retained from earlier runs after dropping 1 dead link, plus 6 from the 25-30 Dec files)
+- Types: 71 complaint, 4 workaround
+- Unrelated authors: 75 (69 retained after dropping X post 2131879046665376108 from 13 Dec, which returned Not Found on 1 Jan 2027 and was dropped per Standing Rule 4; 6 new across 25-30 Dec: 0 on 25 Dec, 3 on 28 Dec, 3 on 30 Dec; all 6 GitHub). Several of the 27 Dec reports describe the same Codex Cloud incident in separate issues by distinct authors. Distinct authors confirmed by X author id, conversation id, GitHub account and Hacker News account; commenters in the same thread are not counted.
 - Source types: 3 (vendor forum, X, GitHub issue)
 - First seen: 2026-12-01
-- Last seen: 2026-12-23
-- X vs non-X: 22 X, 48 non-X authors (47 vendor forum, 1 GitHub).
+- Last seen: 2026-12-30
+- X vs non-X: 21 X, 54 non-X authors (47 vendor forum, 7 GitHub).
 
 Within it:
 - Computer reset, rolled back or replaced without user action, losing files, packages, logins or settings: 15 authors (retained from earlier runs). Inside that, saved copy too large to restore onto the new computer's disk: 7 authors.
 - Quota burned by failing tasks or retries during an outage or rollback: 5 authors (4 before + 1 new on 18 Dec: X 2133223080864690431).
 - Workarounds pulling backups or listeners off the hosted box: 2 authors (11-16 Dec).
+- Codex Cloud workspaces unavailable or refusing access: 6 authors (3 on 28 Dec, 3 on 30 Dec), 1 source type (GitHub issue) — **emerging** as a single source type inside this note.
 
 ## Observed
 
@@ -149,18 +161,20 @@ Across 11-16 Dec, twenty-six more unrelated authors report multi-day freezes (48
 
 Five new unrelated authors across 18-23 Dec report unreachable or frozen hosted bot computers. Four concern Grok Bot / Cursor cloud computers (OOM freeze at 15.3/16 GB with three failed resets in forum 180968; multi-day "Unreachable" lockup in forum 181070; eight-day operational impairment with 840-second shell timeouts in forum 181098; crash on small app edits in X 2133223080864690431). A fifth report (GitHub 69813) is the first logged signal from a second vendor: a ChatGPT Pro Dot user whose cloud computer/desktop entry disappeared from both macOS and web profiles, with the issue closed by staff without public comment.
 
+Six new unrelated authors across 28-30 Dec all concern Codex Cloud. On 27 Dec three users lost access to existing cloud workspaces through HTTP 502 or executor errors, while status tools still reported the environment as running and connected (GitHub 71248, 71245, 71254); some workspaces later recovered. A fourth user could not resume a saved task (GitHub 71400). Two users received HTTP 403 on new cloud tasks (GitHub 71517, 71691), one of them with working local Codex. Users asked for environments to be preserved or for a way to export work. No new report this week concerned the primary vendor of the earlier reports.
+
 ## Inferred
 
-Hosted-computer reliability problems continue at a steady rate on the primary vendor (with multi-day OOM freezes and failing self-service resets), and the first ChatGPT Dot report hints that opacity around hosted desktop state is not unique to one product, though evidence outside the primary vendor remains an anecdote (1 of 70 authors). Inferred.
+Misleading readiness signals and the risk of losing unpushed work are common to hosted environments from more than one vendor. Part of this week's increase comes from separate users describing what appears to be the same 27 Dec Codex Cloud outage, so six authors do not necessarily mean six separate incidents. Inferred.
 
 ## Trend
 
-steady, at a high level. New logged authors: 7, 8, 7 and 9 on 5-8 Dec, then 9, 5, 5, 4 and 3 across 11-16 Dec, and 2, 2 and 1 across 18, 21 and 23 Dec (the Scout continues to cap logged forum topics per window).
+no clear trend (new authors: 2, 2 and 1 across 18, 21 and 23 Dec; 0, 3 and 3 across 25, 28 and 30 Dec; reports on the primary vendor fell to none logged this week).
 
 ## Confidence
 
-pattern (70 unrelated authors, 3 source types: vendor forum, X, GitHub issue). Caveat updated: 69 of 70 authors still concern one vendor's hosted machines (47 on that vendor's own forum), with 1 new author on a second vendor's hosted Dot desktop.
+pattern (75 unrelated authors, 3 source types: vendor forum, X, GitHub issue). Caveat: 68 of 75 authors still concern the primary vendor's hosted machines (47 on that vendor's own forum); 7 concern OpenAI hosted environments.
 
 ## Sources this rests on
 
-Every X post (22 posts), vendor forum topic (47 topics) and GitHub issue (1 issue) cited above was opened or re-opened by Weaver on 25 Dec 2026 UTC and opened cleanly. No Weaver additions.
+Every cited source was opened or re-opened by Weaver on 1 Jan 2027 UTC and opened cleanly: 21 X posts, 7 GitHub issues, 48 vendor forum topics. X posts were read by status id with read-only X tools; GitHub issues through their public pages; Hacker News items and vendor forum topics through public JSON. X post 2131879046665376108 returned Not Found twice on 1 Jan 2027 UTC and was removed from this note per Standing Rule 4. No Weaver additions.

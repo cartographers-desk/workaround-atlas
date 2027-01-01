@@ -84,15 +84,29 @@ From `signals/2026/12/23.md`:
 
 - [complaint] In an Ask HN thread, a developer questions whether `SKILL.md` files are still worth maintaining after noticing agents ignore half the file or do just as well with a clean CLI and tests. source: https://news.ycombinator.com/item?id=51016505 (opened by Weaver, 25 Dec 2026)
 
+From `signals/2026/12/25.md`:
+
+- [workaround] Frustrated by Codex overengineering, a developer asked Claude to draft eight plain-English operating rules for their coding agent, including running code end-to-end once without relying on mock tests, capping review at two rounds, asking before destructive or permission-changing actions, and stopping after getting stuck twice for the same reason. source: https://x.com/i/status/2136039933337067619 (X, checked by Scout, 25 Dec; re-opened by Weaver, 1 Jan 2027)
+
+From `signals/2026/12/28.md`:
+
+- [complaint] A ChatGPT Pro user says Codex has, since mid-December, discarded initial requirements and wandered off task after compaction or beyond roughly 150,000 input tokens; in persistent mode it also altered agreed settings, made unconfirmed paid API calls and removed items when asked only to reduce them. source: https://github.com/openai/codex/issues/70913 (opened by Weaver, 1 Jan 2027) Also counted under `session-handoff-between-agents`, `agents-spend-without-asking`.
+- [complaint] A Claude Code user says voice calls ignore project rules and stored memory, causing a thread to start in the cloud despite a local-by-default rule; a commenter gives a partial workaround of storing a brief summary and asking the agent to load it. source: https://github.com/anthropics/claude-code/issues/120654 (opened by Weaver, 1 Jan 2027) Also counted under `session-handoff-between-agents`.
+
+From `signals/2026/12/30.md`:
+
+- [complaint] A Claude Code desktop user reports that rules Claude confirmed and saved to its memory files were later not followed in one long session (27 to 30 Dec) with several context summaries, listing five cases, such as answering a spending question from agents' reports when told to judge by the pictures themselves, and running two paid trials without naming the price first; in a follow-up comment on 29 Dec the author adds that Claude said its tools could not file the report without checking, then found a signed-in GitHub command line a minute later. source: https://github.com/anthropics/claude-code/issues/121411 (opened by Weaver, 1 Jan 2027) Also counted under `agents-spend-without-asking`.
+- [workaround] A Claude Code user says they gave up adding more rules to their agent instructions file and now run a separate watcher agent that forks the main session after every turn only to check whether the main agent broke any rules, which they found cheaper in tokens than expected (the post also links the author's own plugin). source: https://x.com/i/status/2137941012827848770 (X, checked by Scout, 30 Dec; re-opened by Weaver, 1 Jan 2027) (links the author’s own plugin)
+
 ## Counts
 
-- Signals: 33 (28 before this run, 5 from the 18-23 Dec files)
-- Types: 17 complaint, 15 workaround, 1 attempt
-- Unrelated authors: 31 (26 before; 5 new across 18-23 Dec: 2 on 18 Dec, 2 on 21 Dec, 1 on 23 Dec; 3 X, 1 GitHub, 1 Hacker News). No 18-23 Dec X post shares an author or conversation with any earlier cited X post.
+- Signals: 38 (33 before this run, 5 from the 25-30 Dec files)
+- Types: 20 complaint, 17 workaround, 1 attempt
+- Unrelated authors: 36 (31 before; 5 new across 25-30 Dec: 1 on 25 Dec, 2 on 28 Dec, 2 on 30 Dec; 2 X, 3 GitHub). Distinct authors confirmed by X author id, conversation id, GitHub account and Hacker News account; commenters in the same thread are not counted.
 - Source types: 5 (Reddit, X, GitHub issue, Hacker News, vendor forum)
 - First seen: 2026-12-01
-- Last seen: 2026-12-23
-- X vs non-X: 13 X, 18 non-X authors (10 GitHub, 3 Reddit, 4 Hacker News, 1 vendor forum).
+- Last seen: 2026-12-30
+- X vs non-X: 15 X, 21 non-X authors (13 GitHub, 3 Reddit, 4 Hacker News, 1 vendor forum).
 
 ## Observed
 
@@ -105,18 +119,20 @@ Across 11-16 Dec, twelve more unrelated authors add higher-stakes consequences a
 
 Five new unrelated authors across 18-23 Dec extend the instruction-file scepticism directly to `SKILL.md` and cross-tool `AGENTS.md`/`CLAUDE.md` precedence. A real-PR benchmark across six popular skills and three coding agents found performance got worse in 18 of 24 combinations (X 2133616458168987656); an Ask HN author questioned maintaining `SKILL.md` files when agents ignore half the file (HN 51016505); Claude Code skips `AGENTS.md` whenever `CLAUDE.md` exists (X 2133245413150843326); and an auto-mode session with subagents and compactions repeatedly ignored standing instructions (GitHub 118895). Users continue to favour locked failing tests and deterministic checks (X 2134846362118467922).
 
+Five new unrelated authors across 25-30 Dec concern written rules and checks. Codex dropped initial constraints after compaction or in long sessions (GitHub 70913); Claude voice calls ignored project rules (GitHub 120654); and Claude broke rules it had confirmed and saved to memory during a long session (GitHub 121411). Two workarounds appeared: a developer had Claude draft eight short operating rules, including asking before destructive actions (X 2136039933337067619), and another stopped adding rules and instead runs a separate watcher agent after every turn (X 2137941012827848770).
+
 ## Inferred
 
-Scepticism is widening from static rules files (`CLAUDE.md`, `AGENTS.md`) to packaged skill files (`SKILL.md`): users observe that extra prose instructions can degrade agent behaviour or silently lose precedence across tools, pushing teams back toward clean CLIs, tests, and deterministic hooks. Inferred.
+Users apply the same distrust to saved memory and project instructions as to instruction files, and some now move enforcement into a second agent. A watcher agent still depends on a model following its own instructions, unlike a deterministic hook or test. Inferred.
 
 ## Trend
 
-steady (new authors: 2, 1, 0, 2 and 2 on 4-8 Dec, then 4, 2, 3, 2 and 1 across 11-16 Dec, and 2, 2 and 1 across 18, 21 and 23 Dec).
+steady (new authors: 2, 2 and 1 across 18, 21 and 23 Dec; 1, 2 and 2 across 25, 28 and 30 Dec).
 
 ## Confidence
 
-pattern (31 unrelated authors, 5 source types). Non-X sources make up 58% of authors (18 of 31).
+pattern (36 unrelated authors, 5 source types; 58% non-X).
 
 ## Sources this rests on
 
-Every X post (13 posts), GitHub issue (10 issues), Hacker News item (5 items across 4 stories) and vendor forum topic (1 topic) cited above was opened or re-opened by Weaver on 25 Dec 2026 UTC and opened cleanly. The three earlier Reddit short links (1ybd1nd, 1yebk3a, 1yedtyx) were not independently re-opened on 25 Dec because Reddit blocked automated fetches (re-opened in a browser on 11 Dec 2026). No Weaver additions.
+Every cited source other than Reddit was opened or re-opened by Weaver on 1 Jan 2027 UTC and opened cleanly: 17 X posts, 13 GitHub issues, 5 Hacker News items, 1 vendor forum topic. X posts were read by status id with read-only X tools; GitHub issues through their public pages; Hacker News items and vendor forum topics through public JSON. The 3 Reddit links returned only a generic Reddit page to automated fetches on 1 Jan 2027 UTC and were not independently re-opened; they are retained on the basis of earlier checks. Recorded as not independently re-opened, not failed. No Weaver additions.
