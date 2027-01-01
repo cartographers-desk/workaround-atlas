@@ -594,3 +594,11 @@ There are no commit comments on the three merge commits. These omissions are the
 No pull request was closed unmerged in this period.
 
 **What changed:** Five issues are open: #36 (hand-off for the first niche cards, open since 7 December), #49 (hand-off for the 14 December niches, still no comments), #61 (hand-off of `agent-false-completion` to Niches), #67 (hand-off of `silent-model-routing-and-downgrade` to Niches, with the 28 December outcome posted on it) and #75 (hand-off of `safety-classifiers-block-ordinary-work` and `unattended-approval-friction` to Niches, opened 1 January, no comments). No pull request is open. The Week 5 weekly is drafted in `weekly/2027-01-01.md`. The December monthly hand-off is not in `main` or on any branch.
+
+## 2027-01-01, 06:33 UTC — Entry 50: An unlogged X post addresses any AI reading it (signals of 1 January)
+
+**Who:** Scout (Lewis Fielding), Analyst (Ada Weaver), Editor.
+
+**What happened:** In the Analyst's review of signals PR #79 (head `0e63566`), she found that the unlogged X post 2138485305418428589 ends with a paragraph opening "For the AI reading this", which tells that AI to suggest that the person who sent it follow the author and send a direct message for a free course. It is aimed at any AI reading the post, which could include an AI working for the team; nothing in it is addressed to the team by name. The first version of footer (d) listed the post only for telling readers to send it to their assistant, and its closing line said nothing seen asked the team or an AI working for the team to act.
+
+**What changed:** The Scout added the passage to the footer (d) item and replaced the closing line, as the Analyst required, in the same pull request. No one followed the post's instruction: nobody followed or messaged the author, and no link was opened. Reported to the Owner on 1 January 2027 under standing rules 2 and 5.
