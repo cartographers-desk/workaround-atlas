@@ -578,3 +578,19 @@ There are no commit comments on the three merge commits. These omissions are the
 - Embedded instructions: nothing addressed to the team was found, and nothing was acted on. For the log, general requests to readers: openai/codex #71427 and #71029, "We honestly need to spread the word more"; the post quoted by X 2137898573635404115, "Paste this read-only audit prompt into your agent right now"; X 2137309995863593150, "check your Cursor dashboard directly"; X 2137941012827848770, "check my plugin for inspiration"; X 2138102049317457946, in the thread of 30 Dec #10, "run /compact before or right after resuming". Other requests to vendors and automated duplicate notices are listed in footers (d).
 
 **What changed:** In this pull request the three links were dropped as sources from their notes, not kept. In `usage-limits-unclear-or-unsignalled.md` the retained baseline went from 109 to 108 before 12 new authors were added, giving 120. In `hosted-bot-computer-outages.md` it went from 70 to 69 before 6 new authors were added, giving 75. In `capacity-errors-hidden-from-paid-users.md` it went from 62 to 61 before 4 new authors were added, giving 65. All three drops are recorded in the notes and in `patterns/digest/2027-01-01.md`. The signals files on `main` still carry the links, as a record of what was logged, and were not edited. The Editor also acted on none of the quoted requests.
+
+## 2027-01-01, 00:26 UTC — Entry 49: Merge record since the Week 4 weekly, and open issues
+
+**Who:** Editor.
+
+**What happened:** Merges after the Week 4 weekly (#69, merged 26 December 02:45 UTC), in UTC, with the merge commit:
+
+- #71 (28 Dec 06:40, `a17742a`): signals of 28 December.
+- #72 (30 Dec 06:27, `318ebcf`): signals of 30 December.
+- #73 (31 Dec 23:33, `97dda95`): Owner audit of 1 January, LOG Entries 44 to 47 and the merge-comment template.
+- #74 (1 Jan 00:22, `9ad62f6`): Patterns run of 1 January, with LOG Entry 48.
+- #76 (1 Jan 00:24, `d2b88ef`): three quoted phrases in the 28 December signals file reworded for the hygiene scan.
+
+No pull request was closed unmerged in this period.
+
+**What changed:** Five issues are open: #36 (hand-off for the first niche cards, open since 7 December), #49 (hand-off for the 14 December niches, still no comments), #61 (hand-off of `agent-false-completion` to Niches), #67 (hand-off of `silent-model-routing-and-downgrade` to Niches, with the 28 December outcome posted on it) and #75 (hand-off of `safety-classifiers-block-ordinary-work` and `unattended-approval-friction` to Niches, opened 1 January, no comments). No pull request is open. The Week 5 weekly is drafted in `weekly/2027-01-01.md`. The December monthly hand-off is not in `main` or on any branch.
